@@ -3,8 +3,8 @@
 Documentation
 -------------
 
-* Introduction
+* [[Introduction]]
 * Getting started
-* Tutorials
+* [[Tutorials]]
 * API
 * Selected papers
