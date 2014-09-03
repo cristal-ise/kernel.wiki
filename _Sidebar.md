@@ -1,5 +1,4 @@
-[[Home]]
+### [[Home]]
 
-[[Getting Started]]
-
-[[Tutorials]]
+* [[Getting Started]]
+* [[Tutorials]]
