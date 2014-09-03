@@ -4,7 +4,7 @@ Documentation
 -------------
 
 * [[Introduction]]
-* Getting started
+* [[Getting started]]
 * [[Tutorials]]
-* API
-* Selected papers
+* [[API]]
+* [[Selected papers]]
