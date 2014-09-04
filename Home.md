@@ -1,7 +1,5 @@
-# Welcome to the cristal-kernel wiki!
-
-Documentation
--------------
+Cristal-kernel Documentation
+----------------------------
 
 * [[Introduction]]
 * [[Getting started]]
