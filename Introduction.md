@@ -1,7 +1,3 @@
-
-Cristal-ise is a Framework to support the Description-Driven software developement approach
-
-
 History of Descript-Driven System and Framework
 -----------------------------------------------
 
