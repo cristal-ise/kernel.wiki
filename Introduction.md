@@ -5,17 +5,19 @@ The idea of Description-Driven Framework was originated from the system called C
 
 The original Cristal software was a fully functional description-driven system, it had to be configured and installed so it could be used like a CRM or WFM system. On the other hand the current version of cristalise-kernel offers building blocks to build fully functional description-driven system. If
 
-This papere explains the full concept of desc-driven systems in great details:
-
-[CRISTAL: A practical study in designing systems to cope with change](http://cristal-ise.org/wp-content/uploads/2014/01/D7.1-CRISTAL-A-practical-study-in-designing-systems-to-cope-with-change-Press-Info-Systems-Journal.pdf)
-
-
 Building blocks of cristalise-kernel framework
 ----------------------------------------------
 
+The Kernel has packages to implement the description-driven functionalities common to many software systems. It also has an instantiation mechanism to read descriptions to create objects.
+
+
+Entity, LifeCycle, Outcome, Events, Property, Collection
+
+
+The following paper explains the full concept of description-driven approach in great details:
+
+[Designing Reusable Systems that Can Handle Change - Description-Driven Systems : Revisiting Object-Oriented Principles](http://eprints.uwe.ac.uk/22532/1/ENASE%20final%20copy%2020140204.pdf)
 
 
 Guidlines to use the Description-Driven Approach for software developement
 --------------------------------------------------------------------------
-
-
