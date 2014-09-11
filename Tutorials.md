@@ -1,6 +1,5 @@
 Tutorials
 =========
 
-
-* Basic Contact management tutorial
-* Advanced Tutorial to create Patient Tracking application
+* Basic: Calendar Management tutorial
+* Advanced: Patient Tracking tutorial
