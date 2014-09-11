@@ -14,7 +14,7 @@ The Kernel has packages to implement the description-driven functionalities comm
 
 #### Entity - Item and Agent 
 
-#### Property
+#### Property - Name and Type of Items
 
 #### LifeCycle - Composite and Elementary Activity
 
