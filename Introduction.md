@@ -5,10 +5,10 @@ The idea of Description-Driven Framework was originated from the system called C
 
 The original Cristal software was a fully functional Description-Driven System, it had to be configured and installed so it could be used like a CRM or WFM system. On the other hand the current version of cristalise-kernel offers building blocks to build fully functional description-driven system hence the name Description-Driven Framework (DDF).
 
-The Kernel has packages to implement the description-driven functionalities common to many software systems. It also has an instantiation mechanism to read descriptions to create objects.
 
 Kernel packages supporting Descriptions
 -----------------------------------------
+The Kernel has packages to implement the description-driven functionalities common to many software systems. 
 
 ### Entity - Item and Agent 
 
@@ -23,7 +23,9 @@ Kernel packages supporting Descriptions
 
 Introducing DDF Instantiation Mechanism 
 ---------------------------------------
+Another important functionality of DDF is the instantiation mechanism to read descriptions to create Entities and their constituting objects. 
 
+TBD
 
 The following paper explains the full concept of description-driven approach in great details:
 
