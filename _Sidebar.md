@@ -3,4 +3,4 @@
 * [[Getting Started]]
 * [[Introduction]]
 * [[Tutorials]]
-    -  [[Patient Tracking Description]]
+    -  Advanced: [Patient Tracking tutorial](Patient Tracking Description)
