@@ -15,13 +15,16 @@ The cristalise-kernel has packages to implement the description-aware functional
 
 **Agent** is Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item
 
-### Property - 
-Property is is a name/value string pair associated with Item or Agent. They are used for identification and typing. Default values can be specified which give their initial values.
+### Property
+**Property** is a name and string value pair associated with Item or Agent. They are used for identification and typing, and for domain specific naming.
 
-### LifeCycle - Steps, Composite and Elementary 
-LifeCycle implements the process-driven aspect of Item.
+### LifeCycle 
+LifeCycle implements the process-driven aspect of Item. Currently it is implemented as a extremely flexible Workflow.
 
-### Outcome - XSD : Document-Oriented persistency
+**Workflow** is the container for all Activities in an Item. It resolves all activity paths from execution requests to individual Activities, and passes requests to them. Its contains a list of non-persistent of PredefinedSteps (check [[Introducing Object Creation Mechanism]]), and a persistent CompositeActivity that contains the domain workflow.
+
+### Outcome
+**Outcome** implements the document-oriented persistency aspect of Item.
 
 ### Collection - Relation between Entities
 
@@ -33,6 +36,8 @@ The most important functionality of cristalise-kernel is the ability to read des
 
 Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description.
 
+PredefinedSteps
+ Workflow descriptions can be any self-contained CompositeActivity description Item.
 
 
 
