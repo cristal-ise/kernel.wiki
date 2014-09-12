@@ -33,13 +33,14 @@ Introducing Object Creation Mechanism
 -------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Item objects together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
 
+### Item Creation
+Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description Item.
 
-Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description.
+### Agent Creation
 
-PredefinedSteps
- Workflow descriptions can be any self-contained CompositeActivity description Item.
+### Workflow Creation - PredefinedSteps
 
-
+Instantiated from a self-contained CompositeActivity Description Item.
 
 
 The following paper explains the full concept of description-driven approach in great details:
