@@ -15,9 +15,11 @@ The cristalise-kernel has packages to implement the description-aware functional
 
 **Agent** is Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item
 
-### Property - Name and Type of Items
+### Property - 
+Property is is a name/value string pair associated with Item or Agent. They are used for identification and typing. Default values can be specified which give their initial values.
 
 ### LifeCycle - Steps, Composite and Elementary 
+LifeCycle implements the process-driven aspect of Item.
 
 ### Outcome - XSD : Document-Oriented persistency
 
@@ -27,6 +29,10 @@ The cristalise-kernel has packages to implement the description-aware functional
 Introducing Object Creation Mechanism 
 ---------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Item objects together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
+
+
+Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description.
+
 
 
 
