@@ -21,7 +21,7 @@ The cristalise-kernel has packages to implement the description-aware functional
 ### LifeCycle 
 LifeCycle implements the process-driven aspect of Item. Currently it is implemented as a extremely flexible Workflow.
 
-**Workflow** is the container for all Activities in an Item. It resolves all activity paths from execution requests to individual Activities, and passes requests to them. Its contains a list of non-persistent of PredefinedSteps (check [Introducing Object Creation Mechanism](Introducing Object Creation Mechanism) ), and a persistent CompositeActivity that contains the domain workflow.
+**Workflow** is the container for all Activities in an Item. It resolves all activity paths from execution requests to individual Activities, and passes requests to them. Its contains a list of non-persistent of PredefinedSteps (check [Introducing Object Creation Mechanism](introducing-object-creation-mechanism) ), and a persistent CompositeActivity that contains the domain workflow.
 
 ### Outcome
 **Outcome** implements the document-oriented persistency aspect of Item.
@@ -29,8 +29,8 @@ LifeCycle implements the process-driven aspect of Item. Currently it is implemen
 ### Collection - Relation between Entities
 
 
-Introducing Object Creation Mechanism 
----------------------------------------
+Introducing Object Creation Mechanism
+-------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Item objects together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
 
 
