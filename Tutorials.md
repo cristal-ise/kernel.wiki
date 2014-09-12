@@ -1,5 +1,5 @@
 Tutorials
 =========
 
-* Basic: Calendar Management tutorial
-* Advanced: Patient Tracking tutorial
+* Basic: [Calendar Management tutorial](Calendar Management Description)
+* Advanced: [Patient Tracking tutorial](Patient Tracking Description)
