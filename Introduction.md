@@ -10,17 +10,17 @@ Packages supporting Desc-Driven Approach
 ----------------------------------------
 The cristalise-kernel has packages to implement the description-aware functionalities common to many software systems. This list of packages is the result of careful and gradual re-factoring and abstraction of the original Cristal software elements. 
 
-### Entity
+#### Entity
 * **Item** is the heart of cristalise-kernel as it abstracts business objects and their logic into _process-driven_, _version-controlled_ and _document-oriented_ data that are managed on-the-fly for specific user domains. Item is fully audited as it stores all Events generated during the execution of its LifeCycle. Items are also communication end-points (CORBA) and have unique ids to lookup them in a distributed environment.
 
 * **Agent** is an Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item.
 
 
-### Property
+#### Property
 * **Property** is a name and string value pair associated with Item or Agent. They are used for identification and typing, and for domain specific naming.
 
 
-### LifeCycle 
+#### LifeCycle 
 LifeCycle implements the process-driven aspect of Item. It holds the domain specific logic required by the business object. Currently it is implemented as a extremely flexible Workflow.
 
 * **Composite Activity** contains complete layout for all Activities (Elementary or Composite), connected in a directed graph that enforces the execution order of the constituent Activities. 
@@ -31,8 +31,8 @@ LifeCycle implements the process-driven aspect of Item. It holds the domain spec
 
 * **State Machine** defines the 
 
-### Outcome
-* **Outcome** implements the document-oriented persistency aspect of Item.
+#### Outcome
+Outcome implements the document-oriented persistency aspect of Item.
 
 ### Collection
 **Collection** declares relationships between Items. Each collection has a name, and holds properties. Each Item is referenced by a Slot object, which holds additional properties about the link. 
