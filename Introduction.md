@@ -15,8 +15,6 @@ The cristalise-kernel has packages to implement the description-aware functional
 
 * **Agent** is an Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item.
 
-
-#### Property
 * **Property** is a name and string value pair associated with Item or Agent. They are used for identification and typing, and for domain specific naming.
 
 
@@ -45,12 +43,18 @@ Introducing Object Creation Mechanism
 -------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Item objects together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
 
+PredefinedSteps to create create Items ...
+
 ### Item Creation
+
 Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description Item.
 
-### Agent Creation
+On creation, an Item contains no Events, Outcomes or Viewpoints. These are explicitly generated later during execution of its workflow processes. Initially an Item contains Properties to identify it, its Workflow and any Collections it may need, with all slots empty. The initial set of Properties are created in the process of rendering a property input form (which is user editable) by exploiting the Property Description (itself an Outcome stored in the Item Description), and submitting it as an Activity Outcome of the description Item. It is this standardised and managed treatment of the workflow-driven, version controlled 'Items’ that is novel in a description-driven system and enables the flexibility of such systems.
 
-### Workflow Creation - PredefinedSteps
+### Agent Creation
+How Roles are defined and used to create an Agent???
+
+### Workflow Creation
 
 Instantiated from a self-contained CompositeActivity Description Item.
 
@@ -66,3 +70,4 @@ Guidelines to use DDF for software development
 
 Pros and Cons of DDF
 --------------------
+
