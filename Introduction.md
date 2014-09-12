@@ -11,6 +11,8 @@ Packages supporting Desc-Driven Approach
 The cristalise-kernel has packages to implement the description-aware functionalities common to many software systems. This list of packages is the result of careful and gradual re-factoring and abstraction of the original Cristal software elements. 
 
 #### Entity
+Entity implements the fundamental building-blocks of DDF, like Object in an OO language.
+
 * **Item** is the heart of cristalise-kernel as it abstracts business objects and their logic into _process-driven_, _version-controlled_ and _document-oriented_ data that are managed on-the-fly for specific user domains. Item is fully audited as it stores all Events generated during the execution of its LifeCycle. Items are also communication end-points (CORBA) and have unique ids to lookup them in a distributed environment.
 
 * **Agent** is an Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item.
@@ -42,6 +44,8 @@ Outcome implements the document-oriented persistency aspect of Item.
 Introducing Object Creation Mechanism
 -------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Item objects together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
+
+----- notes bellow
 
 PredefinedSteps to create create Items ...
 
