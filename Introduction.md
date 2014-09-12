@@ -11,7 +11,7 @@ Packages supporting Desc-Driven Approach
 The cristalise-kernel has packages to implement the description-aware functionalities common to many software systems. This list of packages is the result of careful and gradual re-factoring and abstraction of the original Cristal software elements. 
 
 ### Entity
-**Item** is the heart of cristalise-kernel as it abstracts business objects and their logic into **process-driven**, **version-controlled** and **document-oriented** data that are managed on-the-fly for specific user domains. Item is fully audited as it stores all Events generated during the execution its LifeCycle. Items are also communication end-points (CORBA) and have unique ids to lookup them in a distributed environment.
+**Item** is the heart of cristalise-kernel as it abstracts business objects and their logic into _process-driven_, _version-controlled_ and _document-oriented_ data that are managed on-the-fly for specific user domains. Item is fully audited as it stores all Events generated during the execution its LifeCycle. Items are also communication end-points (CORBA) and have unique ids to lookup them in a distributed environment.
 
 **Agent** is Item with Roles to authorise it to execute the Steps defined in the LifeCycle of a given Item
 
