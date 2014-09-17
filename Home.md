@@ -5,6 +5,7 @@ Cristalise-kernel is a Framework to support the Description-Driven software deve
 
 * [[Getting started]]
 * [[Introduction]]
+* [[Technical Introduction]]
 * [[Tutorials]]
 * [[API]]
 * [[Selected papers]]
