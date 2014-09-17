@@ -1,6 +1,7 @@
+This is a 'gentle' introduction to the Description-Driven Framework as it does not use the meta-modelling theory to explain the concepts. It is is entirely based on the packages, classes and files available in the cristalise-kernel project.
+
 History of Description-Driven Framework
 ---------------------------------------
-
 The idea of Description-Driven Framework was originated from the system called [CRISTAL](http://proj-cristal.web.cern.ch/proj-cristal/) which was developed at CERN to manage the construction of the CMS/ECAL detector. Due to the scientific nature and the extended time-scale of the construction (5+ years), the users (physicists/engineers) wanted to gradually define and evolve detector elements, their data structures, construction steps and scientific calculations in order to produce the best possible device. In order to meet these requirements the team had to develop a system which could **cope with change** by design. Such unique constraint has inspired the research and development teams at UWE/CERN to design and develop a so-called Description-Driven System in which all logic and data structures have “descriptions” which can be modified and versioned to reflect changes required by physicists.
 
 The original Cristal software was a fully functional Description-Driven System, it had to be configured and installed so it could be used like a CRM or WFM system. On the other hand the current version of cristalise-kernel offers building blocks to build fully functional description-driven system hence the name Description-Driven Framework (DDF).
@@ -51,7 +52,6 @@ The most important functionality of cristalise-kernel is the ability to read des
 
 XML is the Enabling Technology
 ==============================
-
 XML is the key technology in cristalise-kernel, for two reasons; firstly several libraries exists to marshall/unmarshall Java objects to/from XML, meaning workflows can store and version Outcomes/Documents easily and secondly XML can be described using XML Schema, which is itself XML. Consequently, every object and piece of domain specific data, from product characterization data and its definitions, to workflow, to workflow description, application logic scripts, and collection definitions are stored in the same way, as XML fragments in Items and are consequently simpler to manage and manipulate.
 
 ----- notes 
@@ -61,7 +61,6 @@ XML is the key technology in cristalise-kernel, for two reasons; firstly several
 - Item Creation sequence based on CreateItemFromDescription Predefined Steps
 
 ### Item Creation
-
 Each Item is instantiated with a set of Properties created from the PropertyDescription outcome of its Description Item.
 
 On creation, an Item contains no Events, Outcomes or Viewpoints. These are explicitly generated later during execution of its workflow processes. 
