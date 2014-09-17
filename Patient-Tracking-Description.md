@@ -35,14 +35,23 @@ The diagram bellow could be considered as Analysis diagram that could be used to
 
 ![Patient Record](https://api.genmymodel.com/projects/_Tz-G0C9QEeSxYsF3O4XI1g/diagrams/_Tz-t4i9QEeSxYsF3O4XI1g/svg)
 
+
 ### Patient
 
-### Physician
+- MedicalHistory
+- CheckList
+- Checkup
 
-### Specialist
+### Resource
+
+- Physician
+- Specialist
+- Equipment
+- Calendar
+- Appointment
 
 ### Protocol
 
-### Checkup
-
+- SpecialistType
+- EquipmentType
 
