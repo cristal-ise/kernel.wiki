@@ -80,8 +80,8 @@ Defined as XMLSchema, stored and versioned in an OutcomeDescription Item.
 
 
 
-Futher Reading
---------------
+Further Reading
+---------------
 The following paper explains the full concept of description-driven approach in great details:
 
 [Designing Reusable Systems that Can Handle Change - Description-Driven Systems : Revisiting Object-Oriented Principles](http://eprints.uwe.ac.uk/22532/1/ENASE%20final%20copy%2020140204.pdf)
