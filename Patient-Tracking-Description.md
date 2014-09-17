@@ -1,6 +1,6 @@
 Purpose
 -------
-This is an advanced tutorial for developers and architects. It is expected that you are familiar with the concepts of Description-Driven Approach so please read the [[Introduction]] first. Also knowledge of Java, XML and XSD is required.
+This is an advanced tutorial for developers and architects. It is expected that you are familiar with the concepts of Description-Driven Approach so please read the [[Introduction]] first and potentially papers listed in [Further Reading section](Introduction#further-reading). Also knowledge of Java, XML and XSD is required.
 
 Brief Summary
 -------------
@@ -28,5 +28,9 @@ The functionalities of the system is described in the form of one long scenario.
 10. During the appointment Jean reads medical records of Joe to discuss with him the conclusions ...
 
 
+
+Class Diagram
+-------------
+The diagram bellow could be considered as Analysis diagram that could be used to create the full design. Which means it does not meant to show all the details, but it shall show all the major domain objects and their relationships of a Patient Tracking application.
 
 ![Patient Record](https://api.genmymodel.com/projects/_Tz-G0C9QEeSxYsF3O4XI1g/diagrams/_Tz-t4i9QEeSxYsF3O4XI1g/svg)
