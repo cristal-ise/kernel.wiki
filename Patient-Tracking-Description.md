@@ -34,3 +34,15 @@ Class Diagram
 The diagram bellow could be considered as Analysis diagram that could be used to create the full design. Which means it does not meant to show all the details, but it shall show all the major domain objects and their relationships of a Patient Tracking application.
 
 ![Patient Record](https://api.genmymodel.com/projects/_Tz-G0C9QEeSxYsF3O4XI1g/diagrams/_Tz-t4i9QEeSxYsF3O4XI1g/svg)
+
+### Patient
+
+### Physician
+
+### Specialist
+
+### Protocol
+
+### Checkup
+
+
