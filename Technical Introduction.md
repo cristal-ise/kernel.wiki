@@ -1,7 +1,7 @@
-This is a 'gentle' introduction to the Description-Driven Framework as it does not use the meta-modelling theory to explain the concepts. It is is entirely based on the packages, classes and files available in the cristalise-kernel project.
+This is a 'gentle' technical introduction to the Description-Driven Framework as it does not use the meta-modelling theory to explain the concepts. It is is entirely based on the packages, classes and files available in the cristalise-kernel project.
 
-History of Description-Driven Framework
----------------------------------------
+History of Description-Driven Framework: Copy with Change
+---------------------------------------------------------
 The idea of Description-Driven Framework was originated from the system called [CRISTAL](http://proj-cristal.web.cern.ch/proj-cristal/) which was developed at CERN to manage the construction of the CMS/ECAL detector. Due to the scientific nature and the extended time-scale of the construction (5+ years), the users (physicists/engineers) wanted to gradually define and evolve detector elements, their data structures, construction steps and scientific calculations in order to produce the best possible device. In order to meet these requirements the team had to develop a system which could **cope with change** by design. Such unique constraint has inspired the research and development teams at UWE/CERN to design and develop a so-called Description-Driven System in which all logic and data structures have “descriptions” which can be modified and versioned to reflect changes required by physicists.
 
 The original Cristal software was a fully functional Description-Driven System, it had to be configured and installed so it could be used like a CRM or WFM system. On the other hand the current version of cristalise-kernel offers building blocks to build fully functional description-driven system hence the name Description-Driven Framework (DDF).
@@ -9,7 +9,7 @@ The original Cristal software was a fully functional Description-Driven System, 
 
 Packages supporting Desc-Driven Approach
 ----------------------------------------
-The cristalise-kernel has packages to implement the description-aware functionalities common to many software systems. This list of packages is the result of careful and gradual re-factoring and abstraction of the original Cristal software elements. 
+The cristalise-kernel has packages and classes to implement the _description-aware_ functionalities common to many software systems. This list of packages is the result of careful and gradual re-factoring and abstraction of the original Cristal software. 
 
 #### Entity
 Entity implements the fundamental building-blocks of DDF, like Objects in an object-oriented language.
