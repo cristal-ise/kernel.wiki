@@ -49,11 +49,16 @@ Introducing Object Creation Mechanism
 -------------------------------------
 The most important functionality of cristalise-kernel is the ability to read descriptions to initialise Items together with their constituting objects. In other words Item objects are instantiated from the Item class and are initialised from 'Description' objects. You may have noticed that in the section before there was no separate Description package because **Description objects are Item objects** as well.
 
-XML is the key technology in cristalise-kernel, for two reasons; firstly several libraries exists to marshall/unmarshall Java objects to/from XML, meaning workflows can store and version Documents easily and secondly XML can be described using XML Schema, which is itself XML. Consequently, every object and piece of domain specific data, from product characterization data and its definitions, to workflow, to workflow description, application logic scripts, and collection definitions are stored in the same way, as XML fragments in Items and are consequently simpler to manage and manipulate.
+XML is the Enabling Technology
+==============================
 
------ notes bellow
+XML is the key technology in cristalise-kernel, for two reasons; firstly several libraries exists to marshall/unmarshall Java objects to/from XML, meaning workflows can store and version Outcomes/Documents easily and secondly XML can be described using XML Schema, which is itself XML. Consequently, every object and piece of domain specific data, from product characterization data and its definitions, to workflow, to workflow description, application logic scripts, and collection definitions are stored in the same way, as XML fragments in Items and are consequently simpler to manage and manipulate.
 
-PredefinedSteps to create create Items ...
+----- notes 
+- provide elementary building blocks of Descriptions
+- explain how Descriptions are used to create Item and associate objects
+- explain why Predefined Steps are essential
+- Item Creation sequence based on CreateItemFromDescription Predefined Steps
 
 ### Item Creation
 
@@ -67,11 +72,13 @@ Initially an Item contains Properties to identify it, its Workflow and any Colle
 How Roles are defined and used to create an Agent???
 
 ### Workflow Creation
-
 Instantiated from a self-contained CompositeActivity Description Item.
 
 ### Outcome
 Defined as XMLSchema, stored and versioned in an OutcomeDescription Item.
+
+
+
 
 Futher Reading
 --------------
@@ -86,3 +93,4 @@ Guidelines to use DDF for software development
 
 Pros and Cons of DDF
 --------------------
+
