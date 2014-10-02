@@ -1,4 +1,4 @@
-h1. The CRISTAL API
+# The CRISTAL API
 
 This documentation should be the most up-to-date available. Be sure to check the source:changelog to be sure.
 
