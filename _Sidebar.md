@@ -4,6 +4,4 @@
 * [[Introduction]]
 * [[Technical Introduction]]
 * [[Tutorials]]
-    -  Advanced: [Patient Tracking](Patient Tracking Description)
-        - [Cristalised](Patient Tracking Cristalised)
-        - [Implementation](Patient Tracking Implementation)
+    -  Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
