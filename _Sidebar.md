@@ -3,5 +3,5 @@
 * [[Getting Started]]
 * [[Introduction]]
 * [[Technical Introduction]]
-* [[Tutorials]]
+* Tutorials
     -  Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
