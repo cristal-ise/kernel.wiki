@@ -14,11 +14,8 @@ These properties configure a server or client with particular parameters for a c
 | ItemServer.Console.port | The port on which the debugging server is listening. | 88 |
 | ItemServer.HTTP.port | The port of the experimental HTTP item server | 8000 | 
 | ItemServer.iiop | Port for the CORBA ORB | 1500 | 
-| LDAP.host
-LDAP.port | The hostname and port of the server running the OpenLDAP instance | cristal2.cern.ch
-389 |
-| LDAP.user
-LDAP.password | Connection parameters for the server to log in as the root user	cn=Manager,o=cern,c=ch | password |
+| LDAP.host <br> LDAP.port | The hostname and port of the server running the OpenLDAP instance | cristal2.cern.ch <br> 389 |
+| LDAP.user <br> LDAP.password | Connection parameters for the server to log in as the root user |	cn=Manager,o=cern,c=ch <br> password |
 | LDAP.GlobalPath | The DN of the top level node on the LDAP server | o=cern,c=ch | 
 | LDAP.RootPath | The LDAP DN of the root for all Cristal centres | cn=Cristal | 
 | LDAP.LocalPath | The root DN of this particular Local Centre | cn=dev | 
