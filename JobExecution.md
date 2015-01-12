@@ -48,7 +48,9 @@ These may be read and/or written using get/set methods in the Job:
 
 This code sample creates a new Script Item using the cristal-dev ScriptFactory, by fetching a Job from its ItemProxy, setting the required Outcome, and executing the Job using an AgentProxy (obtained during [[Authentication|login]]):
 
-	ItemProxy scriptFactory = (ItemProxy)Gateway.getProxyManager().getProxy(new DomainPath("/desc/dev/ScriptFactory");
-	Job createJob = scriptFactory.getJobByName("CreateNewScript");
-	createJob.setOutcome("<NewDevObjectDef><ObjectName>MyNewScript</ObjectName><SubFolder/></NewDevObjectDef>");
-	agent.execute(createJob);
+```java
+ItemProxy scriptFactory = (ItemProxy)Gateway.getProxyManager().getProxy(new DomainPath("/desc/dev/ScriptFactory");
+Job createJob = scriptFactory.getJobByName("CreateNewScript");
+createJob.setOutcome("<NewDevObjectDef><ObjectName>MyNewScript</ObjectName><SubFolder/></NewDevObjectDef>");
+agent.execute(createJob);
+```
