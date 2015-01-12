@@ -10,18 +10,22 @@ To explore this data, the EntityProxy.getContents method may be used, or the Tra
 
 Client processes should be and usually are restricted to read-only access to ClusterStorage providers, so may not write directly. All writing is done through Activity execution. Normal domain activity execution will result in a new Event and a change of state in the Item lifecycle. When required, Outcomes and Viewpoints will be written too. All other manipulations of Item data is achieved through the [[PredefinedStep]]s - special Activities that run extra logic in the server when they are executed. No other direct manipulation is possible, so all client actions are traced.
 
-	e.g. Getting every property of an Item:
+```java
+e.g. Getting every property of an Item:
 
-	// resolve the path
-	DomainPath path= new DomainPath("/desc/dev/ScriptFactory");
-	// get the item proxy
-	ItemProxy proxy = (ItemProxy)Gateway.getProxyManager().getProxy(path);
-	// get the contents of the 'Property' cluster
-	String[] propNames = proxy.getContents(ClusterStorage.PROPERTY);
-	for (String propName: propNames) {
-		String propVal = proxy.getProperty(propName);
-		System.out.println("Property "+propName+" is "+propVal);
-	}
+// resolve the path
+DomainPath path= new DomainPath("/desc/dev/ScriptFactory");
+
+// get the item proxy
+ItemProxy proxy = (ItemProxy)Gateway.getProxyManager().getProxy(path);
+
+// get the contents of the 'Property' cluster
+String[] propNames = proxy.getContents(ClusterStorage.PROPERTY);
+for (String propName: propNames) {
+	String propVal = proxy.getProperty(propName);
+	System.out.println("Property "+propName+" is "+propVal);
+}
+```
 
 ## The Proxy API
 
@@ -45,18 +49,20 @@ MemberSubscriptions are configured with a preload flag which indicates whether t
 
 e.g. to load all properties and subscribe to all Property changes in an Item
 
-	// resolve the path
-	DomainPath path= new DomainPath("/desc/dev/ScriptFactory");
-	// get the item proxy
-	ItemProxy proxy = (ItemProxy)Gateway.getProxyManager().getProxy(path);
-	proxy.subscribe(new MemberSubscription<Property>(this, ClusterStorage.PROPERTY, true));
+```java
+// resolve the path
+DomainPath path= new DomainPath("/desc/dev/ScriptFactory");
+// get the item proxy
+ItemProxy proxy = (ItemProxy)Gateway.getProxyManager().getProxy(path);
+proxy.subscribe(new MemberSubscription<Property>(this, ClusterStorage.PROPERTY, true));
 
-	..
+..
 
-	public void add(Property prop) {
-		//process new or updated property
-	}
+public void add(Property prop) {
+	//process new or updated property
+}
 
-	public void remove(String id) {
-		//process removed property
-	}
+public void remove(String id) {
+	//process removed property
+}
+```
