@@ -1,0 +1,1 @@
+The TransactionManager is the primary point of entry into the ClusterStorage persistency system of CRISTAL. It wraps the [[ClusterStorageManager]], which manages each data store, but adds the ability for the CRISTAL server to lock Items for writing, and collect each local object in a labelled transaction to be committed atomically, or rolled back if an error occurs.
