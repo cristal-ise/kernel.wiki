@@ -9,7 +9,7 @@ Features:
  ** getObject method of [[ItemProxy]]
  ** [[EntityProxyObserver]] subscriptions.
 
-h2. Kernel C2KLocalObjects
+## Kernel C2KLocalObjects
 
 Aside from its [[SystemKey]] and [[DomainPath]]s, all Item and Agent structure and function are held in C2KLocalObjects. This is a key feature of their described nature. 
 
