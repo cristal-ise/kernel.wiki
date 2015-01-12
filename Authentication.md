@@ -6,7 +6,7 @@ For server processes, the connect() method that takes no arguments which attempt
 
 ## Connecting to CRISTAL from a Java
 
-To use CRISTAL from a Java program, the [[Gateway]] class must be initialized with a set of [[CRISTAL_Properties]], then passed credentials to authenticate.
+To use CRISTAL from a Java program, the [[Gateway]] class must be initialized with a set of [[properties|CRISTAL_Properties]], then passed credentials to authenticate.
 
 	Properties props = new Properties(propsFile);
 	Gateway.init(props);
@@ -32,7 +32,7 @@ The Gateway should be closed prior to the process exiting. This will disconnect 
 
 source:/src/main/java/com/c2kernel/process/AbstractMain.java
 
-A [[Command-line_Arguments|command-line]] parser exists in CRISTAL to initialize the CRISTAL Properties object by merging a connection-specific config file (called a 'CRISTAL Local Centre' file, or CLC) with client/server specific config. It also provides logging options. It can be used by either extending the StandardClient class, or by accessing AbstractMain.readC2KArgs directly.
+A [[command-line|Command-line_Arguments]] parser exists in CRISTAL to initialize the CRISTAL Properties object by merging a connection-specific config file (called a 'CRISTAL Local Centre' file, or CLC) with client/server specific config. It also provides logging options. It can be used by either extending the StandardClient class, or by accessing AbstractMain.readC2KArgs directly.
 
 In your main():
 
