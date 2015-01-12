@@ -29,7 +29,7 @@ This section details the objects that are created during CRISTAL process creatio
 
 _Singletons that CRISTAL processes use to find and communicate with Items_
 
-1.  [[Properties|CRISTAL_Properties]] - Cristal process properties. Origin, usage and standard sets.
+1.  [[Properties|ObjectProperties]] - Cristal process properties. Origin, usage and standard sets.
 1.  [[Lookup]] - Item and Agent Directory. Paths and resolution.
 1.  [[TransactionManager|ClusterStorageManager#TransactionManager]] - Persistency of Cristal local objects.
 1.  [[ProxyManager]] - Client proxies to cristal items and agents.
