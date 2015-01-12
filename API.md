@@ -16,10 +16,10 @@ CRISTAL allows for three types of process:
 When we refer to the 'CRISTAL API' this refers to the client functionality, as the server code should not be modified by end users or developers. As an expansion of the above, client functionality breaks down into five areas:
 
 1. [[Authentication]]
-1. [[ResolvingEntities|Item directory browsing and resolution]]
-1. [[QueryingEntityData|Item data access]]
-1. [[JobExecution|Obtaining and Executing Jobs to submit new Outcomes]]
-1. [[InteractingWithPredefinedSteps|Changing the state of an Item during execution]]
+1. [[Item directory browsing and resolution|ResolvingEntities]]
+1. [[Item data access|QueryingEntityData]]
+1. [[Obtaining and Executing Jobs to submit new Outcomes|JobExecution]]
+1. [[Changing the state of an Item during execution|InteractingWithPredefinedSteps]]
 
 # CRISTAL Process Structure
 
@@ -30,7 +30,7 @@ This section details the objects that are created during CRISTAL process creatio
 _Singletons that CRISTAL processes use to find and communicate with Items_
 
 1. [[Gateway]] - The class that CRISTAL processes initialize, which contains CRISTAL's API singletons.
-1.  [[CRISTAL_Properties|Properties]] - Cristal process properties. Origin, usage and standard sets.
+1.  [[Properties|CRISTAL_Properties]] - Cristal process properties. Origin, usage and standard sets.
 1.  [[Lookup]] - Item and Agent Directory. Paths and resolution.
 1.  [[TransactionManager]] - Persistency of Cristal local objects.
 1.  [[EntityProxyManager]] - Client proxies to cristal items and agents.
@@ -41,10 +41,10 @@ _Singletons that CRISTAL processes use to find and communicate with Items_
 _Bundles of Items that add functionality to a kernel instance_
 
 1. [[ModuleXML]] - structure and syntax of the module xml specification.
-  1. [[Info|ModuleXML#Info]] - Module metadata
-  1. [[Config|ModuleXML#Config]] - Module-supplied configuration properties
-  1. [[Scripts|ModuleXML#Script]] - Scripts that should run during the module's lifecycle.
-  1. [[Imports|ModuleXML#Imports]] - Resources and entities that the module supplies.
+  1. [[ModuleXML#Info|Info]] - Module metadata
+  1. [[ModuleXML#Config|Config]] - Module-supplied configuration properties
+  1. [[ModuleXML#Script|Scripts]] - Scripts that should run during the module's lifecycle.
+  1. [[ModuleXML#Imports|Imports]] - Resources and entities that the module supplies.
 1. [[ModuleItem]] - representation of a module as a Cristal Item.
 
 
