@@ -9,34 +9,45 @@ Client processes use the directory by using Path objects, once the [[Gateway]] h
 
 At their simplest, when the full path of an Item in the directory is know, Paths may be instantiated directly:
 
-	DomainPath myWorkflowPath = new DomainPath("/desc/ActivityDesc/MyWorkflowDef");
+```java
+DomainPath myWorkflowPath = new DomainPath("/desc/ActivityDesc/MyWorkflowDef");
+```
 
 or by system key:
 
-	EntityPath myItemPath = new EntityPath(5);
+
+```java
+EntityPath myItemPath = new EntityPath(5);
+```
 
 If the path or system key of the Item is not known, then Paths can be found using the various search() methods of the [[Lookup]]
 
 If a DomainPath is an alias for an Item, then its EntityPath can be resolved:
 
-	DomainPath myWorkflowPath = new DomainPath("/desc/ActivityDesc/MyWorkflowDef");
-	if (myWorkflowPath.getType() == Path.ENTITY) {
-		EntityPath wfItemPath = myWorkflowPath.getEntity();
-	}
+```java
+DomainPath myWorkflowPath = new DomainPath("/desc/ActivityDesc/MyWorkflowDef");
+if (myWorkflowPath.getType() == Path.ENTITY) {
+	EntityPath wfItemPath = myWorkflowPath.getEntity();
+}
+```
 
 ## Getting Proxies from Paths
 
 An [[ItemProxy]] or [[AgentProxy]] can be obtained from the Gateway [[EntityProxyManager]] singleton from either an EntityPath or a DomainPath that is an alias.
 
-	ItemProxy myProxy = (ItemProxy)Gateway.getProxyManager().getProxy(new DomainPath("/desc/ActivityDesc/MyWorkflowDef"));
+```java
+ItemProxy myProxy = (ItemProxy)Gateway.getProxyManager().getProxy(new DomainPath("/desc/ActivityDesc/MyWorkflowDef"));
+```
 
 AgentProxy contains utility methods for quickly resolving Items, to make scripting easier:
 
-	// by Path
-	agent.getItem("/desc/ActivityDesc/MyWorkflowDef");
+```java	
+// by Path
+agent.getItem("/desc/ActivityDesc/MyWorkflowDef");
 
-	// by system key
-	agent.getItem(6);
+// by system key
+agent.getItem(6);
 
-	// by unique name in the whole directory tree
-	agent.searchItem("MyWorkflowDef");
+// by unique name in the whole directory tree
+agent.searchItem("MyWorkflowDef");
+```
