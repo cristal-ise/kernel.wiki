@@ -1,5 +1,3 @@
-# ResolvingEntities
-
 CRISTAL entities are CORBA objects that could be located in different server processes. They are all registered in a directory which allows client processes to find a particular Item or Agent and communicate with it. The directory consists of two trees:
 
  * Entity - this is the index of all [[Item]]s and [[Agent]]s, indexed by their [[SystemKey]] (an integer ID). [[Properties]] are also stored here for faster browsing and enhanced searching. Each Item and Agent appears only once in this tree.
