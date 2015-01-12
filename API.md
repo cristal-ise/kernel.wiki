@@ -32,7 +32,7 @@ _Singletons that CRISTAL processes use to find and communicate with Items_
 1. [[Gateway]] - The class that CRISTAL processes initialize, which contains CRISTAL's API singletons.
 1.  [[Properties|CRISTAL_Properties]] - Cristal process properties. Origin, usage and standard sets.
 1.  [[Lookup]] - Item and Agent Directory. Paths and resolution.
-1.  [[TransactionManager]] - Persistency of Cristal local objects.
+1.  [[TransactionManager|ClusterStorageManager#TransactionManager]] - Persistency of Cristal local objects.
 1.  [[EntityProxyManager]] - Client proxies to cristal items and agents.
 1.  [[CastorXMLUtility]] - Mapping between Cristal local objects and Schema described XML fragments using the kernel mapfiles.
 
