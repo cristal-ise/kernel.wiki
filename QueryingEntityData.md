@@ -1,5 +1,3 @@
-# QueryingEntityData
-
 ## The Item object model
 
 Data is organized in Items in a tree-like structure under classifying contexts (known as Clusters). Each leaf is an instance of the interface [[C2KLocalObject]]. The first level organizes the objects by their type (Property, Workflow, Event etc), and below this some types have a further substructure.
