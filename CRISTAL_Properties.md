@@ -5,7 +5,7 @@ Listed below are the currently supported CRISTAL properties.
 These properties configure a server or client with particular parameters for a centre e.g. connection settings. They are usually collected in a 'clc' file which defined the centre.
 
 
-|_. Property |_. Description |_. Example value |
+| Property | Description | Example value |
 |------------|---------------|-----------------|
 | Authenticator | Object or classname of the authentication manager that will be used by Gateway.connect to authenticate the user and pass their credentials to other Gateway components | LDAPAuthManager or instance |
 | Lookup | Object or classname of the naming and directory manager to use | LDAPLookup or instance |
