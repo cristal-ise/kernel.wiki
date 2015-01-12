@@ -11,12 +11,11 @@ Most Predefined Steps take a standard outcome: PredefinedStepOutcome, which defi
 From a Script, two AgentProxy methods exist to simplify the calling of Predefined Steps.
 
 * execute(ItemProxy item, String stepName, String... params) - call the Predefined Step referenced by 'stepName' with the parameters given in a String array. The PredefinedStepOutcome will be assembled automatically.
-
 e.g. adding an Item to the collection of another
 
 	agent.execute(item, "AddMemberToCollection", "members", otherItemProxy.getSystemKey());
 
 * execute(ItemProxy item, String stepName, C2KLocalObject obj) - call the Predefined Step referenced by 'stepName' with one parameter containing the XML marshalled form of the object given in 'obj'. This is an administrative method used to directly replace Item objects through the Steps 'ReplaceDomainWorkflow' and 'AddC2KObject'. Most scripts should use the first method, which better protects the Items from invalid data, and provides better traceability.
-
 e.g. creating a new Dependency collection in an Item
+
 	agent.execute(item, "AddC2KObject", new Dependency("members");
