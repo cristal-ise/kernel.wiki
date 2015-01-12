@@ -6,7 +6,7 @@ These properties configure a server or client with particular parameters for a c
 
 
 | Property | Description | Example value |
-|------------|---------------|-----------------|
+|----------|-------------|---------------|
 | Authenticator | Object or classname of the authentication manager that will be used by Gateway.connect to authenticate the user and pass their credentials to other Gateway components | LDAPAuthManager or instance |
 | Lookup | Object or classname of the naming and directory manager to use | LDAPLookup or instance |
 | ItemServer.name | Hostname of machine on which the Cristal Java VM runs | cristal2.cern.ch |
@@ -28,7 +28,8 @@ LDAP.password | Connection parameters for the server to log in as the root user	
 
 These properties configure server or client processes. Some are included in module definitions.
 
-|_. Property |_. Server/Client |_. Description |_. Example value |
+| Property | Server/Client | Description | Example value |
+|----------|---------------|-------------|---------------|
 | ClusterStorage | Both | Ordered list of implementation of the ClusterStorage interface that Cristal will use for storage of item local objects. Precedence is left to right. If package name is not supplied, com.c2kernel.persistency is implied | LDAPClusterStorage, XMLClusterStorage |
 | NextKeyManager | Server | Object or classname of the system key sequence manager | LDAPNextKeyManager or instance |
 | LocalCentre (not used in 3.0) | Both | The centre to connect to/start as. Avoids having to specify the clc file in the arguments. | MyCentre | 
