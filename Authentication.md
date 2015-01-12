@@ -6,26 +6,32 @@ For server processes, the connect() method that takes no arguments which attempt
 
 To use CRISTAL from a Java program, the [[Gateway]] class must be initialized with a set of [[properties|CRISTAL_Properties]], then passed credentials to authenticate.
 
-	Properties props = new Properties(propsFile);
-	Gateway.init(props);
-	AgentProxy agent = Gateway.connect("user", "hunter2");
+```java
+Properties props = new Properties(propsFile);
+Gateway.init(props);
+AgentProxy agent = Gateway.connect("user", "hunter2");
+```
 
 At this point, all of the CRISTAL singleton manager objects will be properly initialized, and can be accessed in the Gateway.
 
 In a multi-user environment such as a web server, the connect method can be called without credentials, to default to whichever generic credentials exist in the properties set. Then the login() method is used to authenticate and obtain an AgentProxy for each user without affecting the Gateway singletons. This AgentProxy may be stored with its user's context in your application (e.g. the session).
 
-	Properties props = new Properties(propsFile);
-	Gateway.init(props);
-	Gateway.connect("user", "hunter2");
 
-	...
+```java
+Properties props = new Properties(propsFile);
+Gateway.init(props);
+Gateway.connect("user", "hunter2");
 
-	AgentProxy agent = Gateway.login("user", "hunter2");
+...
+
+AgentProxy agent = Gateway.login("user", "hunter2");
+```
 
 The Gateway should be closed prior to the process exiting. This will disconnect from all databases, and stop any CRISTAL threads.
 
-	Gateway.close()
-
+```java	
+Gateway.close();
+```
 ## Initializing a CRISTAL process using AbstractMain
 
 source:/src/main/java/com/c2kernel/process/AbstractMain.java
@@ -34,7 +40,9 @@ A [[command-line|Command-line_Arguments]] parser exists in CRISTAL to initialize
 
 In your main():
 
+```java
 	Gateway.init(readC2KArgs(args));
+```
 
 ## Creating a UserCode process (Job consumer)
 
@@ -44,6 +52,6 @@ A UserCode process is a worker process. If an Agent Role is configured to push a
 
 By default, a UserCodeProcess executes every START and COMPLETE job it receives, relying on Scripts defined in the Activities to generate Outcomes. Developers may alter this behaviour by overriding the following methods:
 
-* public boolean assessStartConditions(Job job) - returns true if this process should execute the START job. Note that if 'false' is returned, this process will not get another chance to execute that job until it is restarted or the Job is reissued by a change in Workflow state.
-* public void runUCLogic(Job job) - perform the actions required by the Activity, assign the resulting Outcome to the given Job, and then execute it using the 'agent' member.
+* `public boolean assessStartConditions(Job job)` - returns true if this process should execute the START job. Note that if 'false' is returned, this process will not get another chance to execute that job until it is restarted or the Job is reissued by a change in Workflow state.
+* `public void runUCLogic(Job job)` - perform the actions required by the Activity, assign the resulting Outcome to the given Job, and then execute it using the 'agent' member.
 
