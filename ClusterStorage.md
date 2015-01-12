@@ -1,11 +1,11 @@
-Persistency in CRISTAL is implemented using ClusterStorage objects, which are organized using the [[ClusterStorageManager]]. Almost every piece of data associated with a CRISTAL Entity (Item or Agent) are stored this way, except for its [[Lookup]] data ([[EntityPath]]s and [[DomainPath]]s).
+Persistency in CRISTAL is implemented using ClusterStorage objects, which are organized using the [[ClusterStorageManager]]. Almost every piece of data associated with a CRISTAL Entity (Item or Agent) are stored this way, except for its [[Lookup]] data ([[ItemPath]]s and [[DomainPath]]s).
 
 ClusterStorages declare their support for reading and/or writing one or more types of [[C2KLocalObject]]. Each type is stored under a particular path pattern. The:
 
 | C2KLocalObject type | Storage Path |
 |---------------------|--------------|
 | [[Property]] | /Property/<Name> |
-| [[Collection]] | /Collection/<Name> |
+| [[Collection]] | /Collection/<Collection version>/<Name> |
 | [[Workflow]] | /LifeCycle/Workflow |
 | [[Outcome]] | /Outcome/<Schema Name>/<Schema Version>/<Event ID> |
 | [[Event]] | /AuditTrail/<Event ID> |
