@@ -6,6 +6,7 @@ These properties configure a server or client with particular parameters for a c
 
 
 |_. Property |_. Description |_. Example value |
+|------------|---------------|-----------------|
 | Authenticator | Object or classname of the authentication manager that will be used by Gateway.connect to authenticate the user and pass their credentials to other Gateway components | LDAPAuthManager or instance |
 | Lookup | Object or classname of the naming and directory manager to use | LDAPLookup or instance |
 | ItemServer.name | Hostname of machine on which the Cristal Java VM runs | cristal2.cern.ch |
