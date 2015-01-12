@@ -1,5 +1,3 @@
-# InteractingWithPredefinedSteps
-
 Standard Job execution serves to collect Events and Outcomes as the Item's lifecycle progresses, but do not alter any other Item data such as Properties or Collections. Client processes may not alter this data directly, as they have no write access to the kernel objects, so a special mechanism is required to allow client processes to perform changes to Item structures in a traceable way. This mechanism is provided through special Activities called [[PredefinedStep]]s.
 
 Predefined Steps are held in a parallel container to the Item's domain lifecycle in the Workflow object. They are not persistent - they are all permanently available to Agents with permission to call them. They are not visible or schedulable in the ordinary domain workflow, and they are never returned in job queries. They are intended to be called from Scripts, run during the execution of domain Activities, which take an Outcome from an Agent, validate and process it, then call Predefined Steps with the processed data which will perform the required changes to the Item.
