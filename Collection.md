@@ -1,0 +1,1 @@
+Collections are C2KLocalObjects that declare relationships between Items. Each collection has a name, and holds properties. Each Item is referenced by a Slot object, which holds additional properties about the link.
