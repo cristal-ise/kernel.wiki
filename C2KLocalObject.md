@@ -5,9 +5,9 @@ Features:
  * Marshalling as XML and unmarshalling from XML back to the original object using a [[CastorXMLUtility]]. Mapfiles can be supplied for use in modules in object storage in [[Outcome]]s.
  * Persistency. All objects handled by the [[ClusterStorageManager]]. 
  * Data transmission. Returned by:
- ** queryData method of [[Item]]
- ** getObject method of [[ItemProxy]]
- ** [[EntityProxyObserver]] subscriptions.
+   * queryData method of [[Item]]
+   * getObject method of [[ItemProxy]]
+   * [[EntityProxyObserver]] subscriptions.
 
 ## Kernel C2KLocalObjects
 
