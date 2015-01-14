@@ -1,0 +1,1 @@
+The unique identifier of an Item, used in Item resolution and remote calls. In previous versions this was an integer tracked by a special sequence in the LDAP tree, but this has been replaced with a Class 4 UUID. Over CORBA calls, this is serialized as two 64-bit integers, defined in CORBA in the `SystemKey` struct.
