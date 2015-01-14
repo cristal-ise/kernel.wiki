@@ -1,0 +1,14 @@
+An Item must have one or more entries in the domain directory to be able to be located and accessed. A single path in this directory is called a Domain Path. Each path contains the full path from the directory root to the Item, and the last component should correspond to the Item's property 'Name'.
+
+There are some structures in the domain tree which hard-coded by the kernel and populated during boot. They are:
+
+| Root | Contents |
+|------|----------|
+| /desc / | Descriptions |
+| /desc/ActivityDesc | [[Activity]] and [[CompositeActivity]] descriptions |
+| /desc/OutcomeDesc | [[XMLSchema]] Items |
+| /desc/Script | [[Script]] Items |
+| /desc/StateMachine | [[StateMachine]] Items |
+| /desc/modules | [[Module]] Items, created to represent each registered module in the server |
+| /agent | Agents, underneath subfolders for Roles. These are special subclasses of DomainPaths, known as RolePaths |
+| /servers | [[Server Items|ServerItem]], representing kernel Server instances. |
