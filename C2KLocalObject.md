@@ -1,4 +1,4 @@
-Every persistent object that can be stored in the context of an item implements the interface C2KLocalObject. They must be serializable to XML using CASTOR for storage and transmission. They are identified by a Name, and declare which [[ClusterStorage]] type they implement. Not all C2KLocalObjects are stored explicitly in Item Clusters, but are instead only store in Outcomes. These objects return null as their cluster type.
+Every persistent object that can be stored in the context of an item implements the interface C2KLocalObject (historically representing 'CRISTAL 2 Kernel Local Object'). They must be serializable to XML using CASTOR for storage and transmission. They are identified by a Name, and declare which [[ClusterStorage]] type they implement. Not all C2KLocalObjects are stored explicitly in Item Clusters, but are instead only store in Outcomes. These objects return null as their cluster type.
 
 Features:
 
