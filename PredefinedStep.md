@@ -39,7 +39,9 @@ These steps are specialized Agent steps, that are only available in the Agent pr
 
 The following operations are available in all Items, but their use is restricted to Agents who hold the 'Admin' role because they can bypass restrictions imposed by other steps, such as the mutable check in 'WriteProperty'. They are intended for special administrative interventions that should still be recorded.
 
-|_. Name |_. Category  |_. Purpose |_. Parameters |_. Since |
+
+| Name | Category | Purpose | Parameters | Since |
+|------|----------|---------|------------|-------|
 | ReplaceDomainWorkflow | Workflow | Overwrite the domain workflow with the supplied new version | *1:* The XML marshalled domain CompositeActivity | version:2.0 |
 | AddC2KObject | [[Storage]] | Adds or overwrites a C2Kernel object for this Item | *1:* The XML marshalled C2KObject | version:2.0 (Admin only since version:3.0) |
 | RemoveC2KObject | Storage | Removes the named C2Kernel object from this Item | *1:* The local path of the object to remove | version:2.0 (Admin only since version:3.0) |
