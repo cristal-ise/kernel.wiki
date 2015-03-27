@@ -8,19 +8,19 @@ The Server predefined step container was introduced in version 2.2, to hold glob
 
 | Name | Category | Purpose | Parameters | Since |
 |------|----------|---------|------------|-------|
-| CreateItemFromDescription | [[Instantiation]] | Attempts to instantiate a new Item using this one as its description | *1:* New Item name <br> *2:* The parent domain path to create it in<br>*3:*(optional) Description version to use<br>*4:*(optional) Marshalled PropertyArrayList of initial property values | version:2.0 <br>version:3.0 - Param 3 (Issue #212), Param 4 (Issue #215) |
+| CreateItemFromDescription | [[Instantiation]] | Attempts to instantiate a new Item using this one as its description | *1:* New Item name <br> *2:* The parent domain path to create it in<br>*3:*(optional) Description version to use<br>*4:*(optional) Marshalled PropertyArrayList of initial property values | version:2.0 <br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #212), Param 4 (Issue #215) |
 | AssignItemToSlot | [[Collection]] | Assigns the referenced entity to a pre-existing slot in a collection of this one | *1:* Collection name <br> *2:* Slot number <br>*3:* Target entity key | version:2.0 |
 | AddDomainPath | [[Lookup]] | Adds a new path to this entity in the Lookup domain tree | *1:* The new path | version:2.0 |
 | RemoveDomainPath | Lookup | Removes an existing path to this Entity from the LDAP domain tree | *1:* The path to remove | version:2.1 |
-| WriteProperty | [[Property]] | Writes or overwrites an Item property | *1:* Property name <br>*2:* Property value | version:2.1 <br> version:3.0 - verifies existence and mutability |
-| WriteViewpoint | [[Viewpoint]] | Points a Viewpoint to a different event | *1:* Schema name <br>*2:* View name<br>*3:* new Event id | version:3.0 |
+| WriteProperty | [[Property]] | Writes or overwrites an Item property | *1:* Property name <br>*2:* Property value | version:2.1 <br> [3.0](/cristal-ise/kernel/releases/tag/3.0) - verifies existence and mutability |
+| WriteViewpoint | [[Viewpoint]] | Points a Viewpoint to a different event | *1:* Schema name <br>*2:* View name<br>*3:* new Event id | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 | Import | Storage | Inserts an arbitrary outcome into this Item | *1:* "schema_version:viewpoint" <br>*2:* XML outcome (CDATA)| version:2.1 |
 | ClearSlot | Collection | De-assigns any item from the given slot of the named collection. Aggregation collections only. | *1:* Collection name <br>*2:* Slot number | version:2.3.2 (Issue #19) |
-| AddMemberToCollection | Collection | Adds the given item to the named collection in a new slot. Dependency collections only. | *1:* Collection name <br>*2:* Target entity key <br>*3:* New slot properties | version:2.3.2 (Issue #19)<br>version:3.0 - Param 3 (Issue #164) |
+| AddMemberToCollection | Collection | Adds the given item to the named collection in a new slot. Dependency collections only. | *1:* Collection name <br>*2:* Target entity key <br>*3:* New slot properties | version:2.3.2 (Issue #19)<br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #164) |
 | RemoveSlotFromCollection | Collection | Removes a given slot from the collection.  | *1:* Collection name <br>*2:* Slot number (can be empty or _-1_ if *3* is supplied) <br>*3:* (optional) Target entity key  | version:2.3.2 (Issue #19) |
-| AddNewSlot | Collection | Creates a new slot in the given aggregation, that holds instances of the given item description  | *1:* Collection name <br>*2:* Item Description key (optional) <br>*3:* (optional) Item Description version | version:2.3.2 (Issue #19) <br>version:3.0 - Param 3 (Issue #212)|
-| AddNewCollectionDescription | Collection | Creates a new collection description in the current item  | *1:* Collection name <br>*2:* Collection type ('Aggregation' or 'Dependency') | version:3.0 (Issue #209) |
-| CreateNewCollectionVersion | Collection | Creates a new collection snapshot version in the current item, with a generated integer ID  | *1:* Collection name | version:3.0 (Issue #212) |
+| AddNewSlot | Collection | Creates a new slot in the given aggregation, that holds instances of the given item description  | *1:* Collection name <br>*2:* Item Description key (optional) <br>*3:* (optional) Item Description version | version:2.3.2 (Issue #19) <br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #212)|
+| AddNewCollectionDescription | Collection | Creates a new collection description in the current item  | *1:* Collection name <br>*2:* Collection type ('Aggregation' or 'Dependency') | [3.0](/cristal-ise/kernel/releases/tag/3.0) (Issue #209) |
+| CreateNewCollectionVersion | Collection | Creates a new collection snapshot version in the current item, with a generated integer ID  | *1:* Collection name | [3.0](/cristal-ise/kernel/releases/tag/3.0) (Issue #212) |
 
 **Collection note:** Dependencies should be managed with AddMemberToCollection & RemoveSlotFromCollection. Aggregation slots assignments are managed with AddItemToSlot and ClearSlot, and Aggregation slots are managed with AddNewSlot & RemoveSlotFromCollection.
 
@@ -30,9 +30,9 @@ These steps are specialized Agent steps, that are only available in the Agent pr
 
 | Name | Category | Purpose | Parameters | Since |
 |------|----------|---------|------------|-------|
-| CreateAgentFromDescription | [[Instantiation]] | Attempts to instantiate a new Agent using this one as its description | *1:* New Agent name <br>*2:* Description version to use <br>*3:* Comma-delimited list of Roles <br>*4:* (optional) Marshalled PropertyArrayList of initial property values | version:3.0 |
-| SetAgentPassword | [[Agent]] | Replaces this Agent's login password in the lookup | *1:* New password | version:3.0 |
-| SetAgentRoles | [[Agent]] | Replaces this Agent's role membership | Each role as a separate parameter | version:3.0 |
+| CreateAgentFromDescription | [[Instantiation]] | Attempts to instantiate a new Agent using this one as its description | *1:* New Agent name <br>*2:* Description version to use <br>*3:* Comma-delimited list of Roles <br>*4:* (optional) Marshalled PropertyArrayList of initial property values | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| SetAgentPassword | [[Agent]] | Replaces this Agent's login password in the lookup | *1:* New password | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| SetAgentRoles | [[Agent]] | Replaces this Agent's role membership | Each role as a separate parameter | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 
 
 ## Administrative Predefined Steps
@@ -43,10 +43,10 @@ The following operations are available in all Items, but their use is restricted
 | Name | Category | Purpose | Parameters | Since |
 |------|----------|---------|------------|-------|
 | ReplaceDomainWorkflow | Workflow | Overwrite the domain workflow with the supplied new version | *1:* The XML marshalled domain CompositeActivity | version:2.0 |
-| AddC2KObject | [[Storage]] | Adds or overwrites a C2Kernel object for this Item | *1:* The XML marshalled C2KObject | version:2.0 (Admin only since version:3.0) |
-| RemoveC2KObject | Storage | Removes the named C2Kernel object from this Item | *1:* The local path of the object to remove | version:2.0 (Admin only since version:3.0) |
+| AddC2KObject | [[Storage]] | Adds or overwrites a C2Kernel object for this Item | *1:* The XML marshalled C2KObject | version:2.0 (Admin only since [3.0](/cristal-ise/kernel/releases/tag/3.0)) |
+| RemoveC2KObject | Storage | Removes the named C2Kernel object from this Item | *1:* The local path of the object to remove | version:2.0 (Admin only since [3.0](/cristal-ise/kernel/releases/tag/3.0)) |
 | Erase (Item only) | Storage | Deletes all objects and domain paths for this item. | None | version:2.1 |
-| RemoveAgent (Agent only) | Storage | Removes this Agent from all Roles, deletes all its objects and removes it from the directory | None | version:3.0 |
+| RemoveAgent (Agent only) | Storage | Removes this Agent from all Roles, deletes all its objects and removes it from the directory | None | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 
 ## Additional Server Predefined Steps
 
@@ -54,12 +54,12 @@ All Items share identical predefined steps but one: the server Item. This Item i
 
 | Name | Category | Purpose | Schema | Since |
 |------|----------|---------|--------|-------|
-| CreateNewItem | Instantiation | Creates a complete Item | source:src/main/resources/boot/OD/Item.xsd | version:2.2 |
-| CreateNewAgent | Instantiation |Creates a complete Agent | source:src/main/resources/boot/OD/Agent.xsd | version:2.2 |
-| CreateNewRole | Instantiation |Creates a new Role | source:src/main/resources/boot/OD/Role.xsd | version:3.0 |
-| AddDomainContext | Lookup |Adds a new context to the domain tree of the lookup | PredefinedStepOutcome: *1:* The new path | version:3.0 |
-| RemoveDomainContext | Lookup |Removes a context from the lookup if empty | PredefinedStepOutcome: *1:* The path to remove | version:3.0 |
-| RemoveRole | Agent |Removes a Role, if it has no Agents | PredefinedStepOutcome: *1:* The role name | version:3.0 |
+| CreateNewItem | Instantiation | Creates a complete Item | [Item.xsd](/cristal-ise/kernel/tree/master/src/main/resources/boot/OD/Item.xsd) | version:2.2 |
+| CreateNewAgent | Instantiation |Creates a complete Agent | [Agent.xsd](/cristal-ise/kernel/tree/master/src/main/resources/boot/OD/Agent.xsd) | version:2.2 |
+| CreateNewRole | Instantiation |Creates a new Role | [Role.xsd](/cristal-ise/kernel/tree/master/src/main/resources/boot/OD/Role.xsd) | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| AddDomainContext | Lookup |Adds a new context to the domain tree of the lookup | PredefinedStepOutcome: *1:* The new path | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| RemoveDomainContext | Lookup |Removes a context from the lookup if empty | PredefinedStepOutcome: *1:* The path to remove | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| RemoveRole | Agent |Removes a Role, if it has no Agents | PredefinedStepOutcome: *1:* The role name | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 
 ## Obsolete Predefined Steps.
 
@@ -67,7 +67,7 @@ The following predefined steps were found in earlier versions of the kernel but 
 
 | Name | Category | Purpose | Parameters | Introduced in | Removed since |
 |------|----------|---------|------------|---------------|---------------|
-| AddStepsFromDescription | [[Workflow]] | Creates the domain workflow from a description | *1:* The name of the CompositeActivityDef to instantiate | version:2.0 | version:3.0 |
+| AddStepsFromDescription | [[Workflow]] | Creates the domain workflow from a description | *1:* The name of the CompositeActivityDef to instantiate | version:2.0 | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 
 ## Calling Predefined Steps
 
