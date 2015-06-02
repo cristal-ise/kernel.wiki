@@ -54,7 +54,8 @@ XML is the Enabling Technology
 ==============================
 XML is the key technology in cristalise-kernel, for two reasons; firstly several libraries exist to marshall/unmarshall Java objects to/from XML, meaning workflows can store and version Outcomes/Documents easily and secondly XML can be described using XML Schema, which is itself XML. Consequently, every object and piece of domain specific data, from product characterisation data and its definitions, to workflow, workflow description, application logic scripts, and collection definitions are stored in the same way, as XML fragments in Items and are consequently simpler to manage and manipulate.
 
------ notes 
+----- bellow text is only notes which needs to be rewritten
+ 
 - provide elementary building blocks of Descriptions
 - explain how Descriptions are used to create Item and associate objects
 - explain why Predefined Steps are essential
