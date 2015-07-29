@@ -1,10 +1,12 @@
 Dependencies
 ------------
 
-CRISTAL is a Java-based application server, which requires a directory server. Optionally, it can store its data in a database. The kernel library itself provides only the description-driven CRISTAL runtime with a very basic set of descriptions, and to obtain a usable server and client additional components will be needed. The project cristalise-dev has been created to provide a CRISTAL application that can introduce users to the creation and management of descriptions, on top of an OpenLDAP directory (provided by cristalise-ldap.jar) and the eXist Native XML Database (using cristalise-xmldb.jar).
+This section describes the basic software needed to run the CRISTAL-ISE server. This guide focuses on using a directory server which can be any LDAP implementation. For this guide OpenLDAP (link) is used. It also uses an XML Database which in this case is eXist (link). However, other options are available but the current version of CRISTAL-ISE has been heavily tested with these components therefore they are recommended for use.
 
-The Cristalise-dev package can be downloaded from:
-http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
+The kernel library itself provides only the CRISTAL-ISE runtime with a very basic set of descriptions, and to obtain a usable server and client additional components will be needed. The project _cristalise-dev_ has been created to provide a CRISTAL-ISE application that can introduce users to the creation and management of descriptions. This is based on an OpenLDAP directory (provided by cristalise-ldap.jar) and the eXist Native XML Database (using cristalise-xmldb.jar).
+
+The _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
+or they can be pulled directly from github.
 
 ### Java 
 
