@@ -3,6 +3,9 @@ Dependencies
 
 CRISTAL is a Java-based application server, which requires a directory server. Optionally, it can store its data in a database. The kernel library itself provides only the description-driven CRISTAL runtime with a very basic set of descriptions, and to obtain a usable server and client additional components will be needed. The project cristalise-dev has been created to provide a CRISTAL application that can introduce users to the creation and management of descriptions, on top of an OpenLDAP directory (provided by cristalise-ldap.jar) and the eXist Native XML Database (using cristalise-xmldb.jar).
 
+The Cristalise-dev package can be downloded from:
+http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
+
 ### Java 
 
 * CRISTAL required Java 1.6 or higher. It works with both the standard Oracle JDK and OpenJDK.
@@ -35,7 +38,15 @@ On Ubuntu e.g. 12.04 release, use the following instructions
 * Set suffix, rootdn, rootpw
 
 
-Running dev server and gui
----------------------------
+Running Cristal-ise Server and Swing UI
+---------------------------------------
 
-To Be Done
+If you haven't already, download the Cristalise-dev demo package from http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip and unzip it.
+
+In the /conf directory, create a 'local.clc' file from the example provided. Edit this with a text editor, and replace the HOSTNAME with your computer name or 'localhost', insert your LDAP parameters into LDAPROOTPATH, LDAPHOSTNAME, LDAPROOTUSER and LDAPPASSWORD, and replace EXISTHOSTNAME, EXISTROOTUSER and EXISTPASSWORD with your eXist-db connection parameters.
+
+You can now start your server in a local console using the 'cristalise-server' bash script or the 'cristalise-server.bat' Windows batch file in the /bin directory. As the server starts, it will import its own bootstrap descriptions, followed by the Cristalise-dev descriptions that you will use to create your own.
+
+Launch the Swing UI using the 'cristalise-gui' bash script or the 'cristalise-gui.bat' Windows batch file. Log in with the demo Cristalise-dev agent, username: dev, password: test. 
+
+Now you can explore the bundled descriptions in the domain tree on the left. In /desc/dev you will find the bundled factories that you can use to create workflows, schemas, scripts and Item descriptions.
