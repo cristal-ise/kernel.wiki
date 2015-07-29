@@ -42,27 +42,26 @@ On Ubuntu e.g. 12.04 release, use the following instructions
 
 The final version of your slapd.conf should look something like this (the bold is where you need to make changes) : 
 
-#
-# THIS IS A COMMENT
-#
+    #
+    # THIS IS A COMMENT
+    #
 
-include		/etc/ldap/schema/core.schema
-**include 	/etc/ldap/schema/cristal.schema**
+    include		/etc/ldap/schema/core.schema
+    **include 	        /etc/ldap/schema/cristal.schema**
 
-pidfile		/var/run/slapd/slapd.pid
-argsfile	/var/run/slapd/slapd.args
+    pidfile		/var/run/slapd/slapd.pid
+    argsfile	        /var/run/slapd/slapd.args
 
-modulepath	/usr/lib/ldap/
-moduleload     back_bdb.so	
+    modulepath	        /usr/lib/ldap/
+    moduleload          back_bdb.so	
 
-database	bdb
-**suffix		"o=cern,c=ch"**
-**rootdn		"cn=Manager,o=cern,c=ch"**
-**rootpw		slap**
-directory	/var/lib/ldap
-index	objectClass	eq
-index	cn 		eq,pres,sub
-
+    database	         bdb
+    **suffix		     "o=cern,c=ch"**
+    **rootdn		     "cn=Manager,o=cern,c=ch"**
+    **rootpw		    slap**
+    directory	     /var/lib/ldap
+    index	objectClass	eq
+    index	cn 		eq,pres,sub
 
 
 Running Cristal-ise Server and Swing UI
