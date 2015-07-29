@@ -8,12 +8,11 @@ http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
 
 ### Java 
 
-* CRISTAL required Java 1.6 or higher. It works with both the standard Oracle JDK and OpenJDK.
-* Server JRE on Windows:
+* CRISTAL requires Java 1.7 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version:
+  * Server JRE on Windows:
 http://www.oracle.com/technetwork/java/javase/downloads/server-jre7-downloads-1931105.html
 Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
-
-* Latest OpenJDK on Linux
+  * Latest OpenJDK on Linux from your package repository.
 
 ### eXist
 
@@ -23,12 +22,12 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 ### OpenLDAP
 
-On Windows, install "Cygwin":http://cygwin.com including the openldap-server and cygrunsrv components.
+On Windows, install [Cygwin](http://cygwin.com) including the openldap-server and cygrunsrv components.
 
 * Copy cristal-ldap:source:/openldap/cristal.schema into /etc/openldap/schema/
 * Add reference to schema in slapd.conf:`include /etc/openldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw
-* Install as service/daemon. On windows use "cygrunsrv":http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin
+* Install as service/daemon. On windows use [cygrunsrv](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin)
 
 On Linux, openldap-server should be available in your distribution's repositories.
 
