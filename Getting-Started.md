@@ -6,13 +6,14 @@ This section describes the basic software needed to run the CRISTAL-ISE server. 
 The kernel library itself provides only the CRISTAL-ISE runtime with a very basic set of descriptions, and to obtain a usable server and client additional components will be needed. The project _cristalise-dev_ has been created to provide a CRISTAL-ISE application that can introduce users to the creation and management of descriptions. This is based on an OpenLDAP directory (provided by cristalise-ldap.jar) and the eXist Native XML Database (using cristalise-xmldb.jar).
 
 The _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
-or they can be pulled directly from github.
+or they can be pulled directly from github. The server can work both on Linux and Windows.
 
 ### Java 
 
 * CRISTAL requires Java 1.7 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version:
   * Server JRE on Windows:
 http://www.oracle.com/technetwork/java/javase/downloads/server-jre7-downloads-1931105.html
+
 Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
   * Latest OpenJDK on Linux from your package repository.
 
@@ -21,6 +22,7 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 * Download from: http://sourceforge.net/projects/exist/files/latest/download and install.
 * Install it as a service/daemon
 * Default username and password is admin/admin. Change this if you need it to be secure, but make a note of your settings.
+* In linux it is advisable to see if you can find it in your package management system. Or you can download it and install it manually into /opt or your home directory.
 
 ### OpenLDAP
 
@@ -37,6 +39,30 @@ On Ubuntu e.g. 12.04 release, use the following instructions
 * Copy cristal-ldap:source:/openldap/cristal.schema into /etc/ldap/schema/
 * Add reference to schema in /etc/ldap/slapd.conf: `include /etc/ldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw
+
+The final version of your slapd.conf should look something like this (the bold is where you need to make changes) : 
+
+#
+# THIS IS A COMMENT
+#
+
+include		/etc/ldap/schema/core.schema
+**include 	/etc/ldap/schema/cristal.schema**
+
+pidfile		/var/run/slapd/slapd.pid
+argsfile	/var/run/slapd/slapd.args
+
+modulepath	/usr/lib/ldap/
+moduleload     back_bdb.so	
+
+database	bdb
+**suffix		"o=cern,c=ch"**
+**rootdn		"cn=Manager,o=cern,c=ch"**
+**rootpw		slap**
+directory	/var/lib/ldap
+index	objectClass	eq
+index	cn 		eq,pres,sub
+
 
 
 Running Cristal-ise Server and Swing UI
