@@ -47,11 +47,8 @@ _Server only singletons_
 
 _Bundles of Items that add functionality to a kernel instance_
 
+1. [[ModuleStructure]] - the file format and structure of a module.
 1. [[ModuleXML]] - structure and syntax of the module xml specification.
-  1. [[Info|ModuleXML#Info]] - Module metadata
-  1. [[Config|ModuleXML#Config]] - Module-supplied configuration properties
-  1. [[Scripts|ModuleXML#Script]] - Scripts that should run during the module's lifecycle.
-  1. [[Imports|ModuleXML#Imports]] - Resources and entities that the module supplies.
 1. [[ModuleItem]] - representation of a module as a Cristal Item.
 
 
