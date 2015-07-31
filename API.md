@@ -1,7 +1,5 @@
 # The CRISTAL-ISE API
 
-This documentation should be the most up-to-date available. Be sure to check the source:changelog to be sure.
-
 Maven sites: 
 Initial Release: [3.0](http://dev.cccs.uwe.ac.uk/docs/cristal-kernel/3.0/) [(javadoc)](http://dev.cccs.uwe.ac.uk/docs/cristal-kernel/3.0/apidocs/index.html)
 
