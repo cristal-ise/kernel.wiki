@@ -1,7 +1,8 @@
 # The CRISTAL-ISE API
 
 Maven sites: 
-Initial Release: [3.0](http://dev.cccs.uwe.ac.uk/docs/cristal-kernel/3.0/) [(javadoc)](http://dev.cccs.uwe.ac.uk/docs/cristal-kernel/3.0/apidocs/index.html)
+Stable: [3.0](http://dev.cccs.uwe.ac.uk/docs/cristalise-kernel/3.0/) [(javadoc)](http://dev.cccs.uwe.ac.uk/docs/cristalise-kernel/3.0/apidocs/index.html)
+Unstable: [3.1-SNAPSHOT](http://dev.cccs.uwe.ac.uk/docs/cristalise-kernel/3.1-SNAPSHOT/) [(javadoc)](http://dev.cccs.uwe.ac.uk/docs/cristalise-kernel/3.1-SNAPSHOT/apidocs/index.html)
 
 CRISTAL-ISE is a system that manages [[description-driven|Description-driven Systems]] objects, known as [[Item]]s. These are objects that gain all of their application-specific behaviour through configuration, rather than compiled code. This configuration data, known as '[[Descriptions|Description]]' comprises of DAG-oriented [[workflow|Workflow]] definitions, [[XML Schemas|OutcomeDescriptions]] and [[script|Script]] fragments, which interact to provide the full lifecycle of the Item they are describing. In CRISTAL, the description data is also stored in other Items, which are also described using the same mechanism. This means that CRISTAL can store previous versions of descriptions, so that previous states of the system are preserved, and full provenance of both the application and its data are completely preserved.
 
