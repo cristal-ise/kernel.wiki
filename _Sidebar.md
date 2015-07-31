@@ -1,8 +1,7 @@
 ### [[Home]]
 
-* [[Getting Started]]
 * [[Introduction]]
-* [[Technical Introduction]]
+* [[Getting Started]]
+* The CRISTAL-ISE [[API]]
 * Tutorials
     -  Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
-* The CRISTAL-ISE [[API]]
