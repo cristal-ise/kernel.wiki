@@ -13,12 +13,12 @@ From a Script, two AgentProxy methods exist to simplify the calling of Predefine
 e.g. adding an Item to the collection of another
 
 ```java
-	agent.execute(item, "AddMemberToCollection", "members", otherItemProxy.getSystemKey());
+	agent.execute(item, "AddMemberToCollection", "members", otherItemProxy.getPath().getUUID());
 ```
 * `execute(ItemProxy item, String stepName, C2KLocalObject obj)` - call the Predefined Step referenced by 'stepName' with one parameter containing the XML marshalled form of the object given in 'obj'. This is an administrative method used to directly replace Item objects through the Steps 'ReplaceDomainWorkflow' and 'AddC2KObject'. Most scripts should use the first method, which better protects the Items from invalid data, and provides better traceability.
 
 e.g. creating a new Dependency collection in an Item
 
 ```java
-	agent.execute(item, "AddC2KObject", new Dependency("members");
+	agent.execute(item, "AddC2KObject", new Dependency("members"));
 ```
