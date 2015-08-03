@@ -1,8 +1,9 @@
 ### [[Home]]
 
+* [[Getting started]]
 * [[Introduction]]
-* [[Getting Started]]
-* The CRISTAL-ISE [[API]]
+* [[The CRISTAL-iSE API|API]]
 * Tutorials
-    -  Basic: _Coming soon!_
-    -  Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
+   * Basic: _Coming soon!_
+   * Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
+* [[Selected papers]]
