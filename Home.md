@@ -1,12 +1,10 @@
-Cristal-kernel Documentation
-----------------------------
+Cristal-iSE Documentation
+-------------------------
 
-Cristalise-kernel is a Framework to support the Description-Driven software developement approach
-
-* [[Getting started]]
-* [[Introduction]]
-* [[Technical Introduction]]
+* [[Getting started]] - Installing and running a CRISTAL-iSE server and Swing UI client.
+* [[Introduction]] - What is CRISTAL and what does it do?
+* [[The CRISTAL-iSE API|API]] - How to design Items and develop client processes using CRISTAL-iSE 
 * Tutorials
-   * Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
-* [[API]]
-* [[Selected papers]]
+   * Basic: _Coming soon!_
+   * Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home) - A walkthrough of the design and implementation of a set of Item Descriptions for use in a healthcare application
+* [[Selected papers]] - Key academic published papers about CRISTAL-iSE and its uses
