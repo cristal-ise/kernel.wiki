@@ -17,6 +17,7 @@ Collections may be created and managed through [[PredefinedStep]]s, called by Ac
 
 ##### Assignment:
  * AddMemberToCollection
+ * RemoveSlotFromCollection
 
 #### Aggregation
 
