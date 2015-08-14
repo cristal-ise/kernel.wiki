@@ -24,9 +24,9 @@ If you want to read more about these concepts, please raad the [[Technical Intro
 These are the steps to create the all the Items required for the tutorial
 
 1. Create PatientDetails Schema using the SchemaFactory Item
-(XSD with 3 fields: Insurance Number, Sex, Date of Birth) 
+    (XSD with 3 fields: Insurance Number, Sex, Date of Birth) 
 1. Create SetPatientDetails Activity Description using ElementaryActivityDefFactory Item.
-Link it with the newly created Schema
+    Link it with the newly created Schema
 1. Create PatientLifecycle CompositeActivity Description using CompositeActivityDefFactory Item. 
-Use the newly created Activity
+    Use the newly created Activity
 1. Create PatientDescription Item using DescriptionFactory Item
