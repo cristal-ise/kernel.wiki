@@ -23,7 +23,8 @@ If you want to read more about these concepts, please raad the [[Technical Intro
 
 These are the steps to create all the 4 Items required for the tutorial
 
-1. Create PatientDetails Schema Item
-1. Create SetPatientDetails Activity Description Item
-1. Create PatientLifecycle CompositeActivity Description
-1. Create PatientDescription Item
+1. Create `PatientDetails` Schema Item
+1. Create `SetPatientDetails` Activity Description Item
+1. Create `PatientLifecycle` CompositeActivity Description Item
+1. Create `PatientDescription` Description Item
+
