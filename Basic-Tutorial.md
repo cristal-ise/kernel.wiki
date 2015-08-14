@@ -1,5 +1,5 @@
-Basic Tutorial - Create Patient 
--------------------------------
+Create Patient - The scenario 
+-----------------------------
 
 We are building a healthcare application, and one of the first element to create is a Patient with some vital infomration like name, national insurance numnber (num), sex and date of birth. 
 
@@ -21,9 +21,12 @@ There are 2 groups of Items you need to manage for a working system: Description
 
 If you want to read more about these concepts, please raad the [[Technical Introduction]] and the [[The CRISTAL-iSE API|API]] documents.
 
-These are the steps to create the PatientDecription 
+These are the steps to create the all the Items required for the tutorial
 
-1. Create PatientDetails schema (XSD with 3 fields: Insurance Number, Sex, Date of Birth) using the SchemaFactory Item
-1. Create SetPatientDetails Activity Description using ElementaryActivityDefFactory Item. Link it with the newly created Schema
-1. Create PatientLifecycle CompositeActivity Description using CompositeActivityDefFactory Item. Use the newly created Activity
-1. Create PatientDescription Item using DescriptionFactory Item 
+1. Create PatientDetails Schema using the SchemaFactory Item
+(XSD with 3 fields: Insurance Number, Sex, Date of Birth) 
+1. Create SetPatientDetails Activity Description using ElementaryActivityDefFactory Item.
+Link it with the newly created Schema
+1. Create PatientLifecycle CompositeActivity Description using CompositeActivityDefFactory Item. 
+Use the newly created Activity
+1. Create PatientDescription Item using DescriptionFactory Item
