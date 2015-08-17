@@ -1,11 +1,6 @@
-Sequence of actions using the Cristalise GUI
---------------------------------------------
+### Sequence of actions using the Cristalise GUI to Cceate PatientDetails Schema (OutcomeDesc) 
 
-![Cristalise GUI of SchemaFactory](./SchemaFactory.png)
-
-### Create PatientDetails Schema (OutcomeDesc) 
-
-1. Open /dev/SchemaFactory Item and excecute `CreateNewSchema` activity 
+1. Open /dev/SchemaFactory Item and excecute `CreateNewSchema` activity ![Cristalise GUI of SchemaFactory](./SchemaFactory.png)
     1. Select Job `CreateNewSchema`
     1. Set `ObjectName` inputfield to PatientDetails
     1. Set `SubFolder` inputfield to tutorial
