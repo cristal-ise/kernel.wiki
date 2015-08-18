@@ -1,9 +1,10 @@
 ### Sequence of actions using the Cristalise GUI to create PatientDetails Schema (OutcomeDesc) 
 
-1. Open /dev/SchemaFactory Item and excecute `CreateNewSchema` activity ![SchemaFactory](./SchemaFactory.png)
-    1. Select Job `CreateNewSchema`
-    1. Set `ObjectName` inputfield to PatientDetails
-    1. Set `SubFolder` inputfield to tutorial
+1. Open /dev/SchemaFactory Item and excecute `CreateNewSchema` Activity ![SchemaFactory](SchemaFactor_CreateNewSchema.png)
+    1. Select Activity `CreateNewSchema`
+    1. Type `PatientDetails` into input field `ObjectName` 
+    1. Type `tutorial` into input field `SubFolder`
+    1. Push `Done` button 
 1. Open /desc/OutcomeDesc/tutorial/PatientDetails Item
 1. Execute `EditDefinition` and copy the content of PatientDetails.xsd to the textbox
 1. Execute `AssignNewSchemaVersionFromLast` - this creates the version 0 of the Schema
