@@ -1,1 +1,22 @@
-Create SetPatientDetails
+### Sequence of actions using the Cristalise GUI to create `SetPatientDetails` ActivityDesc (Schema) 
+
+1. Use `ElementaryActivityDefFactory` Item to excecute `CreateNewElementaryActivityDef` Activity ![ElementaryActivityDefFactory](EADefFactory_CreateNewEADef.png)
+    1. Select `/dev/ElementaryActivityDefFactory` in the tree browser
+    1. Right-click on the icon and select Activity `CreateNewElementaryActivityDef`
+    1. Type `SetPatientDetails` into input field `ObjectName` 
+    1. Type `tutorial` into input field `SubFolder`
+    1. Push `Done` button 
+
+1. Use `SetPatientDetails` Item to execute `EditDefinition` Activity ![SetPatientDetails](SetPatientDetails_EditDefinition.png)
+    1. Select `/desc/ActivityDesc/tutorial/SetPatientDetails` in the tree browser
+    1. Right-click on the icon and select Activity `EditDefinition`
+    1. Type `PatientDetails` into input field `SchemaType`
+    1. Type `0` into input field `SchemaVersion`
+    1. Push `Done` button
+
+1. Create the version 0 of the ActitityDesc ![SetPatientDetails](SetPatientDetails_AssignNewSchemaVersionFromLast.png)
+    1. Select `/desc/ActivityDesc/tutorial/SetPatientDetails` in the tree browser
+    1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
+    1. Push `Done` button
+	1. Select `Data Viewer` tab
+	1. Check (last, 0) ....
