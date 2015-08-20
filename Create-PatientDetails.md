@@ -1,6 +1,6 @@
 ### Sequence of actions using the Cristalise GUI to create `PatientDetails` OutcomeDesc (Schema) 
 
-1. Create an XSD in a text editor containing 3 elements: [[PatientDetailsXSD]]
+1. Create an XSD in a text editor containing 3 elements or copy it from this link: [[PatientDetailsXSD]]
     - InsuranceNumber of type string
     - Gender of type string
     - DateOfBirth of type string
