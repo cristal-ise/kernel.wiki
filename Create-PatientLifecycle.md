@@ -28,5 +28,7 @@
 	1. Check (last, 0) .... ![PatientLifecycle](PatientLifecycle_DataViewer.png)
 
 Next: [Create `PatientDescription` Description Item](Create PatientDescription)
+
 Prev: [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
+
 Top: [Main page](Basic-Tutorial)
