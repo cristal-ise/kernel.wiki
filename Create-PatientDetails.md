@@ -24,3 +24,6 @@
     1. Push `Done` button
 	1. Select `Data Viewer` tab
 	1. Check (last, 0) properites of Event 3 for Outcome type Schema. It shall show the XSD text.
+
+Next: [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
+Top: [Main page](Basic-Tutorial)

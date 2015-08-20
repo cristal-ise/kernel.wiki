@@ -20,3 +20,7 @@
     1. Push `Done` button
 	1. Select `Data Viewer` tab ![SetPatientDetails](SetPatientDetails_DataViewer.png.png)
 	1. Check (last, 0) ....
+
+Next: [Create `PatientLifecycle` CompositeActivity Description Item](Create PatientLifecycle)
+Prev: [Create `PatientDetails` OutcomeDesc Item](Create PatientDetails)
+Top: [Main page](Basic-Tutorial)
