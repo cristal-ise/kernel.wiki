@@ -24,3 +24,5 @@
     1. Select `/desc/ActivityDesc/tutorial/PatientLifecycle` in the tree browser
     1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
     1. Push `Done` button
+	1. Select `Data Viewer` tab ![PatientLifecycle](PatientLifecycle_DataViewer.png.png)
+	1. Check (last, 0) ....
