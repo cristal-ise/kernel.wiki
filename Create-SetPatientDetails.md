@@ -18,5 +18,5 @@
     1. Select `/desc/ActivityDesc/tutorial/SetPatientDetails` in the tree browser
     1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
     1. Push `Done` button
-	1. Select `Data Viewer` tab
+	1. Select `Data Viewer` tab ![SetPatientDetails](SetPatientDetails_DataViewer.png.png)
 	1. Check (last, 0) ....
