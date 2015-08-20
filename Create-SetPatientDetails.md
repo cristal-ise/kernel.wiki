@@ -1,7 +1,7 @@
-### Sequence of actions using the Cristalise GUI to create `SetPatientDetails` ActivityDesc (Schema) 
+### Sequence of actions using the Cristalise GUI to create `SetPatientDetails` ActivityDesc
 
 1. Use `ElementaryActivityDefFactory` Item to excecute `CreateNewElementaryActivityDef` Activity ![ElementaryActivityDefFactory](EADefFactory_CreateNewEADef.png)
-    1. Select `/dev/ElementaryActivityDefFactory` in the tree browser
+    1. Select `/desc/dev/ElementaryActivityDefFactory` in the tree browser
     1. Right-click on the icon and select Activity `CreateNewElementaryActivityDef`
     1. Type `SetPatientDetails` into input field `ObjectName` 
     1. Type `tutorial` into input field `SubFolder`

@@ -17,7 +17,7 @@ In a development environment like Rails, which is based on the Model-View-Contro
 
 In CRISTAL-iSE everything is orchestrated by a [[Workflow]] which defines the business process (so called LifeCycle), the list of operations of your business object, in this case the Patient. A single operations or command on that object (Patient), is represented by an [[Activity]]. That Activity provides the so called [[Outcome]], an XML document, which is the (sub)set of business data to be collected for the business object (Patient). All these are groupped together by the [[Item]] to manage Activity execution and data collection consistently. 
 
-There are 2 groups of Items you need to manage for a working system: Description and Instance Items. First of all you need to create the Desciption Items to manage the definition of your business processes and objects. For this tutorial it will be called as PatientDescription Item. The PatientDescription Item will hold the references to the Workflow Description, Activity Descption, Outcome Descption and [Properties](Property) Description Items and it will be able to create new Patient Instance Items. You will use and manage this Item to execute operation and monitor their status.
+There are 2 groups of Items you need to manage for a working system: Description and Instance Items. First of all you need to create the Desciption Items to manage the definition of your business processes and objects. For this tutorial it will be called as PatientDescription Item. The PatientDescription Item will hold the references to Items of Workflow Description, Activity Description, Outcome Description and [Properties](Property) Description and using those descriptions it will be able to create new Patient Items. You will use and manage these Patient Items to execute operations and monitor their status.
 
 If you want to read more about these concepts, please raad the [[Technical Introduction]] and the [[The CRISTAL-iSE API|API]] documents.
 
@@ -29,4 +29,4 @@ These are the steps to create all the Items required for this tutorial
 1. [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
 1. [Create `PatientLifecycle` CompositeActivity Description Item](Create PatientLifecycle)
 1. [Create `PatientDescription` Description Item](Create PatientDescription)
-
+1. [Create `Patient` Item](Create Patient)

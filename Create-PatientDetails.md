@@ -6,7 +6,7 @@
     - DateOfBirth of type string
 
 1. Use `SchemaFactory` Item to excecute `CreateNewSchema` Activity ![SchemaFactory](SchemaFactor_CreateNewSchema.png)
-    1. Select `/dev/SchemaFactory` in the tree browser
+    1. Select `/desc/dev/SchemaFactory` in the tree browser
     1. Right-click on the icon and select Activity `CreateNewSchema`
     1. Type `PatientDetails` into input field `ObjectName` 
     1. Type `tutorial` into input field `SubFolder`
