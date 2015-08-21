@@ -55,5 +55,6 @@ _Bundles of Items that add functionality to a kernel instance_
 
 _Interacting with Items in activity and routing scripts_
 
+1. [[Script]]
 1. [[PredefinedStep]]s - special activities that execute code on the server to modify aspects of the Item
 
