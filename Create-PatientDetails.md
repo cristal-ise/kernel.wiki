@@ -25,6 +25,5 @@
 	1. Select `Data Viewer` tab
 	1. Select `Outcome type = Schema` and check (last, 0) properites of Event 3. Text box shall show the XSD text. ![PatientDetails](PatientDetails_DataViewer.png)
 
-|------|------|
-| Next | [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails) |
-| Top  | [Main page](Basic-Tutorial) |
+- Next: [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
+- Top: [Main page](Basic-Tutorial)
