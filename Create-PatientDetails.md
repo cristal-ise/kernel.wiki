@@ -23,7 +23,7 @@
     1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
     1. Push `Done` button
 	1. Select `Data Viewer` tab
-	1. Check (last, 0) properites of Event 3 for Outcome type Schema. It shall show the XSD text.
+	1. Select `Outcome type = Schema` and check (last, 0) properites of Event 3. Text box shall show the XSD text. ![PatientDetails](PatientDetails_DataViewer.png)
 
 Next: [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
 
