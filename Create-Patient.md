@@ -5,6 +5,5 @@
 1. Use `Kovax` Patient Item to excecute `SetPatientDeatils` Activity ![Kovax](Kovax_SetPatientDeatils.png)
 
 
-Prev: [Create `PatientDescription` Description Item](Create PatientDescription)
-
-Top: [Main page](Basic-Tutorial)
+- **Prev:** [Create `PatientDescription` Description Item](Create PatientDescription)
+- **Top:**  [Main page](Basic-Tutorial)
