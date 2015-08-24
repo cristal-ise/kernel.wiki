@@ -17,7 +17,7 @@
         1. Click OK
     1. Set the new Activity as start vertex ![PatientLifecycle](PatientLifecycle_Layout_SetStartVertex.png)
         1. Click on the Activity rectangle in red
-        1. Clikc in the magin wand icon (second from right) to set Activity the first vertex. It shall change the colour to green
+        1. Clikc in the magic wand icon (second from right) to set Activity to be first vertex. It shall change the colour to green
     1. Push `Done` button  ![PatientLifecycle](PatientLifecycle_EditDefinition_Done.png)
 
 1. Create the version 0 of the ActitityDesc ![PatientLifecycle](PatientLifecycle_AssignNewSchemaVersionFromLast.png)
@@ -25,10 +25,8 @@
     1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
     1. Push `Done` button
 	1. Select `Data Viewer` tab
-	1. Check (last, 0) .... ![PatientLifecycle](PatientLifecycle_DataViewer.png)
+	1. Select `Outcome type = CompositeActivityDef` and check (last, 0) properties of Event 3. The main section shall show the layout of your newly created workflow ![PatientLifecycle](PatientLifecycle_DataViewer.png)
 
-Next: [Create `PatientDescription` Description Item](Create PatientDescription)
-
-Prev: [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
-
-Top: [Main page](Basic-Tutorial)
+- **Next:** [Create `PatientDescription` Description Item](Create PatientDescription)
+- **Prev:** [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
+- **Top:**  [Main page](Basic-Tutorial)
