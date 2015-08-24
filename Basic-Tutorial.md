@@ -1,7 +1,7 @@
 Create Patient - The scenario 
 -----------------------------
 
-We are building a healthcare application, and one of the first element to create is a Patient with some vital infomration like name, national insurance numnber (num), sex and date of birth. 
+We are building a healthcare application, and one of the first element to create is a Patient with some vital information like name, insurance number, gender and date of birth. 
 
 ##Purpose 
 
