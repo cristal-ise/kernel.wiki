@@ -14,7 +14,7 @@ ClusterStorages declare their support for reading and/or writing one or more typ
 
 ClusterStorage implementations must be able to return an identical object to that passed to its `put()` method when its path is passed to its `get()` method. Fields that should be persisted to achieve this are listed in the classes mapfile, except for Outcomes, for which the storage of the Outcome XML fragment is sufficient.
 
-ClusterStorage is an abstract class in the com.c2kernel.persistency package which must be extended by all ClusterStorages. It defines constants used in ClusterStorage management, String constants for the first path component of each Cluster, and a minimal set of methods to implement:
+ClusterStorage is an abstract class in the org.cristalise.kernel.persistency package which must be extended by all ClusterStorages. It defines constants used in ClusterStorage management, String constants for the first path component of each Cluster, and a minimal set of methods to implement:
 
 * `getName()`, `getID()` - return the description and short name of the storage. These values will identify the storage in logs.
 * `open()` - initialize the storage at startup
