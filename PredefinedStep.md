@@ -8,12 +8,13 @@ The Server predefined step container was introduced in version 2.2, to hold glob
 
 | Name | Category | Purpose | Parameters | Since |
 |------|----------|---------|------------|-------|
-| CreateItemFromDescription | [[Instantiation]] | Attempts to instantiate a new Item using this one as its description | *1:* New Item name <br> *2:* The parent domain path to create it in<br>*3:*(optional) Description version to use<br>*4:*(optional) Marshalled PropertyArrayList of initial property values | version:2.0 <br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #212), Param 4 (Issue #215) |
+| CreateItemFromDescription | [[Instantiation]] | Attempts to instantiate a new Item using this one as its description. The current Item must contain a PropertyDescription outcome, and a Dependency collection named 'workflow' that contains a Composite Activity Description Item | *1:* New Item name <br> *2:* The parent domain path to create it in<br>*3:*(optional) Description version to use<br>*4:*(optional) Marshalled PropertyArrayList of initial property values | version:2.0 <br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #212), Param 4 (Issue #215) |
+| CreateAgentFromDescription | [[Instantiation]] | Attempts to instantiate a new Agent using this Item as its description. Requires a PropertyDescription Outcome and 'workflow' Dependency collection as for Item creation. | *1:* New Agent name <br>*2:* Description version to use <br>*3:* Comma-delimited list of Roles <br>*4:* (optional) Marshalled PropertyArrayList of initial property values | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 | AssignItemToSlot | [[Collection]] | Assigns the referenced entity to a pre-existing slot in a collection of this one | *1:* Collection name <br> *2:* Slot number <br>*3:* Target entity key | version:2.0 |
 | AddDomainPath | [[Lookup]] | Adds a new path to this entity in the Lookup domain tree | *1:* The new path | version:2.0 |
 | RemoveDomainPath | Lookup | Removes an existing path to this Entity from the LDAP domain tree | *1:* The path to remove | version:2.1 |
-| WriteProperty | [[Property]] | Writes or overwrites an Item property | *1:* Property name <br>*2:* Property value | version:2.1 <br> [3.0](/cristal-ise/kernel/releases/tag/3.0) - verifies existence and mutability |
-| WriteViewpoint | [[Viewpoint]] | Points a Viewpoint to a different event | *1:* Schema name <br>*2:* View name<br>*3:* new Event id | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
+| WriteProperty | [[Property]] | Writes an Item property value. The property must already exist and be writable. | *1:* Property name <br>*2:* Property value | version:2.1 <br> [3.0](/cristal-ise/kernel/releases/tag/3.0) - verifies existence and mutability |
+| WriteViewpoint | [[Viewpoint]] | Points a Viewpoint to a different event. | *1:* Schema name <br>*2:* View name<br>*3:* new Event id | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 | Import | Storage | Inserts an arbitrary outcome into this Item | *1:* "schema_version:viewpoint" <br>*2:* XML outcome (CDATA)| version:2.1 |
 | ClearSlot | Collection | De-assigns any item from the given slot of the named collection. Aggregation collections only. | *1:* Collection name <br>*2:* Slot number | version:2.3.2 (Issue #19) |
 | AddMemberToCollection | Collection | Adds the given item to the named collection in a new slot. Dependency collections only. | *1:* Collection name <br>*2:* Target entity key <br>*3:* New slot properties | version:2.3.2 (Issue #19)<br>[3.0](/cristal-ise/kernel/releases/tag/3.0) - Param 3 (Issue #164) |
@@ -30,7 +31,6 @@ These steps are specialized Agent steps, that are only available in the Agent pr
 
 | Name | Category | Purpose | Parameters | Since |
 |------|----------|---------|------------|-------|
-| CreateAgentFromDescription | [[Instantiation]] | Attempts to instantiate a new Agent using this one as its description | *1:* New Agent name <br>*2:* Description version to use <br>*3:* Comma-delimited list of Roles <br>*4:* (optional) Marshalled PropertyArrayList of initial property values | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 | SetAgentPassword | [[Agent]] | Replaces this Agent's login password in the lookup | *1:* New password | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 | SetAgentRoles | [[Agent]] | Replaces this Agent's role membership | Each role as a separate parameter | [3.0](/cristal-ise/kernel/releases/tag/3.0) |
 
