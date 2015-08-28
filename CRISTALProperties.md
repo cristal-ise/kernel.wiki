@@ -50,8 +50,8 @@ These properties enable integration of module extensions into the kernel.
 | Module.debug | Server | Attempts to assign cristal-dev workflows to module resources as they are imported, so they can be edited. | Boolean |
 | Module.reset
 Module.&lt;namespace&gt;.reset | Server | Instructs the module manager not to preserve any modified module resources for either this module or all modules. If false, then resources will not be updated if the current version was modified by someone other than the bootstrapper | Boolean |
-| ResourceImportHandler.&lt;type code&gt; | Specifies a custom ResourceImportHandler implementation, allowing modules to define their own resource types, or override the import of the core ones. The type code can be any string, but by convention a short upper-case string is used. The core types are EA (Elementary Activity), CA (Composite Activity), OD (Outcome Description - Schema), SC (Script) and SM (State Machine)| Class name |
+| ResourceImportHandler.&lt;type code&gt; | Server | Specifies a custom ResourceImportHandler implementation, allowing modules to define their own resource types, or override the import of the core ones. The type code can be any string, but by convention a short upper-case string is used. The core types are EA (Elementary Activity), CA (Composite Activity), OD (Outcome Description - Schema), SC (Script) and SM (State Machine)| Class name |
 | cli.auth | Shell | ProxyLogin implementation to handle console user login | Class name |
-| OverrideScriptLang.&lt;lang&gt; | Override the javax.script engine for the given scripting language. Used to override Javascript in Java8 with Rhino | Alternative language name |
+| OverrideScriptLang.&lt;lang&gt; | Agent | Override the javax.script engine for the given scripting language. Used to override Javascript in Java8 with Rhino | Alternative language name |
 
 
