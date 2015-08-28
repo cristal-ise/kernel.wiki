@@ -24,12 +24,6 @@ These properties configure a server or client with particular parameters for a c
 | ItemServer.Console.port | The port on which the debugging server is listening. | 88 |
 | ItemServer.HTTP.port | The port of the experimental HTTP item server | 8000 | 
 | ItemServer.iiop | Port for the CORBA ORB | 1500 | 
-| LDAP.host <br> LDAP.port | The hostname and port of the server running the OpenLDAP instance | cristal2.cern.ch <br> 389 |
-| LDAP.user <br> LDAP.password | Connection parameters for the server to log in as the root user |	cn=Manager,o=cern,c=ch <br> password |
-| LDAP.GlobalPath | The DN of the top level node on the LDAP server | o=cern,c=ch | 
-| LDAP.RootPath | The LDAP DN of the root for all Cristal centres | cn=Cristal | 
-| LDAP.LocalPath | The root DN of this particular Local Centre | cn=dev | 
-| LDAP.useOldProps | Used to connect to servers running Cristal 2.1 or below, which use a different LDAP property structure. | false | 
 
 ### Process-specific
 
@@ -38,7 +32,6 @@ These properties configure server or client processes. Some are included in modu
 | Property | Server/Client | Description | Example value |
 |----------|---------------|-------------|---------------|
 | ClusterStorage | Both | Ordered list of implementation of the ClusterStorage interface that Cristal will use for storage of item local objects. Precedence is left to right. If package name is not supplied, com.c2kernel.persistency is implied | LDAPClusterStorage, XMLClusterStorage |
-| NextKeyManager | Server | Object or classname of the system key sequence manager | LDAPNextKeyManager or instance |
 | LocalCentre (not used in 3.0) | Both | The centre to connect to/start as. Avoids having to specify the clc file in the arguments. | MyCentre | 
 | XMLStorage.root | Server | Root directory of XML file storage | /var/lib/cristal/db | 
 | AdminPassword | Server | Password for the built-in ‘admin’ and ‘system’ users | admin12345 | 
