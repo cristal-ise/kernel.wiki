@@ -25,7 +25,7 @@ These properties configure a server or client with particular parameters for a c
 | ItemServer.HTTP.port | The port of the experimental HTTP item server | 8000 | 
 | ItemServer.iiop | Port for the CORBA ORB | 1500 | 
 
-### Process-specific
+### Server/client-specific
 
 These properties configure server or client processes. Some are included in module definitions.
 
@@ -38,3 +38,9 @@ These properties configure server or client processes. Some are included in modu
 | ItemServer.Console.allow
 | ItemServer.Console.deny | Server | Host allowed to connect to the debug console, or those not. Only one value should be present. Allow overrides deny. | localhost,cristal-dev |
 
+## Module-specific
+
+These properties enable integration of module extensions to the kernel
+
+| Property | Server/Process type | Description | Example value |
+| OutcomeInit.&lt;name&gt; | Agent | Specifies an OutcomeInitiator implementation to use to create new empty outcomes. Will be invoked from Job.getOutcome() for Activities with an 'OutcomeInit' property set to the given name | Class name |
