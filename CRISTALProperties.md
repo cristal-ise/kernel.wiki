@@ -1,4 +1,14 @@
-Listed below are the currently supported CRISTAL properties.
+Listed below are the currently supported CRISTAL properties. 
+
+If AbstractMain.readC2KArgs() is used, for example when running a process that uses either org.cristalise.kernel.process.StandardServer, Properties are collected from various places in a specific order:
+
+1. Command-line parameters
+2. Module <Config> elements
+3. Server/client specific config file given with the -config parameter
+4. Centre-specific config file (.clc) given by the -connect  parameter
+5. Command-line parameters
+
+Later properties overwrite ones defined earlier, which is why the command-line parameters appear twice.
 
 ### Centre-specific
 
