@@ -29,14 +29,16 @@ These properties configure a server or client with particular parameters for a c
 
 These properties configure server or client processes. Some are included in module definitions.
 
-| Property | Server/Client | Description | Example value |
+| Property | Server/Process type | Description | Example value |
 |----------|---------------|-------------|---------------|
-| ClusterStorage | Both | Ordered list of implementation of the ClusterStorage interface that Cristal will use for storage of item local objects. Precedence is left to right. If package name is not supplied, com.c2kernel.persistency is implied | LDAPClusterStorage, XMLClusterStorage |
-| LocalCentre (not used in 3.0) | Both | The centre to connect to/start as. Avoids having to specify the clc file in the arguments. | MyCentre | 
+| ClusterStorage | All | Ordered list of implementation of the ClusterStorage interface that Cristal will use for storage of item local objects. Precedence is left to right. If package name is not supplied, org.cristalise.storage is implied | LDAPClusterStorage, XMLClusterStorage |
+| LocalCentre (not used in 3.0) | All | The centre to connect to/start as. Avoids having to specify the clc file in the arguments. | MyCentre | 
 | XMLStorage.root | Server | Root directory of XML file storage | /var/lib/cristal/db | 
-| AdminPassword | Server | Password for the built-in ‘admin’ and ‘system’ users | admin12345 | 
+| AdminPassword | Server | Overrides the default password for the built-in ‘admin’ and ‘system’ users | admin12345 | 
 | ItemServer.Console.allow
 | ItemServer.Console.deny | Server | Host allowed to connect to the debug console, or those not. Only one value should be present. Allow overrides deny. | localhost,cristal-dev |
+| Storage.useWeakCache | All | Whether to use Java WeakReferences for the Item object cache instead of the default SoftReferences. The weak cache is useful in servers which access many different Items, such as in large data imports, as it allows the cache to be emptied by the garbage collector regularly, before a low memory situation occurs. | Boolean |
+
 
 ## Module-specific
 
@@ -44,3 +46,7 @@ These properties enable integration of module extensions to the kernel
 
 | Property | Server/Process type | Description | Example value |
 | OutcomeInit.&lt;name&gt; | Agent | Specifies an OutcomeInitiator implementation to use to create new empty outcomes. Will be invoked from Job.getOutcome() for Activities with an 'OutcomeInit' property set to the given name | Class name |
+| Module.debug | Server | Attempts to assign cristal-dev workflows to module resources as they are imported, so they can be edited. | Boolean |
+| ResourceImportHandler.&lt;type code&gt; | Specifies a custom ResourceImportHandler implementation, allowing modules to define their own resource types, or override the import of the core ones. The type code can be any string, but by convention a short upper-case string is used. The core types are EA (Elementary Activity), CA (Composite Activity), OD (Outcome Description - Schema), SC (Script) and SM (State Machine)| Class name |
+| cli.auth | Shell | ProxyLogin implementation to handle console user login |
+
