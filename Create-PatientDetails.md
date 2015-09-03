@@ -21,7 +21,8 @@
 1. Create the version 0 of the Schema ![PatientDetails](PatientDetails_AssignNewSchemaVersionFromLast.png)
     1. Select `/desc/OutcomeDesc/tutorial/PatientDetails` in the tree browser
     1. Right-click on the icon and select `AssignNewSchemaVersionFromLast` 
-    1. Push `Done` button. Version 0 of the PatientDetails schema has now been created. You can view it as View 0 of the 'Schema' outcome in the Data Viewer tab.
+    1. Push `Done` button. Version 0 of the PatientDetails schema has now been created. 
+    1. You can view it as View 0 of the 'Schema' outcome in the Data Viewer tab.
 
 
 - **Next:** [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
