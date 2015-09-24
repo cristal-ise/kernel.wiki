@@ -8,3 +8,7 @@ There are four distinct usages of Agents:
 2. An instrument, such as a piece of production-line machinery. 
 3. A software agent. May be a worker process using a Passive Agent to receive Jobs from the server and execute them, or an Active Agent that acts on some external stimulus.
 4. The system agent. This Agent ('system', UUID 0) does not have a password, so should not be used outside of the server process. It is used internally in the server to label data it has written outside of the activity execution mechanism.
+
+## Creation
+
+Agents can be defined very simply in a module description: limited to name, roles and password. Within the Item model, they can be created using the [[PredefinedStep]] `CreateAgentFromDescription` which, similar to its Item version, instantiates a new Agent using the current Item or Agent as a description, but includes extra parameters for specifying the Role and initial password of the new Agent.
