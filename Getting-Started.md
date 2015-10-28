@@ -71,30 +71,6 @@ If you haven't already, download the Cristalise-dev demo package from http://dev
 
 In the /conf directory, create a 'local.clc' file from the example provided. Edit this with a text editor, and replace the HOSTNAME with your computer name or 'localhost', insert your LDAP parameters into LDAPROOTPATH, LDAPHOSTNAME, LDAPROOTUSER and LDAPPASSWORD, and replace EXISTHOSTNAME, EXISTROOTUSER and EXISTPASSWORD with your eXist-db connection parameters. 
 
-As an example the file should look like this : 
-
-    //Server Name
-    Name=CRISTAL N4U                                                                                                                                                                                           
-    // TCP server ports
-    ItemServer.name=localhost
-    ItemServer.iiop=1500
-    ItemServer.Proxy.port=1553
-    // LDAP Lookup config
-    LDAP.GlobalPath=o=cern,c=ch
-    LDAP.RootPath=cn=cristal
-    LDAP.LocalPath=cn=n4u
-    LDAP.port=389
-    LDAP.host=localhost
-    LDAP.user=cn=Manager,o=cern,c=ch
-    LDAP.password=slap
-    XMLDB.URI=xmldb:exist://localhost:8080/exist/xmlrpc/db/
-    XMLDB.root=user
-    XMLDB.user=admin
-    XMLDB.password=admin
-    cli.auth=eu.neugrid.analysis.PandoraAuth
-    ClusterStorage=LDAPClientReader,ProxyLoader
-    EnableItemErase=true
-
 You can now start your server in a local console using the 'cristalise-server' bash script or the 'cristalise-server.bat' Windows batch file in the /bin directory. As the server starts, it will import its own bootstrap descriptions, followed by the cristalise-dev descriptions that you will use to create your own.
 
 Launch the Swing UI using the 'cristalise-gui' bash script or the 'cristalise-gui.bat' Windows batch file. Log in with the demo cristalise-dev agent, username: dev, password: test. 
