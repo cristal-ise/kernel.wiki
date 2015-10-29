@@ -5,7 +5,7 @@ This section describes the basic software needed to run the CRISTAL-ISE server. 
 
 The kernel library itself provides only the CRISTAL-ISE runtime with a very basic set of descriptions, and to obtain a usable server and client additional components will be needed. The project _cristalise-dev_ has been created to provide a CRISTAL-ISE application that can introduce users to the creation and management of descriptions. This is based on an OpenLDAP directory (provided by cristalise-ldap.jar) and the eXist Native XML Database (using cristalise-xmldb.jar).
 
-The _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip
+The current _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe.ac.uk/cristalise-dev-3.1-beta.zip
 or they can be pulled directly from github. The server can work both on Linux and Windows.
 
 ### Java 
@@ -67,7 +67,7 @@ The final version of your slapd.conf should look something like this:
 Running the CRISTAL-ISE server and Swing UI
 ---------------------------------------
 
-If you haven't already, download the Cristalise-dev demo package from http://dev.cccs.uwe.ac.uk/cristalise-dev-3.0.zip and unzip it. Or alternatively perform a pull from GitHub.
+If you haven't already, download the Cristalise-dev demo package from http://dev.cccs.uwe.ac.uk/cristalise-dev-3.1-beta.zip and unzip it. Or alternatively perform a pull from GitHub.
 
 In the /conf directory, create a 'local.clc' file from the example provided. Edit this with a text editor, and replace the HOSTNAME with your computer name or 'localhost', insert your LDAP parameters into LDAPROOTPATH, LDAPHOSTNAME, LDAPROOTUSER and LDAPPASSWORD, and replace EXISTHOSTNAME, EXISTROOTUSER and EXISTPASSWORD with your eXist-db connection parameters. 
 
