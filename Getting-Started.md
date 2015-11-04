@@ -32,7 +32,7 @@ On Windows
 
 * Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
-   * Select **openldap-server** and **cygrunsrv** components- consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
+   * Select **openldap-server** and **cygrunsrv** components - consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/openldap/schema/
 * Add following line to slapd.conf:`include /etc/openldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw in slapd.conf (see example bellow)
