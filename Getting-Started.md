@@ -21,7 +21,8 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 * Download from: http://sourceforge.net/projects/exist/files/latest/download and install.
 * Install it as a service/daemon
-* Default username and password is admin/admin. Change this if you need it to be secure, but make a note of your settings.
+* Default username and password is admin/admin.
+    * Change this if you need it to be secure, but make a note of your settings, as it is needed to configure cristal
 * In linux it is advisable to see if you can find it in your package management system. Or you can download it and install it manually into /opt or your home directory.
 * You can test the eXist installation by using this url: [[http://localhost:8080/]]
 
@@ -31,11 +32,11 @@ On Windows
 
 * Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
-   * Select **openldap-server** and **cygrunsrv** components.
-   * You can consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
+   * Select **openldap-server** and **cygrunsrv** components- consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/openldap/schema/
 * Add following line to slapd.conf:`include /etc/openldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw in slapd.conf (see example bellow)
+    * Note of your settings, as it is needed to configure cristal
 * Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin)
 
 On Linux, openldap-server should be available in your distribution's repositories.
