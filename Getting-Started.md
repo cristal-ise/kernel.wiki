@@ -27,10 +27,14 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 ### OpenLDAP
 
-On Windows, install [Cygwin](http://cygwin.com) including the **openldap-server** and **cygrunsrv** components.
+On Windows
 
+* Install [Cygwin](http://cygwin.com)
+   * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
+   * Select **openldap-server** and **cygrunsrv** components.
+   * You can consult this [tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/openldap/schema/
-* Add reference to schema in slapd.conf:`include /etc/openldap/schema/cristal.schema`
+* Add following line to slapd.conf:`include /etc/openldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw
 * Install as service/daemon. On windows use [cygrunsrv](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin)
 
@@ -38,7 +42,7 @@ On Linux, openldap-server should be available in your distribution's repositorie
 
 On Ubuntu e.g. 12.04 release, use the following instructions
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/ldap/schema/
-* Add reference to schema in /etc/ldap/slapd.conf: `include /etc/ldap/schema/cristal.schema`
+* Add Add following line to /etc/ldap/slapd.conf: `include /etc/ldap/schema/cristal.schema`
 * Set suffix, rootdn, rootpw
 
 The final version of your slapd.conf should look something like this: 
