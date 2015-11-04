@@ -27,7 +27,7 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 ### OpenLDAP
 
-On Windows, install [Cygwin](http://cygwin.com) including the openldap-server and cygrunsrv components.
+On Windows, install [Cygwin](http://cygwin.com) including the **openldap-server** and **cygrunsrv** components.
 
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/openldap/schema/
 * Add reference to schema in slapd.conf:`include /etc/openldap/schema/cristal.schema`
