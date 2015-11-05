@@ -33,20 +33,23 @@ On Windows
 * Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
    * Select **openldap-server** and **cygrunsrv** components - consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
-* Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/openldap/schema/
-* Add following line to slapd.conf:`include /etc/openldap/schema/cristal.schema`
-* Set suffix, rootdn, rootpw in slapd.conf (see example bellow)
-    * Note of your settings, as it is needed to configure cristal
+* Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into `/etc/openldap/schema/`
+* Edit `/etc/openldap/slapd.conf`
+    * Add following line:`include /etc/openldap/schema/cristal.schema`
+    * Set suffix, rootdn, rootpw (see example bellow)
+        * Note of your settings, as it is needed to configure cristal
 * Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin)
 
 On Linux, openldap-server should be available in your distribution's repositories.
 
 On Ubuntu e.g. 12.04 release, use the following instructions
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/ldap/schema/
-* Add Add following line to /etc/ldap/slapd.conf: `include /etc/ldap/schema/cristal.schema`
-* Set suffix, rootdn, rootpw
+* Edit `/etc/ldap/slapd.conf`
+    * Add following line: `include /etc/ldap/schema/cristal.schema`
+    * Set suffix, rootdn, rootpw
+        * Note of your settings, as it is needed to configure cristal
 
-The final version of your slapd.conf should look something like this: 
+The final version of your `slapd.conf` should look something like this: 
 
     #
     # THIS IS A COMMENT
