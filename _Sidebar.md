@@ -1,6 +1,7 @@
 ### [[Home]]
 
 * [[Getting started]]
+* [[Key features]]
 * [[Introduction]]
 * [[The CRISTAL-iSE API|API]]
 * Tutorials
