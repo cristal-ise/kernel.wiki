@@ -13,7 +13,7 @@
 ### Build-in Authentication and Authorisation
    - manage/evolve access rights and permissions declaratively
 
-### Code and Data can be Evolved together
+### Code and Data can Evolve together
    - reduced DevOps effort to support Cont Delivery (unified versioning mechanism)
 
 ### Immutable Business objects 
