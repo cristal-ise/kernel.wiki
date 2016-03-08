@@ -2,6 +2,7 @@ Cristal-iSE Documentation
 -------------------------
 
 * [[Getting started]] - Installing and running a CRISTAL-iSE server and Swing UI client.
+* [[Key Features]] - Short summary of key features of CRISTAL-iSE.
 * [[Introduction]] - What is CRISTAL and what does it do?
 * [[The CRISTAL-iSE API|API]] - How to design Items and develop client processes using CRISTAL-iSE 
 * Tutorials
