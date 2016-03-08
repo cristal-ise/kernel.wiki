@@ -1,20 +1,20 @@
-### Designed to cope with change
+### Designed to Cope with Change
    - Implement business functionality gradually without the need of reimplementing the full system
 
-### Built-in provenance
+### Built-in Provenance
    - all operations are fully audited, which means rich data is available for business analytics
 
-### Universal data catalogue
+### Universal Data Catalogue
    - manage/evolve structures on the fly and query them
 
-### Lightweight process description and execution
+### Lightweight Process Description and Execution
    - manage/evolve business process declaratively
 
-### Build-in authentication and authorisation
+### Build-in Authentication and Authorisation
    - manage/evolve access rights and permissions declaratively
 
-### Code and data can be evolved together (unified versioning mechanism)
-   - reduced DevOps effort to support Cont Delivery
+### Code and Data can be Evolved together
+   - reduced DevOps effort to support Cont Delivery (unified versioning mechanism)
 
 ### Immutable Business objects 
    - nothing is overwritten or thrown away
