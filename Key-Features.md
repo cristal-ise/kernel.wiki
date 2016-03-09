@@ -8,7 +8,7 @@
    - manage/evolve structures on the fly and query them
 
 ### Lightweight Process Description and Execution
-   - manage/evolve business process declaratively
+   - manage/evolve business process declaratively (orchestration)
 
 ### Build-in Authentication and Authorisation
    - manage/evolve access rights and permissions declaratively
