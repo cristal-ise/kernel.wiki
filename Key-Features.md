@@ -14,7 +14,7 @@
    - manage/evolve access rights and permissions declaratively
 
 ### Code and Data can Evolve together
-   - reduced DevOps effort to support Cont Delivery (unified versioning mechanism)
+   - unified versioning mechanism helps to reduce DevOps effort to support Cont Delivery
 
 ### Immutable Business objects 
    - nothing is overwritten or thrown away
