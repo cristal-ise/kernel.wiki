@@ -4,13 +4,13 @@ ClusterStorages declare their support for reading and/or writing one or more typ
 
 | C2KLocalObject type | Storage Path |
 |---------------------|--------------|
-| [[Property]] | /Property/<Name> |
-| [[Collection]] | /Collection/<Collection version>/<Name> |
+| [[Property]] | /Property/_Name_ |
+| [[Collection]] | /Collection/_Collection version_/_Name_ |
 | [[Workflow]] | /LifeCycle/Workflow |
-| [[Outcome]] | /Outcome/<Schema Name>/<Schema Version>/<Event ID> |
-| [[Event]] | /AuditTrail/<Event ID> |
-| [[Viewpoint]] | /ViewPoint/<Schema Name>/<View Name> |
-| [[Job]] (_Agents only_) | /Job/<Job ID> |
+| [[Outcome]] | /Outcome/_Schema Name_/_Schema Version_/_Event ID_ |
+| [[Event]] | /AuditTrail/_Event ID_ |
+| [[Viewpoint]] | /ViewPoint/_Schema Name_/_View Name_ |
+| [[Job]] (_Agents only_) | /Job/_Job ID_ |
 
 ClusterStorage implementations must be able to return an identical object to that passed to its `put()` method when its path is passed to its `get()` method. Fields that should be persisted to achieve this are listed in the classes mapfile, except for Outcomes, for which the storage of the Outcome XML fragment is sufficient.
 
