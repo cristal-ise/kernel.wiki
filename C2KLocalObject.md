@@ -28,7 +28,7 @@ Aside from its [[SystemKey]] and [[DomainPath]]s, all Item and Agent structure a
 
 Description objects using C2KLocalObject
  
- * [[ActivityDef]]
+ * [[ElementaryActivityDef]]
  * [[CompositeActivityDef]]
  * [[CollectionDescription]]
 
