@@ -1,3 +1,5 @@
+**WARNING: This page has been copied raw from the CRISTAL 2.x wiki for the purposes of preservation, so may be out-of-date, links may be broken, and the formatting is probably rubbish.**
+
 In CRISTAL 3.x, the hard-coded State Machine of CRISTAL 2.x was replaced with a described one, defined in StateMachine Items. 
 
  * Each State and Transition are identified by integer ID, and have non-unique names. 
