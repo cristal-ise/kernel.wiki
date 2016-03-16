@@ -1,7 +1,7 @@
 Items and Agents in CRISTAL are referenced by Path objects that are stored in a network accessible directory. There are two fundamental types of Path:
 
-* [[EntityPath]] - This is the abstract representation of the entity in the directory. It contains, and is identified by, the integer 'System Key', but can also include data to help with browsing and searching without accessing the other storages. The default LDAP kernel backend stores Properties for rendering.
-** [[AgentPath]]s are specialized EntityPaths which represent CRISTAL agent, and contain an encoded password so users can authenticate against the LDAP server.
+* [[ItemPath]] - This is the abstract representation of the entity in the directory. It contains, and is identified by, a UUID or 'System Key', but can also include data to help with browsing and searching without accessing the other storages. The default LDAP kernel backend stores Properties so that they can be loaded quickly for UIs to put trees and other lists of Items together quickly.
+** [[AgentPath]]s are specialized ItemPaths which represent CRISTAL agent, and contain an encoded password so users can authenticate against the LDAP server.
 
 * [[DomainPath]] - Completely separate to the entity tree is the domain tree, which is a domain specific organization of the Items and Agents in a tree that is supposed to be meaningful to the users. Items present in this tree as Domain Paths are aliases into the entity tree, so the same Item entry may appear in more than one place. Domain paths do not need to reference Items or Agents - in which case they are contexts (folders) to contain other Domain Paths. The last part of a DomainPath should correspond to the 'Name' property of the Item it refers to.
 ** A [[RolePath]] is a specialized DomainPath that references AgentPaths, for future LDAP authorization support.
