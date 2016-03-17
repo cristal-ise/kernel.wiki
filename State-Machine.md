@@ -18,9 +18,11 @@ h3. Bundled State Machine Definitions
 
 Three state machines are bundled with the kernel:
 
- # *Default* - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions.
-![SchemaFactory](3.xDefaultStateMachine.png)
- # *PredefinedStep* - a dummy state machine for [[PredefinedStep]]s. Features just one state, Available, and one transition, Done, which loops on it, allowing an Outcome of PredefinedStepOutcome v0.
- # *CompositeActivity* - a state machine for [[CompositeActivity|CompositeActivities]]. Can be Waiting, Started or Finished, and only Start then Complete. No outcome.
+- **Default** - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions.
+![DefaultStateMachine](3.xDefaultStateMachine.png)
+
+- **PredefinedStep** - a dummy state machine for [[PredefinedStep]]s. Features just one state, Available, and one transition, Done, which loops on it, allowing an Outcome of PredefinedStepOutcome v0.
+
+- **CompositeActivity** - a state machine for [[CompositeActivity|CompositeActivities]]. Can be Waiting, Started or Finished, and only Start then Complete. No outcome.
 
 Each Activity sub-class specifies which state machine it uses by default with the getDefaultSMName method. They may all be overridden with the StateMachineName and StateMachineVersion Activity properties.
