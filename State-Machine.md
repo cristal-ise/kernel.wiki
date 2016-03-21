@@ -5,14 +5,14 @@ In CRISTAL 3.x, the hard-coded State Machine of CRISTAL 2.x was replaced with a 
  * Each State and Transition are identified by integer ID, and have non-unique names. 
  * Each State indicates whether it is a terminal state that triggers the Workflow to proceed.
  * Each Transition can:
- ** Name a boolean activity property that can enable or disable it.
- ** Name a role that may override the Activity assigned Role for that Transition
- ** Indicate how it may change the Agent reservation: Set, clear or preserve
- ** Specify a Script that must be run during the Transition.
- ** Specify that an Outcome may be supplied, referencing its [[XMLSchema]].
- ** Indicate that the Outcome is required.
+  * Name a boolean activity property that can enable or disable it.
+  * Name a role that may override the Activity assigned Role for that Transition
+  * Indicate how it may change the Agent reservation: Set, clear or preserve
+  * Specify a Script that must be run during the Transition.
+  * Specify that an Outcome may be supplied, referencing its [[XMLSchema]].
+  * Indicate that the Outcome is required.
 
-Values for these properties can be explicit, or reference Activity properties like this: @${SchemaType}@
+Values for these properties can be explicit, or reference Activity properties like this: `${SchemaType}`. The referenced properties may also invoke [[data helpers|DataHelper]] to reference other Item data.
 
 h3. Bundled State Machine Definitions
 
