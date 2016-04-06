@@ -1,17 +1,17 @@
 ### Designed to Cope with Change
-   - Implement business functionality gradually without the need of reimplementing the full system
+_Implement business functionality gradually without the need of reimplementing the full system_
 
 ### Built-in Provenance
-   - all operations are fully audited, which means rich data is available for business analytics
+_All operations are fully audited, which means rich data is available for business analytics_
 
 ### Universal Data Catalogue
-   - manage/evolve structures on the fly and query them
+_Manage and evolve structures on the fly and query them_
 
 ### Lightweight Process Description and Execution
-   - manage/evolve business process declaratively (orchestration)
+_Manage and evolve business process declaratively_
 
 ### Build-in Authentication and Authorisation
-   - manage/evolve access rights and permissions declaratively
+_Manage and evolve access rights and permissions declaratively_
 
 ### Code and Data can Evolve together
 _Unified versioning mechanism reduces DevOps effort to support Cont Delivery_
@@ -23,4 +23,4 @@ _Unified versioning mechanism reduces DevOps effort to support Cont Delivery_
    On the other hand cristal-ise has a completely 'opposite' approach. Rather then tuning the delivery process it promotes specific design approach very similar to Domain-Driven Design (CQRS with Event Sourcing) and it implements an architecture style which has a lot in common with Microservices. This approach we call Description-Driven and it is the key to create a system which can cater for data and process changes.
 
 ### Immutable Business objects 
-   - nothing is overwritten or thrown away
+_Nothing is overwritten or thrown away_
