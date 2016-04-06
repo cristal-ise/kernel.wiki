@@ -1,5 +1,3 @@
-**WARNING: This page has been copied raw from the CRISTAL 2.x wiki for the purposes of preservation, so may be out-of-date, links may be broken, and the formatting is probably rubbish.**
-
 In CRISTAL 3.x, the hard-coded State Machine of CRISTAL 2.x was replaced with a described one, defined in StateMachine Items. 
 
  * Each State and Transition are identified by integer ID, and have non-unique names. 
@@ -14,7 +12,7 @@ In CRISTAL 3.x, the hard-coded State Machine of CRISTAL 2.x was replaced with a 
 
 Values for these properties can be explicit, or reference Activity properties like this: `${SchemaType}`. The referenced properties may also invoke [[data helpers|DataHelper]] to reference other Item data.
 
-h3. Bundled State Machine Definitions
+### Bundled State Machine Definitions
 
 Three state machines are bundled with the kernel:
 
@@ -23,6 +21,39 @@ Three state machines are bundled with the kernel:
 
 - **PredefinedStep** - a dummy state machine for [[PredefinedStep]]s. Features just one state, Available, and one transition, Done, which loops on it, allowing an Outcome of PredefinedStepOutcome v0.
 
-- **CompositeActivity** - a state machine for [[CompositeActivity|CompositeActivities]]. Can be Waiting, Started or Finished, and only Start then Complete. No outcome.
+- **CompositeActivity** - a state machine for [[CompositeActivities|CompositeActivity]]. Can be Waiting, Started or Finished. Transitions are Start, Complete or Loop (which reinitialized the activity, and run with the 'RepeatWhen' activity property). No outcome. 
 
 Each Activity sub-class specifies which state machine it uses by default with the getDefaultSMName method. They may all be overridden with the StateMachineName and StateMachineVersion Activity properties.
+
+### Custom State Machines
+
+Activities can have their own state machines defined. Each state machine contains state and transition definitions, containing the following data in its XML, as defined by the StateMachine kernel schema:
+
+#### State
+ 
+* _int_ **id** - State id. This is stored in each activity instance that uses this state machine. Usually numbered in sequence starting from 0. It is important to note that state ids are only unique within the current state machine, and will reference different states in different machines.
+* _String_ **name** - State name. Human readable.
+* _boolean_ **proceeds** - The state is a terminal state, and the activity should advance the workflow with a call to runNext if it is reached. 
+
+#### Transition
+
+* _int_ **id** - Transition id. Each job refers to a specific transition by this id. Not stored in the activity.
+* _String_ **Name** - Transition name. Human readable.
+* _int_ **origin** - The state id where this transition is available.
+* _int_ **target** - The state in which activities will end up when executing this transition.
+* _String_ **enablingProperty** - the activity property that enables this state. Should either contain a boolean value, or reference a [[DataHelper]] that will supply one.
+* _boolean_ **reinitializes** - indicates whether this transition reinitializes the state of the activity. This applies to composite activities, which will reset their child workflow on execution. Used for looping.
+* _String_ **roleOverride** - overrides the activity defined agent role for this transition. The value may explicitly name a role, or invoke a DataHelper to give one.
+* _String_ **reservation** - defines the change to the activity's ownership caused by this transition. Can be:
+  * set - the activity becomes reserved by the executing agent
+  * preserve - the activity owner does not change
+  * clear - the activity becomes ownerless
+* **Outcome**
+  * _String_ **name** - The name of the outcome schema. Can be a DomainPath, a UUID, or reference an activity property using ${this} syntax. The activity property may invoke a DataHelper to supply the value.
+  * _String_ **version** - Either an integer schema version number, or an activity property reference as above
+  * _boolean_ **required** - Whether or not the job must have a valid outcome set in order to successfully execute.
+* **Script**
+  * _String_ **name** - The name of the script. Can be a DomainPath, a UUID, or reference an activity property using ${this} syntax. The activity property may invoke a DataHelper to supply the value.
+  * _String_ **version** - Either an integer script version number, or an activity property reference as above.
+
+The State Machine itself must define an 'initialState', giving an integer state id.
