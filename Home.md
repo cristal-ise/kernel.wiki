@@ -4,7 +4,7 @@ Cristal-iSE Documentation
 * [[Getting started]] - Installing and running a CRISTAL-iSE server and Swing UI client.
 * [[Key Features]] - Short summary of key features of CRISTAL-iSE.
 * [[Introduction]] - What is CRISTAL-iSE and what does it do?
-   *  [[[[Technical Introduction]]]] - Gentle technical introduction to Description-Driven Framework
+   *  [[Technical Introduction]] - Gentle technical introduction to Description-Driven Framework
 * [[The CRISTAL-iSE API|API]] - How to design Items and develop client processes using CRISTAL-iSE 
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial) - Creating a basic Item Description and instantiating Items with it
