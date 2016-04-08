@@ -7,7 +7,7 @@
    * [[Universal Data Catalogue]]
    * [[Process Description]]
    * [[Build-in Security]]
-   * [[Code and Data can Evolve together]]
+   * [[Evolve Code with Data]]
    * [[Immutable Business objects]]   
 * [[Introduction]]
 * [[The CRISTAL-iSE API|API]]
