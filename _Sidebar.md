@@ -10,6 +10,7 @@
    * [[Evolve Code with Data]]
    * [[Immutable BOs]]   
 * [[Introduction]]
+   * [[Technical Introduction]]
 * [[The CRISTAL-iSE API|API]]
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial)
