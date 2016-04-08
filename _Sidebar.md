@@ -2,10 +2,10 @@
 
 * [[Getting started]]
 * [[Key features]]
-   * [[Cope with Change by Design]]
+   * [[Cope with Change]]
    * [[Built-in Provenance]]
    * [[Universal Data Catalogue]]
-   * [[Process Description and Execution]]
+   * [[Process Description]]
    * [[Build-in Security]]
    * [[Code and Data can Evolve together]]
    * [[Immutable Business objects]]
