@@ -2,6 +2,7 @@
 
 * [[Getting started]]
 * [[Key features]]
+   * [[Designed to Cope with Change]]
 * [[Introduction]]
 * [[The CRISTAL-iSE API|API]]
 * Tutorials
