@@ -13,7 +13,7 @@ _Manage and evolve business process declaratively_
 ### Build-in Authentication and Authorisation
 _Manage and evolve access rights and permissions declaratively_
 
-### Code and Data can Evolve together
+### Code and Data Evolves together
 _Unified versioning mechanism reduces DevOps effort to support Continuous Delivery_
 
 CRISTAL-iSE is the only software development framework which was fully designed to handle complete evolution of data (shema) and code (services) together from design to production and maintenance. In this view only Microsevices architecture has similar scope. But Microsevices does not cover data evolution, it only covers service (code) evolution.
