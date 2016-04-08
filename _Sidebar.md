@@ -8,8 +8,7 @@
    * [[Process Description]]
    * [[Build-in Security]]
    * [[Code and Data can Evolve together]]
-   * [[Immutable Business objects]]
-   
+   * [[Immutable Business objects]]   
 * [[Introduction]]
 * [[The CRISTAL-iSE API|API]]
 * Tutorials
