@@ -13,7 +13,7 @@ _Manage and evolve business process declaratively_
 ### Build-in Authentication and Authorisation
 _Manage and evolve access rights and permissions declaratively_
 
-### Code and Data Evolves together - [Further Details](Evolve-Code-with-Data)
+### [Code and Data Evolves together](Evolve-Code-with-Data)
 _Unified versioning mechanism reduces DevOps effort to support Continuous Delivery_
 
 ### Immutable Business objects 
