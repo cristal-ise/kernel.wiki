@@ -1,7 +1,7 @@
-### Designed to Cope with Change
+### [Designed to Cope with Change](Cope-with-Change)
 _Implement business functionality gradually without the need of reimplementing the full system_
 
-### Built-in Provenance
+### [Built-in Provenance](Built-in-Provenance)
 _All operations are fully audited, which means rich data is available for business analytics_
 
 ### Universal Data Catalogue
