@@ -6,7 +6,7 @@
    * [[Built-in Provenance]]
    * [[Universal Data Catalogue]]
    * [[Process Description]]
-   * [[Build-in Security]]
+   * [[Built-in Security]]
    * [[Evolve Code with Data]]
    * [[Immutable BOs]]
 * [[Introduction]]
