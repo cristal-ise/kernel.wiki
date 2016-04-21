@@ -7,10 +7,10 @@ _All operations are fully audited, which means rich data is available for busine
 ### [[Universal Data Catalogue]]
 _Manage and evolve structures on the fly and query them_
 
-### Lightweight Process Description and Execution
+### [Lightweight Process Description and Execution](Process-Description)
 _Manage and evolve business process declaratively_
 
-### Build-in Authentication and Authorisation
+### [Build-in Authentication and Authorisation]
 _Manage and evolve access rights and permissions declaratively_
 
 ### [Code and Data Evolves together](Evolve-Code-with-Data)
