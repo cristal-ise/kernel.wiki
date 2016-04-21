@@ -10,7 +10,7 @@ _Manage and evolve structures on the fly and query them_
 ### [Lightweight Process Description and Execution](Process-Description)
 _Manage and evolve business process declaratively_
 
-### [Build-in Authentication and Authorisation]
+### [Built-in Authentication and Authorisation](Built-in-Security)
 _Manage and evolve access rights and permissions declaratively_
 
 ### [Code and Data Evolves together](Evolve-Code-with-Data)
