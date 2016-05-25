@@ -1,4 +1,4 @@
-This page provides a comprehensive list of features which makes the CRISTSL-iSE framework unique. It is recommended to read all the bullet points bellow in the order they are shown, because the orders reflect the technical difficulty of the feature.
+This page provides a comprehensive list of features which makes the CRISTSL-iSE framework unique. Each point BELLOW opens a new page explaining the feature in great details. It is recommended to read all the points in the order they are shown, because the order reflects the technical difficulty of the feature.
 
 ### [Designed to Cope with Change](Cope-with-Change)
 _Implement business functionality gradually without the need of reimplementing the full system_
