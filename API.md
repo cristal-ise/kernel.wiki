@@ -28,12 +28,12 @@ This section details the objects that are created during CRISTAL process creatio
 
 _Singletons that CRISTAL processes use to find and communicate with Items_
 
-1.  [[Properties|ObjectProperties]] - Cristal process properties. Origin, usage and standard sets.
+1.  [[Properties|ObjectProperties]] - Cristal process configuration properties. Origin, usage and standard sets.
 1.  [[Lookup]] - Item and Agent Directory. Paths and resolution.
 1.  [[TransactionManager|ClusterStorageManager#TransactionManager]] - Persistency of Cristal local objects.
-1.  [[ProxyManager]] - Client proxies to cristal items and agents.
+1.  [[ProxyManager]] - Client proxies to cristal Items and Agents.
 1.  [[ModuleManager]] - Loads, imports and initializes CRISTAL modules, which supply additional functionality through bundled Items.
-1.  [[ResourceLoader]] - loads Java resources from the kernel or module jars.
+1.  [[ResourceLoader]] - loads Java resources from the kernel or Module jars.
 1.  [[CastorXMLUtility]] - Mapping between Cristal local objects and Schema described XML fragments using the kernel mapfiles.
 
 _Server only singletons_
