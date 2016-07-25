@@ -12,6 +12,6 @@ If the property 'Name' is not defined by the Property description, then it is au
 
 PropertyDescriptions are instantiated in 2 cases:
 
-1. When an Item is instantiated by its description Item (i.e. Factory Item), it calls the CreateItemFromDescription or CreateAgentFromDecription [[PredefinedStep]]. It reads the PropertyDescription outcome in the description Item(s) and copies the PropertyDescriptions into the properties of the newly created Item.
+1. When an Item is instantiated by its description Item (e.g. factory Item), it calls the CreateItemFromDescription or CreateAgentFromDecription [[PredefinedStep]]. The descriptionItem reads its own PropertyDescription outcome and copies the PropertyDescriptions into the properties of the newly created Item.
 
 2. Transitive and Class identifier properties play and important role instantiating [[CollectionDescription]]
