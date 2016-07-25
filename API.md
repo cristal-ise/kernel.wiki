@@ -68,7 +68,7 @@ _Collections declare relationships between Items_
 
 ## Scripting
 
-_Interacting with Items in activity and routing scripts_
+_Interacting with Items in activity, routing and instantiation scripts_
 
 1. [[Script]]
 1. [[PredefinedStep]]s - special activities that execute code on the server to modify aspects of the Item
