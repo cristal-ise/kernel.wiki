@@ -3,6 +3,9 @@ The [[Properties|Property]] of an Item are defined in its [[ItemDescription]] in
  * The name of the Property
  * Its default value on creation, if any
  * Whether the property is read-only after Item initialization, i.e. whether the WriteProperty [[predefined step|PredefinedStep]] may write to it.
- * Whether the property is a class identifier of the Item type. Items with these properties set to their default values are considered to be of the type defined by this PropertyDescription. 
+ * Whether the property is a class identifier of the Item type. Items with these properties set to their default values are considered to be of the type defined by this PropertyDescription.
+ * Whether the property is transitive or not. Class identifiers are transitive by default. A transitive property is instantiated when a [[CollectionDescription]] is instantiated.
 
-If the property 'Name' is not defined by the Property description, then it is automatically included as a writable property that is not a class identifier.
+If the property 'Name' is not defined by the Property description, then it is automatically included as a writable property that is not a class identifier and not transitive.
+
+Transitive and Class identifier properties play and important role instantiating [[CollectionDescription]]
