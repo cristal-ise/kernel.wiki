@@ -62,9 +62,9 @@ _The venerable key-value pair is used heavily to achieve flexibility_
 ## [[Collections|Collection]]
 _Collections declare relationships between Items_
 
-1. [[CollectionDescription]] - Defines collection instances to be created (Dependency/Aggregation)
 1. [[Dependency]] - Most basic collection type to reference Items
 1. [[Aggregation]] - Composition a fixed number of Item, which are individually typed
+1. [[CollectionDescription]] - Defines collection instances to be created (Dependency/Aggregation)
 
 ## Scripting
 
