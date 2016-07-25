@@ -59,7 +59,7 @@ _The venerable key-value pair is used heavily to achieve flexibility_
 1. [[ItemProperty]] - Properties of Item itself
 1. [[VertexProperty]] - Properties used in activities and collections
 
-## [[Collection|Collections]]
+## [[Collections|Collection]]
 _Collections declare relationships between Items_
 
 1. [[CollectionDescription]] - Defines collection instances to be created (Dependency/Aggregation)
