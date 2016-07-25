@@ -50,6 +50,14 @@ _Bundles of Items that add functionality to a kernel instance_
 1. [[ModuleXML]] - structure and syntax of the module xml specification.
 1. [[ModuleItem]] - representation of a module as a Cristal Item.
 
+# CRISTAL-iSE Building Blocks
+
+## Properties
+_The venerable key-value pair is used heavily to achieve flexibility_
+
+1. [[PropertyDescription]] - Properties that describe Item 'types' 
+1. [[ItemProperty|Property]] - Properties of Item itself
+1. [[VertexProperty]] - Properties used in activities and collections
 
 ## Scripting
 
