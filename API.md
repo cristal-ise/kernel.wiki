@@ -56,8 +56,15 @@ _Bundles of Items that add functionality to a kernel instance_
 _The venerable key-value pair is used heavily to achieve flexibility_
 
 1. [[PropertyDescription]] - Properties that describe Item 'types' 
-1. [[ItemProperty|Property]] - Properties of Item itself
+1. [[ItemProperty]] - Properties of Item itself
 1. [[VertexProperty]] - Properties used in activities and collections
+
+## [[Collection|Collections]]
+_Collections declare relationships between Items_
+
+1. [[CollectionDescription]] - Defines collection instances to be created (Dependency/Aggregation)
+1. [[Dependency]] - Most basic collection type to reference Items
+1. [[Aggregation]] - Composition a fixed number of Item, which are individually typed
 
 ## Scripting
 
