@@ -1,4 +1,4 @@
-Listed below are the currently supported CRISTAL properties. 
+Listed below are the currently supported CRISTAL configuration properties. 
 
 If AbstractMain.readC2KArgs() is used, for example when running a process that uses either org.cristalise.kernel.process.StandardServer, Properties are collected from various places in a specific order:
 
