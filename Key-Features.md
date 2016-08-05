@@ -10,7 +10,7 @@ _All operations are fully audited, which means rich data is available for busine
 _Manage and evolve structures on the fly and query them_
 
 ### [Lightweight Process Description and Execution](Process-Description)
-_Manage and evolve business process declaratively_
+_Model your business process, and execute it_
 
 ### [Built-in Authentication and Authorisation](Built-in-Security)
 _Manage and evolve access rights and permissions declaratively_
