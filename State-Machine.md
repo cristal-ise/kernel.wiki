@@ -12,6 +12,7 @@ In CRISTAL 3.x, the hard-coded State Machine of CRISTAL 2.x was replaced with a 
 
 Values for these properties can be explicit, or reference Activity properties like this: `${SchemaType}`. The referenced properties may also invoke [[data helpers|DataHelper]] to reference other Item data.
 
+
 ### Bundled State Machine Definitions
 
 Three state machines are bundled with the kernel:
