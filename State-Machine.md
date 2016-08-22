@@ -17,7 +17,7 @@ Values for these properties can be explicit, or reference Activity properties li
 Three state machines are bundled with the kernel:
 
 - **Default** - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions.
-![DefaultStateMachine](3.xDefaultStateMachine.png)
+![DefaultStateMachine](http://uml.mvnsearch.org/gist/f61ec3c44656fee0fa904fe402becec2)
 
 - **PredefinedStep** - a dummy state machine for [[PredefinedStep]]s. Features just one state, Available, and one transition, Done, which loops on it, allowing an Outcome of PredefinedStepOutcome v0.
 
