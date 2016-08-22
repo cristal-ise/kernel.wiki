@@ -1,4 +1,4 @@
-`
+```
 @startuml
 [*] -> Waiting
 Waiting --> Started: Start
@@ -17,4 +17,4 @@ note as N1
   but it preservers Agent reservation.
 end note
 @enduml
-`
+```
