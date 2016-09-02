@@ -28,7 +28,9 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 ### OpenLDAP
 
-On Windows
+_There are 2 ways to configure OpenLDAP, the static configuration based on editing slapd.conf file, and the runtime configuration (RTC) system using LDAP client tools. We use the static configuration on windows, on ubuntu we recommend to use the RTC method._
+
+**On Windows (slapd.conf)**
 
 * Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
@@ -41,9 +43,7 @@ On Windows
         * Note of your settings, as it is needed to configure cristal
 * Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin)
 
-On Linux, openldap-server should be available in your distribution's repositories.
-
-On Ubuntu e.g. 12.04 release, use the following instructions
+On Linux (e.g. Ubuntu 12.04) , openldap-server should be available in your distribution's, so use the following instructions:
 * Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/ldap/schema/
 * Edit `/etc/ldap/slapd.conf`
     * Add following line: `include /etc/ldap/schema/cristal.schema`
@@ -72,6 +72,31 @@ The final version of your `slapd.conf` should look something like this:
     directory      /var/lib/ldap
     index          objectClass eq
     index          cn eq,pres,sub
+
+**On Ubuntu - Runtime Configuration**
+
+* Read this documentation it is very informative if you are not familiar with LDAP - https://help.ubuntu.com/lts/serverguide/openldap-server.html
+    * Check the /etc/hosts file. If thee is no domain specified for `127.0.1.1 ` use `dc=nodomain` instead of `dc=example,dc=com`
+    * Install and configure ldap packages:
+        * `sudo apt install slapd ldap-utils`
+        * `sudo dpkg-reconfigure slapd`
+            * This is not required in the server guide, but the values you provide are essential for the configuration of CRISTAL-iSE later
+    * Check if install is correct:
+        * `sudo ldapsearch -Q -LLL -Y EXTERNAL -H ldapi:/// -b cn=config dn`
+        * `ldapsearch -x -LLL -H ldap:/// -b dc=nodomain dn`
+    * Upload cristal schema. The converted schema in ldif format is available here: [cristal.ldif](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.ldif)
+        * `sudo ldapadd -Q -Y EXTERNAL -H ldapi:/// -f cristal.ldif`
+
+This is the LDAP section in the cristal clc file used to run integration test on localhost:
+
+    // LDAP Lookup config
+    LDAP.GlobalPath=dc=nodomain
+    LDAP.RootPath=cn=cristal
+    LDAP.LocalPath=cn=integTest
+    LDAP.port=389
+    LDAP.host=localhost
+    LDAP.user=cn=admin,dc=nodomain
+    LDAP.password=cristal
 
 
 Running the CRISTAL-ISE server and Swing UI
