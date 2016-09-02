@@ -73,7 +73,7 @@ The final version of your `slapd.conf` should look something like this:
     index          objectClass eq
     index          cn eq,pres,sub
 
-**On Ubuntu - Runtime Configuration**
+**On Ubuntu - Runtime Configuration**<br>
 Read this documentation it is very informative if you are not familiar with LDAP - https://help.ubuntu.com/lts/serverguide/openldap-server.html. The steps bellow are extracted from this guide.
 
 * Check the /etc/hosts file. If thee is no domain specified for `127.0.1.1 ` use `dc=nodomain` instead of `dc=example,dc=com`
