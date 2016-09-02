@@ -89,7 +89,7 @@ Read this documentation it is very informative if you are not familiar with LDAP
 1. Check if cristal schema was added correctly:
     * `sudo slapcat | grep -i cristal`
 
-This is the LDAP section in the cristal clc file used to run integration test on localhost:
+This is the LDAP section in the cristal clc file used to run integration test on localhost. Most of these config values are specified while you run `sudo dpkg-reconfigure slapd`:
 
     // LDAP Lookup config
     LDAP.GlobalPath=dc=nodomain
