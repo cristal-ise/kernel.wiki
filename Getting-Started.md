@@ -76,7 +76,7 @@ The final version of your `slapd.conf` should look something like this:
 **On Ubuntu - Runtime Configuration**<br>
 Read this documentation it is very informative if you are not familiar with LDAP - https://help.ubuntu.com/lts/serverguide/openldap-server.html. The steps bellow are extracted from this guide.
 
-* Check the /etc/hosts file. If thee is no domain specified for `127.0.1.1 ` use `dc=nodomain` instead of `dc=example,dc=com`
+1. Check the /etc/hosts file. If thee is no domain specified for `127.0.1.1 ` use `dc=nodomain` instead of `dc=example,dc=com`
 1. Install and configure ldap packages:
     * `sudo apt install slapd ldap-utils`
     * `sudo dpkg-reconfigure slapd`
@@ -86,6 +86,8 @@ Read this documentation it is very informative if you are not familiar with LDAP
     * `ldapsearch -x -LLL -H ldap:/// -b dc=nodomain dn`
 1. Upload cristal schema. The converted schema in ldif format is available here: [cristal.ldif](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.ldif)
     * `sudo ldapadd -Q -Y EXTERNAL -H ldapi:/// -f cristal.ldif`
+1. Check if cristal schema was added correctly:
+    * `sudo slapcat | grep -i cristal`
 
 This is the LDAP section in the cristal clc file used to run integration test on localhost:
 
