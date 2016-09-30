@@ -17,7 +17,7 @@ Values for these properties can be explicit, or reference Activity properties li
 
 Three state machines are bundled with the kernel:
 
-- **Default** - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions. Link to gist to edit the diagram bellow: [CRISTAL-iSEDefaultSM.puml](https://gist.github.com/kovax/f61ec3c44656fee0fa904fe402becec2)
+- **Default** - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions - check the diagram bellow for more details. The diagram can be changed by editing this gist: [CRISTAL-iSEDefaultSM.puml](https://gist.github.com/kovax/f61ec3c44656fee0fa904fe402becec2)
 ![DefaultStateMachine](http://uml.mvnsearch.org/gist/f61ec3c44656fee0fa904fe402becec2)
 
 - **PredefinedStep** - a dummy state machine for [[PredefinedStep]]s. Features just one state, Available, and one transition, Done, which loops on it, allowing an Outcome of PredefinedStepOutcome v0.
