@@ -9,4 +9,4 @@ OutcomeInitators can be defined to construct an initial state for the Outcome, w
 
 This implementation is given in the [[CRISTA-iSEL Properties|CRISTALProperties]], mapping a keyword onto a Java class which is the implementation of the OutcomeInitiator interface. The property key should be 'OutcomeInit.*keyword*', and the value is either the Java classname or a singleton instance of the initiator. That initiator will then be invoked for every activity that contains the keyword as the value of its 'OutcomeInit' property.
 
-Kernel provides one implementation : [QueryOutcomeInitiator](cristal-ise/kernel/blob/master/src/main/java/org/cristalise/kernel/persistency/outcome/QueryOutcomeInitiator.java)
+Kernel provides one implementation : [QueryOutcomeInitiator](../blob/master/src/main/java/org/cristalise/kernel/persistency/outcome/QueryOutcomeInitiator.java)
