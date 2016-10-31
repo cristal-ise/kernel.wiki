@@ -1,6 +1,6 @@
 **WARNING: This page has been copied raw from the CRISTAL 2.x wiki for the purposes of preservation, so may be out-of-date, links may be broken, and the formatting is probably rubbish.**
 
-An Activity represents a task that needs to be done by an [[Agent]] as part of the lifecycle of an Item. An Activity may traverse several states during execution, as dictated by its [[StateMachine]].
+An Activity represents a task that needs to be done by an [[Agent]] as part of the lifecycle of an Item. An Activity may traverse several states during execution, as dictated by its [[State-Machine]].
 
 Activities have:
 
