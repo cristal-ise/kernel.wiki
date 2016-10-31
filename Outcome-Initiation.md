@@ -10,3 +10,5 @@ OutcomeInitators can be defined to construct an initial state for the Outcome, w
 This implementation is given in the [[CRISTA-iSEL Properties|CRISTALProperties]], mapping a keyword onto a Java class which is the implementation of the OutcomeInitiator interface. The property key should be 'OutcomeInit.*keyword*', and the value is either the Java classname or a singleton instance of the initiator. That initiator will then be invoked for every activity that contains the keyword as the value of its 'OutcomeInit' property.
 
 Kernel provides one implementation : [QueryOutcomeInitiator](../blob/master/src/main/java/org/cristalise/kernel/persistency/outcome/QueryOutcomeInitiator.java)
+
+**QueryOutcomeInitiator** executes the [[Query]] associated with the Activity when the Job contains `OutcomeInit = Query` Activity property. Also such Query will not be executed during Job execution (i.e. `AgentProxy.execute(job)` ) to avoid potential override of user provided values.
