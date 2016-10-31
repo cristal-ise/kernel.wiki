@@ -1,3 +1,5 @@
+**This page needs to be rewritten becuase many of the new Propoerties are not reflecte here. Also use the JavaDoc of the BuiltInVertexProperties class**
+
 All [[Activities|Activity]] contain name/value properties that configure them. Certain properties are used by the kernel, but additional properties may be added by the domain to be used by [[Script]]s and Agent implementations. [[Job]]s contain a copy of all activity properties.
 
 At the description level, both Activity descriptions and their referencing Activity slots in Composite Activity descriptions may define properties. When the Activity is instantiated, the two sets are merged, with the slot properties overwriting any Activity properties of the same name. Generic Activities may be parametrized in this way, and Activity properties may be defined as abstract to indicate that they must be overridden in slots, and instantiation will fail if they are not.
