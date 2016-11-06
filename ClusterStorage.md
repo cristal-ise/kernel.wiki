@@ -24,7 +24,7 @@ ClusterStorage is an abstract class in the org.cristalise.kernel.persistency pac
 * `put(Integer sysKey, C2KLocalObject obj)` - store the given object of the Entity with the given system key under the relevant path.
 * `delete(Integer sysKey, Path obj)` - delete the object stored in the Entity with the given system key, under the given path.
 
-Two query methods exist, but they are deprecated and should not be used:
+There are two methods to support execution of [[Query]]:
 
-* `Object query(Object query)` - Perform a query and return the result. The query and result classes are entirely storage specific.
-* `String queryToXML(Object query)` - Perform a query and return the result as an XML fragment. The query and result classes are entirely storage specific.
+* `boolean checkQuerySupport(String language)` - Checks is the Query is supported by the ClusterStorage implementation.
+* `String executeQuery(Query query)` - Perform a query and return the result as an XML. AgenProxy.execute(job) validates the result agains the Schema associated with the Job.
