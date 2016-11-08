@@ -59,6 +59,17 @@ The final version of your `slapd.conf` should look something like this:
     index          objectClass eq
     index          cn eq,pres,sub
 
+This is the LDAP section in the cristal clc file used to run integration test on localhost.
+
+    // LDAP Lookup config
+    LDAP.GlobalPath=o=cern,c=ch
+    LDAP.RootPath=cn=cristal
+    LDAP.LocalPath=cn=integTest
+    LDAP.port=389
+    LDAP.host=localhost
+    LDAP.user=cn=Manager,o=cern,c=ch
+    LDAP.password=slap
+
 **On Ubuntu - Runtime Configuration**<br>
 Read this documentation it is very informative if you are not familiar with LDAP - https://help.ubuntu.com/lts/serverguide/openldap-server.html. The steps bellow are extracted from this guide.
 
