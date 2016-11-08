@@ -10,7 +10,7 @@ or they can be pulled directly from github. The server can work both on Linux an
 
 ### Java 
 
-* CRISTAL requires Java 1.7 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version:
+* CRISTAL requires Java 1.8 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version:
   * Server JRE on Windows:
 http://www.oracle.com/technetwork/java/javase/downloads/server-jre7-downloads-1931105.html
 
