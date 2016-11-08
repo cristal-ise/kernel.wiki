@@ -17,7 +17,7 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 
 ### eXist
 
-* Download from: http://sourceforge.net/projects/exist/files/latest/download and install.
+* Download from: http://exist-db.org
 * Install it as a service/daemon
 * Default username and password is admin/admin.
     * Change this if you need it to be secure, but make a note of your settings, as it is needed to configure cristal
