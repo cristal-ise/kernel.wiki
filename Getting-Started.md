@@ -9,8 +9,9 @@ The current _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe
 or they can be pulled directly from github. The server can work both on Linux and Windows.
 
 ### Java 
-CRISTAL-iSE requires Java 1.8 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version. Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
-  * Latest OpenJDK on Linux from your package repository.
+**CRISTAL-iSE requires Java 1.8 or higher**. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version. 
+  * Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
+  * Latest OpenJDK on Linux is available from your package repository.
 
 ### eXist
 
