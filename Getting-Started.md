@@ -32,16 +32,16 @@ _There are 2 ways to configure OpenLDAP, the static configuration based on editi
 
 **On Windows (slapd.conf)**
 
-* Install [Cygwin](http://cygwin.com)
+1. Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
    * Select **openldap-server** and **cygrunsrv** components - consult [this tutorial](http://gagsap37.blogspot.co.uk/2014/04/setting-up-openldap-on-windows-using.html) for further details
-* Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into `/etc/openldap/schema/`
+1. Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into `/etc/openldap/schema/`
     * On Windows this directory can be found in `C:\cygwin\etc\openldap` provided you used the default cygwin installation directory
-* Edit `/etc/openldap/slapd.conf`
+1. Edit `/etc/openldap/slapd.conf`
     * Add following line:`include /etc/openldap/schema/cristal.schema`
     * Set suffix, rootdn, rootpw (see example bellow)
         * Note of your settings, as it is needed to configure cristal
-* Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin):
+1. Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin):
     * `cygrunsrv --install OpenLDAP --path /usr/sbin/slapd --args "-d 0 -h ldap://localhost:389 -f /etc/openldap/slapd.conf" --desc OpenLDAP/Cygwin`
 
 On Linux (e.g. Ubuntu 12.04) , openldap-server should be available in your distribution's, so use the following instructions:
