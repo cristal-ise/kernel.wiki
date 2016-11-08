@@ -9,10 +9,7 @@ The current _cristalise-dev_ package can be downloaded from: http://dev.cccs.uwe
 or they can be pulled directly from github. The server can work both on Linux and Windows.
 
 ### Java 
-
-* CRISTAL requires Java 1.8 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version
-
-Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
+CRISTAL-iSE requires Java 1.8 or higher. It works with both the standard Oracle JDK and OpenJDK. You can either use the standard Java JRE, or get a server version. Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
   * Latest OpenJDK on Linux from your package repository.
 
 ### eXist
@@ -20,7 +17,7 @@ Set JAVA_HOME, add java/bin dir to PATH, associate .jar with bin/java.exe -jar
 * Download from: http://exist-db.org
 * Install it as a service/daemon
 * Default username and password is admin/admin.
-    * Change this if you need it to be secure, but make a note of your settings, as it is needed to configure cristal
+    * Change this if you need it to be secure, but make a note of your settings, as it is needed to configure CRISTAL-iSE
 * In linux it is advisable to see if you can find it in your package management system. Or you can download it and install it manually into /opt or your home directory.
 * You can test the eXist installation by using this url: [[http://localhost:8080/]]
 
