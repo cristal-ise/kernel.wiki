@@ -44,20 +44,10 @@ _There are 2 ways to configure OpenLDAP, the static configuration based on editi
 1. Install as Windows service by executing the **cygrunsrv** command provided in [this tutorial](http://www.rigsb.net/2009/04/16/run-openldap-as-a-windows-service-via-cygwin):
     * `cygrunsrv --install OpenLDAP --path /usr/sbin/slapd --args "-d 0 -h ldap://localhost:389 -f /etc/openldap/slapd.conf" --desc OpenLDAP/Cygwin`
 
-On Linux (e.g. Ubuntu 12.04) , openldap-server should be available in your distribution's, so use the following instructions:
-* Copy [cristal.schema](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.schema) into /etc/ldap/schema/
-* Edit `/etc/ldap/slapd.conf`
-    * Add following line: `include /etc/ldap/schema/cristal.schema`
-    * Set suffix, rootdn, rootpw
-        * Note of your settings, as it is needed to configure cristal
-
 The final version of your `slapd.conf` should look something like this: 
 
-    include        /etc/ldap/schema/core.schema
-    include        /etc/ldap/schema/cristal.schema
-
-    pidfile        /run/slapd/slapd.pid
-    argsfile       /run/slapd/slapd.args
+    include        /etc/openldap/schema/core.schema
+    include        /etc/openldap/schema/cristal.schema
 
     modulepath     /lib/ldap/
     moduleload     back_bdb.so	
@@ -66,7 +56,6 @@ The final version of your `slapd.conf` should look something like this:
     suffix         "o=cern,c=ch"
     rootdn         "cn=Manager,o=cern,c=ch"
     rootpw         slap
-    directory      /var/lib/ldap
     index          objectClass eq
     index          cn eq,pres,sub
 
