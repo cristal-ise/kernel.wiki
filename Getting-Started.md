@@ -53,10 +53,6 @@ On Linux (e.g. Ubuntu 12.04) , openldap-server should be available in your distr
 
 The final version of your `slapd.conf` should look something like this: 
 
-    #
-    # THIS IS A COMMENT
-    #
-
     include        /etc/ldap/schema/core.schema
     include        /etc/ldap/schema/cristal.schema
 
