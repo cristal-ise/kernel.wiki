@@ -55,7 +55,7 @@ The final version of your `slapd.conf` should look something like this:
     index          objectClass eq
     index          cn eq,pres,sub
 
-This is the LDAP section in the cristal clc file used to run integration test on localhost.
+This is the LDAP section in the cristal clc file used to run integration test on localhost (Windows).
 
     // LDAP Lookup config
     LDAP.GlobalPath=o=cern,c=ch
@@ -73,7 +73,7 @@ Read this documentation it is very informative if you are not familiar with LDAP
 1. Install and configure ldap packages:
     * `sudo apt install slapd ldap-utils`
     * `sudo dpkg-reconfigure slapd`
-        * This is not required in the server guide, but the values you provide are essential for the configuration of CRISTAL-iSE later
+        * This is not required in the server guide, but the values you provide during the process are essential to configure CRISTAL-iSE (see clc file fragment bellow)
 1. Check if install is correct:
     * `sudo ldapsearch -Q -LLL -Y EXTERNAL -H ldapi:/// -b cn=config dn`
     * `ldapsearch -x -LLL -H ldap:/// -b dc=nodomain dn`
@@ -82,7 +82,7 @@ Read this documentation it is very informative if you are not familiar with LDAP
 1. Check if cristal schema was added correctly:
     * `sudo slapcat | grep -i cristal`
 
-This is the LDAP section in the cristal clc file used to run integration test on localhost. Most of these config values are specified while you run `sudo dpkg-reconfigure slapd`:
+This is the LDAP section in the _cristal clc_ file used to run integration test on localhost (Linux/Ubuntu). Most of these config values are specified while you run `sudo dpkg-reconfigure slapd`:
 
     // LDAP Lookup config
     LDAP.GlobalPath=dc=nodomain
