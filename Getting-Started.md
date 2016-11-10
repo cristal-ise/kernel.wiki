@@ -26,7 +26,7 @@ or they can be pulled directly from github. The server can work both on Linux an
 
 _There are 2 ways to configure OpenLDAP, the static configuration based on editing slapd.conf file, and the runtime configuration (RTC) system using LDAP client tools. We use the static configuration on windows, on ubuntu we recommend to use the RTC method._
 
-**On Windows (slapd.conf)**
+**On Windows - Static slapd.conf**
 
 1. Install [Cygwin](http://cygwin.com)
    * Download and run [setup-x86.exe](https://cygwin.com/setup-x86.exe)
