@@ -77,19 +77,6 @@ Read this documentation it is very informative if you are not familiar with LDAP
 1. Check if install is correct:
     * `ldapsearch -x -LLL -H ldap:/// -b dc=nodomain dn`
     * `sudo ldapsearch -Q -LLL -Y EXTERNAL -H ldapi:/// -b cn=config dn`
-```
-    dn: cn=config
-    dn: cn=module{0},cn=config
-    dn: cn=schema,cn=config
-    dn: cn={0}core,cn=schema,cn=config
-    dn: cn={1}cosine,cn=schema,cn=config
-    dn: cn={2}nis,cn=schema,cn=config
-    dn: cn={3}inetorgperson,cn=schema,cn=config
-    dn: olcBackend={0}mdb,cn=config
-    dn: olcDatabase={-1}frontend,cn=config
-    dn: olcDatabase={0}config,cn=config
-    dn: olcDatabase={1}mdb,cn=config
-```
 1. Upload cristal schema. The converted schema in ldif format is available here: [cristal.ldif](https://github.com/cristal-ise/lookup-ldap/blob/master/openldap/cristal.ldif)
     * `sudo ldapadd -Q -Y EXTERNAL -H ldapi:/// -f cristal.ldif`
 1. Check if cristal schema was added correctly:
@@ -102,7 +89,7 @@ Read this documentation it is very informative if you are not familiar with LDAP
     dn: cn={1}cosine,cn=schema,cn=config
     dn: cn={2}nis,cn=schema,cn=config
     dn: cn={3}inetorgperson,cn=schema,cn=config
-    **dn: cn={4}cristal,cn=schema,cn=config**
+    dn: cn={4}cristal,cn=schema,cn=config      <- this is a new line
     dn: olcBackend={0}mdb,cn=config
     dn: olcDatabase={-1}frontend,cn=config
     dn: olcDatabase={0}config,cn=config
