@@ -7,3 +7,5 @@ Items and Agents in CRISTAL are referenced by Path objects that are stored in a 
 ** A [[RolePath]] is a specialized DomainPath that references AgentPaths, for future LDAP authorization support.
 
 The LDAP Lookup object is initialized with the [[Gateway]] and is available as a static singleton within it. It manages the CRISTAL process' LDAP connection - which in the case of a server will be connected as the root user, but in a client process will authenticate against a CRISTAL Agent.
+
+![CRISTAL-iSE_LookupPath.puml](http://uml.mvnsearch.org/gist/a88477cbfd8e02cbd1c970e523215e13)
