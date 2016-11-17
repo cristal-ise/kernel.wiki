@@ -56,5 +56,8 @@ Activities can have their own state machines defined. Each state machine contain
 * **Script**
   * _String_ **name** - The name of the script. Can be a DomainPath, a UUID, or reference an activity property using ${this} syntax. The activity property may invoke a DataHelper to supply the value.
   * _String_ **version** - Either an integer script version number, or an activity property reference as above.
+* **Query**
+  * _String_ **name** - The name of the query. Can be a DomainPath, a UUID, or reference an activity property using ${this} syntax. The activity property may invoke a DataHelper to supply the value.
+  * _String_ **version** - Either an integer script version number, or an activity property reference as above.
 
 The State Machine itself must define an 'initialState', giving an integer state id.
