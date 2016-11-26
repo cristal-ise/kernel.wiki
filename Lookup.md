@@ -8,4 +8,4 @@ Items and Agents in CRISTAL are referenced by Path objects that are stored in a 
 
 The LDAP Lookup object is initialized with the [[Gateway]] and is available as a static singleton within it. It manages the CRISTAL process' LDAP connection - which in the case of a server will be connected as the root user, but in a client process will authenticate against a CRISTAL Agent.
 
-![CRISTAL-iSE_LookupPath.puml](http://uml.mvnsearch.org/gist/a88477cbfd8e02cbd1c970e523215e13)
+![https://gist.github.com/kovax/a88477cbfd8e02cbd1c970e523215e13](https://www.planttext.com/plantuml/svg/VLAnJiCm4Dtz5IUpWLp1YafKH9TE850dO71ZanWbTcLVX53fltEnapX5ebFak_VktNkNLK3fiMiRXgxIM6iF1mPF4cjO_WW1pwxH_MjUsw1k_zRMhfN6nkgHZO3Kkg-qnTZ93V5Q6wMqVM_q1ueYop2v2-XbYV3Go106XULOBOf-FH0lw8sjO9_qM5O7lfUUzE260sdpiZQDWai-Mn1kWNCsAlvBc00HVY91NJ4ipYa-oktDNYyMD66APZ8D2IxY9zjCxgOyUbC7EWMQyWXNWpll7C8TS9fay9js0BZORZThw3gZ-iVZxbDJKiRvFeGqShRdsQ4gudWcZhkTPNa2HKuPETdb_2fMjlhaI25yEQ-8jj9MqR_s2m00)
