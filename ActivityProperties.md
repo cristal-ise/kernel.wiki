@@ -27,4 +27,6 @@ The following properties are used by the default state machines of the kernel, b
 | SchemaVersion | String or Integer | *none* | The version of the XML Schema to use. |
 | ScriptName | String | *none* | Specifies that the named Script should be run on completion of this Activity |
 | ScriptVersion | String or Integer | *none* | The version of the Script to run |
+| QueryName | String | *none* | Specifies that the named Query should be run on completion of this Activity |
+| QueryVersion | String or Integer | *none* | The version of the Query to run |
  
