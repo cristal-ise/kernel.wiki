@@ -6,7 +6,7 @@ Properties are important for typed collections. If the PropertyDescription outco
 
 The Property 'Name' is special. It is the 'domain key' of the Item, and the last part of any [[DomainPath]]s the Item has.
 
-On Activity execution, a list of Properties could be updates. An Activity may specify a list of 'Property.${name}' properties to update the Property specified by the `${name}` string and its value can be the
+On Activity execution, a list of Properties could be updates. An Activity may specify a list of 'ItemProperty.${name}' properties to update the Property specified by the `${name}` string and its value can be the
 
 * value to be updated
 * ban xpath expression to select a value from the actual Outcome
