@@ -43,7 +43,7 @@ Activities can have their own state machines defined. Each state machine contain
 * _String_ **Name** - Transition name. Human readable.
 * _int_ **origin** - The state id where this transition is available.
 * _int_ **target** - The state in which activities will end up when executing this transition.
-* _String_ **enablingProperty** - the activity property that enables this state. Should either contain a boolean value, or reference a [[DataHelper]] that will supply one. The Transition is disabled if this property is undefined.
+* _String_ **enablingProperty** - the activity property that enables this state change. Should either contain a boolean value, or reference a [[DataHelper]] that will supply one. The Transition is disabled if this property is undefined.
 * _boolean_ **reinitializes** - indicates whether this transition reinitializes the state of the activity. This applies to composite activities, which will reset their child workflow on execution. Used for looping.
 * _String_ **roleOverride** - overrides the activity defined agent role for this transition. The value may explicitly name a role, or invoke a DataHelper to give one.
 * _String_ **reservation** - defines the change to the activity's ownership caused by this transition. Can be:
