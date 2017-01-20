@@ -12,4 +12,4 @@ Description-Driven Approach (DDA) is an architecture style for Evolutionary Syst
 
 For evolution the most important aspect is to define the relevant **scope of change**. The software development community uses different approach to define such scope. In Domain Driven Design (DDD) the scope is the size of the [Aggregate](http://martinfowler.com/bliki/DDD_Aggregate.html), for Microservices the scope is the size of a Service, for Continuous Delivery the scope is the independently deployable unit of code. Even the different branching strategies define the scope of the branch (feature, task, release, integration, ...), so the SDLC can handle the change independently. 
 
-CRISTAL-iSE is based on 3 major concept to define the possible scope of change: relationship, process, data ...
+CRISTAL-iSE is based on 3 major concept to define the possible scope of change: relationship, process, data ... (Needs to be finsihed)
