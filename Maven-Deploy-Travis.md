@@ -42,7 +42,7 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
 1. Create the secure environment variables in Travis
 
     It can be done using the settings pages of travis, e.g. https://travis-ci.org/cristal-ise/jooqdb/settings, or
-    use the follwoing commands bellow:
+    use the following commands bellow:
     ```
     $ travis login
     $ travis enable -r cristal-ise/<repository>
