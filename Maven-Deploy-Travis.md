@@ -3,7 +3,7 @@ _Our guide is based on this existing template, we reused the deploy.sh script, m
 
 _https://github.com/making/travis-ci-maven-deploy-skelton_
 
-### Steps to follow 
+### Steps to follow
 1. Create a JIRA Account at sonatype.org
 1. Create a new OOSRH ticket
   
@@ -20,6 +20,7 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
 
 1. Encrypt the gpg files to secure them in github
 
+    This will overwrite the existing `secring.gpg.enc` and `pubring.gpg.enc` file you have copied in the previous step.
     ```
     $ cd <location of the project>
     $ export ENCRYPTION_PASSWORD=<password to encrypt>
