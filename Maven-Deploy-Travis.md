@@ -28,12 +28,12 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
     $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/pubring.gpg -out deploy/pubring.gpg.enc
     ```
 
-1. Edit maven file (pom.xml) of the project
+1. Edit the `pom.xml` file of the project
 
    Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from one of our 
    existing project.
 
-1. Copy the .travis.yml file from one of our existing project
+1. Copy the `.travis.yml` file from one of our existing project
 
 1. Install travis cli on your computer
 
