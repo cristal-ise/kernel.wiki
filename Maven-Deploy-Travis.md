@@ -1,21 +1,50 @@
-# How to deploy to Maven Central (sonatype) using Travis:
+## How to deploy to Maven Central (sonatype) using Travis
+_Our guide is based on this existing template, we reused the deploy.sh script and the travis.yml file entirely:_
 
-It is based on this template:
-https://github.com/making/travis-ci-maven-deploy-skelton
+_https://github.com/making/travis-ci-maven-deploy-skelton_
 
-http://central.sonatype.org/pages/working-with-pgp-signatures.html
+### Steps to follow 
+1. Create a JIRA Account at sonatype.org
+1. Create a new OOSRH ticket
+  
+    These 2 steps are explained in this guide: http://central.sonatype.org/pages/ossrh-guide.html.
+    In the ticket explain that you want to be able to administrate the existing `org.cristalise` groupdId.
 
-``` console
-gpg --gen-key
-gpg --list-secret-keys
+1. Generate Pretty Good Privacy (PGP) keys
 
-$ export ENCRYPTION_PASSWORD=<password to encrypt>
-$ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/secring.gpg -out deploy/secring.gpg.enc
-$ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/pubring.gpg -out deploy/pubring.gpg.enc
+    These steps are explained in this guide: http://central.sonatype.org/pages/working-with-pgp-signatures.html.
+    Use `gpg --list-secret-keys` to find the keyid or keyname. In the guide such keyid is `C6EED57A` and this 
+    is what you need to find in your gpg database, and use for `GPG_KEYNAME` environment variable bellow.
 
-travis env set SONATYPE_USERNAME <uid>
-travis env set SONATYPE_PASSWORD <pwd1>
-travis env set ENCRYPTION_PASSWORD <pwd2>
-travis env set GPG_KEYNAME <the key looks like:B56B4CE4
-travis env set GPG_PASSPHRASE <passphase>
-```
+1. Install travis cli on your computer
+
+    Use this command: `gem install travis`. On windows use cygwin. In order to use gem command 
+    install ruby development tools first together with make.
+
+1. Encrypt the gpg files to secure them in github
+
+    ```
+    $ cd <location of the project>
+    $ export ENCRYPTION_PASSWORD=<password to encrypt>
+    $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/secring.gpg -out deploy/secring.gpg.enc
+    $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/pubring.gpg -out deploy/pubring.gpg.
+    ```
+
+1. Edit maven file (pom.xml) of the project
+
+   Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from our 
+   existing project.
+
+1. Edit travis file (.travis.yml) of the project
+
+   The best is to copy it from our existing project.
+
+1. hkjhlkjhlkj
+
+    ```
+    $ travis env set SONATYPE_USERNAME <uid> 
+    $ travis env set SONATYPE_PASSWORD <pwd1>
+    $ travis env set ENCRYPTION_PASSWORD $ENCRYPTION_PASSWORD
+    $ travis env set GPG_KEYNAME <the key looks like:B56B4CE4
+    $ travis env set GPG_PASSPHRASE <passphase>
+    ```
