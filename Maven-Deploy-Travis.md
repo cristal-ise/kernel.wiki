@@ -1,5 +1,5 @@
 ## How to deploy to Maven Central (sonatype) using Travis
-_Our guide is based on this existing template, we reused the deploy.sh script and the travis.yml file entirely:_
+_Our guide is based on this existing template, we reused the deploy.sh script, maven settings.xml and the travis.yml file entirely:_
 
 _https://github.com/making/travis-ci-maven-deploy-skelton_
 
