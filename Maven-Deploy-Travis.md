@@ -24,12 +24,12 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
     $ cd <location of the project>
     $ export ENCRYPTION_PASSWORD=<password to encrypt>
     $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/secring.gpg -out deploy/secring.gpg.enc
-    $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/pubring.gpg -out deploy/pubring.gpg.
+    $ openssl aes-256-cbc -pass pass:$ENCRYPTION_PASSWORD -in ~/.gnupg/pubring.gpg -out deploy/pubring.gpg.enc
     ```
 
 1. Edit maven file (pom.xml) of the project
 
-   Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from our 
+   Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from one of our 
    existing project.
 
 1. Copy the .travis.yml file from one of our existing project
