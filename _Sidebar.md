@@ -16,3 +16,4 @@
    * Basic: [Create Patient](Basic-Tutorial)
    * Adv: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
 * [[Selected papers]]
+* [[Maven Deploy Travis]]
