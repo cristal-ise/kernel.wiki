@@ -16,10 +16,7 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
     Use `gpg --list-secret-keys` to find the keyid or keyname. In the guide such keyid is `C6EED57A` and this 
     is what you need to find in your gpg database, and use for `GPG_KEYNAME` environment variable bellow.
 
-1. Install travis cli on your computer
-
-    Use this command: `gem install travis`. On windows use cygwin. In order to use gem command 
-    install ruby development tools first together with make.
+1. Copy the `deploy` directory from one of our existing project
 
 1. Encrypt the gpg files to secure them in github
 
@@ -35,16 +32,28 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
    Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from our 
    existing project.
 
-1. Edit travis file (.travis.yml) of the project
+1. Copy the .travis.yml file from one of our existing project
 
-   The best is to copy it from our existing project.
+1. Install travis cli on your computer
 
-1. hkjhlkjhlkj
+    Use this command: `gem install travis`. On windows use cygwin. In order to use gem command 
+    install ruby development tools first together with make.
 
+1. Create the secure environment variables in Travis
+
+    It can be done using the settings pages of travis, e.g. https://travis-ci.org/cristal-ise/jooqdb/settings, or
+    use the follwoing commands bellow:
     ```
+    $ travis login
+    $ travis enable -r cristal-ise/<repository>
+
     $ travis env set SONATYPE_USERNAME <uid> 
     $ travis env set SONATYPE_PASSWORD <pwd1>
     $ travis env set ENCRYPTION_PASSWORD $ENCRYPTION_PASSWORD
-    $ travis env set GPG_KEYNAME <the key looks like:B56B4CE4
+    $ travis env set GPG_KEYNAME <the key looks like:B56B4CE4>
     $ travis env set GPG_PASSPHRASE <passphase>
     ```
+
+1. Add, commit and push all changes to github. 
+
+   Check travis run here: https://travis-ci.org/cristal-ise/
