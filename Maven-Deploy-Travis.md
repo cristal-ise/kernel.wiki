@@ -4,10 +4,9 @@ _Our guide is based on this existing template, we reused the deploy.sh script, m
 _https://github.com/making/travis-ci-maven-deploy-skelton_
 
 ### Steps to follow
-1. Create a JIRA Account at sonatype.org
-1. Create a new OOSRH ticket
+1. Create a JIRA Account at sonatype.org and create a new OOSRH ticket
   
-    These 2 steps are explained in this guide: http://central.sonatype.org/pages/ossrh-guide.html.
+    These steps are explained in this guide: http://central.sonatype.org/pages/ossrh-guide.html.
     In the ticket explain that you want to be able to administrate the existing `org.cristalise` groupdId.
 
 1. Generate Pretty Good Privacy (PGP) keys
