@@ -15,6 +15,10 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
     Use `gpg --list-secret-keys` to find the keyid or keyname. In the guide such keyid is `C6EED57A` and this 
     is what you need to find in your gpg database, and use for `GPG_KEYNAME` environment variable bellow.
 
+1. Distribute your public key
+
+    `gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys <keyid>`
+
 1. Copy the `deploy` directory from one of our existing project
 
 1. Encrypt the gpg files to secure them in github
