@@ -58,7 +58,7 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
     $ travis env set GPG_PASSPHRASE <passphase>
     ```
 
-1. Make sure that deploy.sh has executable rights
+1. Make sure that `publish.sh` has executable rights
 
     Use this command if you already committed publish.sh : `git update-index --chmod=+x publish.sh`
 
