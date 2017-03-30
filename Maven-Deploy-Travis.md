@@ -34,8 +34,8 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
 1. Edit the `pom.xml` file of the project
 
    Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from one of our 
-   existing project. Check also the maven pom example provided in the original template shown in the begining 
-   of this guide. 
+   existing project. Check also the **maven pom example** provided in the original template we 
+   [used](https://github.com/making/travis-ci-maven-deploy-skelton). 
 
 1. Copy the `.travis.yml` file from one of our existing project
 
