@@ -1,4 +1,4 @@
-## How to deploy to Maven Central (sonatype) using Travis
+## Guide to deploy to Maven Central (sonatype) using Travis
 _Our guide is based on this existing template, we reused the deploy.sh script, maven settings.xml and the travis.yml file entirely:_
 
 _https://github.com/making/travis-ci-maven-deploy-skelton_
@@ -34,7 +34,8 @@ _https://github.com/making/travis-ci-maven-deploy-skelton_
 1. Edit the `pom.xml` file of the project
 
    Check this guide: http://central.sonatype.org/pages/requirements.html. The best is to copy it from one of our 
-   existing project.
+   existing project. Check also the maven pom example provided in the original template shown in the begining 
+   of this guide. 
 
 1. Copy the `.travis.yml` file from one of our existing project
 
