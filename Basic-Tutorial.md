@@ -3,15 +3,15 @@ Create Patient - The scenario
 
 We are building a healthcare application, and one of the first element to create is a Patient with some vital information like name, insurance number, gender and date of birth. 
 
-##Purpose 
+## Purpose 
 
 This tutorial helps you to start using CRISTAL-iSE as quickly as possible. It will guide you through the steps of creating your first Items. 
 
-##Prerequisites
+## Prerequisites
 
 To get started first you need to follow the [Getting Started](/cristal-ise/kernel/wiki/Getting-Started) document to install a CRISTAL-iSE server with these 5 modules: kernel, ldap, xmldb, gui and dev
 
-##Description-Driven building blocks
+## Description-Driven building blocks
 
 In a development environment like Rails, which is based on the Model-View-Controller paradigm, you create a class to store your model data, which will create the corresponding database table, view and controller. In CRISTAL-iSE this is done rather differently, because it is based on the [Description-driven approach](Description-driven+Systems). 
 
@@ -25,7 +25,7 @@ If you want to read more about these concepts, please read the [[Technical Intro
 
 These are the steps to create all the Items required for this tutorial
 
-1. [Create `PatientDetails` OutcomeDesc Item](Create PatientDetails)
+1. [Create PatientDetails OutcomeDesc Item](Create PatientDetails)
 1. [Create `SetPatientDetails` Activity Description Item](Create SetPatientDetails)
 1. [Create `PatientLifecycle` CompositeActivity Description Item](Create PatientLifecycle)
 1. [Create `PatientDescription` Description Item](Create PatientDescription)
