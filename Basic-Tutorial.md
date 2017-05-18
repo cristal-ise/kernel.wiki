@@ -21,7 +21,7 @@ There are 2 groups of Items you need to manage for a working system: Description
 
 If you want to read more about these concepts, please read the [[Technical Introduction]] and the [[The CRISTAL-iSE API|API]] documents.
 
-##Steps to follow for this tutorial
+## Steps to follow for this tutorial
 
 These are the steps to create all the Items required for this tutorial
 
