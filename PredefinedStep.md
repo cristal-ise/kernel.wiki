@@ -71,7 +71,7 @@ The following predefined steps were found in earlier versions of the kernel but 
 
 ## Calling Predefined Steps
 
-These activities cannot be scheduled in the domain workflow of an Item, they must be called via a direct request. Two additional `execute` methods exist in [[AgentProxy]] to make calling them easier:
+These activities cannot be scheduled in the domain workflow of an Item, they must be called via a direct request typicallz from a Script. Two additional `execute` methods exist in [[AgentProxy]] to make calling them easier:
 
 * `execute(ItemProxy item, String predefStep, String... param)` - Creates the PredefinedStepOutcome using `PredefinedStep.bundleData()`, which wraps the params in CDATA tags, then calls the named step.
 * `execute(ItemProxy item, String predefStep, C2KLocalObject obj)` - Marshalls the given object, and passes it as a single parameter to the named step.
