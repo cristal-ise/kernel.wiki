@@ -6,6 +6,7 @@ Cristal-iSE Documentation
 * [[Introduction]] - What is CRISTAL-iSE and what does it do?
    *  [[Technical Introduction]] - Gentle technical introduction to Description-Driven Framework
 * [[The CRISTAL-iSE Client API|API]] - How to design Items and develop client processes
+* [[Boot Sequence of Server]] - Sequence of event and API calls involved in starting a CRISTAL server process.
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial) - Creating a basic Item Description and instantiating Items with it
    * Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home) - A walkthrough of the design and implementation of a set of Item Descriptions for use in a healthcare application
