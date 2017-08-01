@@ -9,7 +9,8 @@
    * [[Built-in Security]]
    * [[Evolve Code with Data]]
    * [[Immutable BOs]]
-* [[Introduction]]
+* Documentation
+   * [[Introduction]]
    * [[Technical Introduction]]
    * [[The CRISTAL-iSE API|API]]
    * [[Boot Sequence of Server]]
