@@ -11,8 +11,8 @@
    * [[Immutable BOs]]
 * [[Introduction]]
    * [[Technical Introduction]]
-* [[The CRISTAL-iSE API|API]]
-* [[Boot Sequence of Server]]
+   * [[The CRISTAL-iSE API|API]]
+   * [[Boot Sequence of Server]]
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial)
    * Adv: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
