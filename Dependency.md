@@ -2,7 +2,7 @@ A Dependency is a [[Collection]] which may references zero-to-many Items (option
 
 The predefined step CreateItemFromDescription expects a dependency collection called 'workflow' to exist within its Item, and contain a single member that points to the Composite activity definition Item that defines its instance workflow. A collection member property named 'Version' indicated the definition version to use.
 
-## Instantiation of Dependency Description
+## Instantiation of Dependency between Descriptions
 
 The general rule-of-thumb that a Dependency is instantiated as set of properties. There are 2 different kind of properties in Kernel. ItemProperties and VertexProperties, and depending on the purpose of the Dependency, it is converted to either of these properties. 
 
