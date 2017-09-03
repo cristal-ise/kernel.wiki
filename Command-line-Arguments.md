@@ -1,4 +1,4 @@
-These are the parameters supported by the [AbstractMain.readC2KArgs()](../blob/master/src/main/java/org/cristalise/kernel/process/AbstractMain.java#L65):
+These are the parameters supported by the [`AbstractMain.readC2KArgs()`](../blob/master/src/main/java/org/cristalise/kernel/process/AbstractMain.java#L65):
 
 * *-logLevel [0-9]*: Sets the log level of the system console
 * *-logFile <path>*: Redirects the system console to a file
