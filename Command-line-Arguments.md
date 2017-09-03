@@ -1,7 +1,5 @@
 These are the parameters supported by the com.c2kernel.process.AbstractMain.readC2KArgs():
 
-[AbstractMain](cristal-ise/kernel/blob/master/src/main/java/org/cristalise/kernel/process/AbstractMain.java)
-
 * *-logLevel [0-9]*: Sets the log level of the system console
 * *-logFile <path>*: Redirects the system console to a file
 * *-config <file>*: File to read process-specific [CRISTAL-iSE Properties](CRISTALProperties) from.
