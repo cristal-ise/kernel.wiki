@@ -1,4 +1,4 @@
-These are the parameters supported by the com.c2kernel.process.AbstractMain.readC2KArgs():
+These are the parameters supported by the `com.c2kernel.process.AbstractMain.readC2KArgs()`:
 
 * *-logLevel [0-9]*: Sets the log level of the system console
 * *-logFile <path>*: Redirects the system console to a file
