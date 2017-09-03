@@ -7,3 +7,7 @@ These are the parameters supported by the com.c2kernel.process.AbstractMain.read
 * *-resetIOR*: Use this to launch the server in [[Reset IORs]] mode
 
 As of 3.0, all command-line parameters are added to the [CRISTAL-iSE Properties](CRISTALProperties), so may be used to override config file settings.
+
+The command to launch an application looks like this:
+
+`java -classpath <...> org.cristalise.kernel.process.StandardServer -logLevel 8 -config src/main/bin/server.conf -connect src/main/bin/integTest.clc`
