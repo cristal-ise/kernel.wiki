@@ -5,4 +5,4 @@ On Activity execution, a `'last'` viewpoint for the Outcome schema is always wri
 * by giving an xpath expression  to select a value from the actual Outcome
   * example: `xpath:/TestOutcome/StrinValue`
 
-The name of the Viewpoint must contain **alphanumeric** characters only.
+The name of the Viewpoint may contain **alphanumeric** characters only.
