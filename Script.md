@@ -8,7 +8,7 @@ There are a couple of compatibility options available. Java8 replaced the Rhino 
 
 The most common script type is the Activity script, which is executed by an Agent during completion transitions of an Activities. Crucially, this happens in the AgentProxy object in the client process - Activity scripts represent work done by the executing Agent. As user-authored code, it would be dangerous to allow scripts on the server, for performance and security reasons, and so the server only acts as an orchestrator of workflows.
 
-Input parameters of Activity scripts are supplied through [[ActivityProperties]]. These properties can be explicit, in the case of Scripts that can be configured to behave in different ways in different Activities. Properties can be defined in Activity Definitions, or in the referencing slot in a containing Composite Activity definition, or in both, in which case the slot value overrides the original Activity definition value. Properties may also give a path to a value in an outcome, using the [[ViewpointDataHelper]].
+Input parameters of Activity scripts are supplied through [[ActivityProperties]]. These properties can be explicit, in the case of Scripts that can be configured to behave in different ways in different Activities. Properties can be defined in Activity Definitions, or in the referencing slot in a containing Composite Activity definition, or in both, in which case the slot value overrides the original Activity definition value. Properties may also give a path to a value in an outcome, using the [[DataHelper]].
 
 When Activity Scripts run, their execution environment is pre-configured with object relevant to the activity context as follows:
 
