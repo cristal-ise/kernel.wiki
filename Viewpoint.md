@@ -6,3 +6,8 @@ On Activity execution, a `'last'` viewpoint for the Outcome schema is always wri
   * example: `xpath:/TestOutcome/StrinValue`
 
 The name of the Viewpoint may contain **alphanumeric** characters only.
+
+### Viewpoint for Versioning of Descriptions
+
+Viewpoint is used used to implement Versioning of Description Items. (TBD)
+ 
