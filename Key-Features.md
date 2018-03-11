@@ -7,7 +7,7 @@ _Implement business functionality gradually without the need of reimplementing t
 _All operations are fully audited, which means rich data is available for business analytics_
 
 ### [[Universal Data Catalogue]]
-_Manage and evolve structures on the fly and query them_
+_Manage and evolve your business data, assets and their structures on the fly and query them_
 
 ### [Lightweight Process Description and Execution](Process-Description)
 _Model your business process explicitly, and execute it_
