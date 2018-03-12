@@ -55,10 +55,10 @@ _The venerable key-value pair is used heavily to achieve flexibility_
 1. [[ItemProperty]] - Properties of Item itself
 1. [[VertexProperty]] - Properties used in activities and collections
 
-## [[LifeCycle|LifeCycle]]
+## [[LifeCycle|Workflow]]
 _LifeCycle defines and execute the business logic implemented by the Item_
 
-1. [[PredefinedStep]]s - built-in activities that execute code on the server to modify the fundamental aspects of the Item
+1. [PredefinedStep|Predefined Step] - built-in activities that execute code on the server to modify the fundamental aspects of the Item
 
 ## [[Collections|Collection]]
 _Collections declare relationships between Items_
@@ -73,3 +73,7 @@ _Interacting with Items in activity, routing and instantiation scripts_
 1. [[Script]]
 1. [[Instantiation Script]]
 
+## Graph
+_Interacting with Items in activity, routing and instantiation scripts_
+
+1. [[Renderer]] - Renders the graph on as a Graphics2D object so it can be shown as image or SVG
