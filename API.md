@@ -20,7 +20,7 @@ When we refer to the 'CRISTAL-ISE API' this refers to the client functionality, 
 
 This section details the objects that are created during CRISTAL process creation, and how to interact with them.
 
-## Gateway
+## [[Gateway]]
 
 _Singletons that CRISTAL processes use to find and communicate with Items_
 
