@@ -1,5 +1,5 @@
 ### Code and Data Evolves together
-_Unified versioning mechanism reduces DevOps effort to support Continuous Delivery_
+_Unified versioning mechanism reduces DevOps effort to support **Continuous Delivery**_
 
 CRISTAL-iSE is the only software development framework which was fully designed to handle complete evolution of data (shema) and code (services) together from design to production and maintenance. In this view only Microsevices architecture has similar scope, although Microsevices architecture does not cover data evolution, it only covers service (code) evolution.
 
