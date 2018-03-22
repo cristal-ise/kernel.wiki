@@ -3,11 +3,11 @@
 * [[Getting started]]
 * [[Key features]]
    * [[Cope with Change]]
+   * [[Evolve Code with Data]]
    * [[Built-in Provenance]]
    * [[Universal Data Catalogue]]
    * [[Process Description]]
    * [[Built-in Security]]
-   * [[Evolve Code with Data]]
    * [[Immutable BOs]]
 * Documentation
    * [[Introduction]]
