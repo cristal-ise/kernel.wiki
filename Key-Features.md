@@ -3,6 +3,9 @@ This page provides a comprehensive list of features which makes the CRISTSL-iSE 
 ### [Designed to Cope with Change](Cope-with-Change)
 _Implement business functionality gradually without the need of reimplementing the full system_
 
+### [Code and Data Evolves together](Evolve-Code-with-Data)
+_Unified versioning mechanism reduces DevOps effort to support **Continuous Delivery**_
+
 ### [[Built-in Provenance]]
 _All operations are fully audited, which means rich data is available for business analytics_
 
@@ -13,10 +16,7 @@ _Manage and evolve your business data, assets and their structures on the fly an
 _Model your business process explicitly, and execute it_
 
 ### [Built-in Authentication and Authorisation](Built-in-Security)
-_Manage and evolve access rights and permissions declaratively_
-
-### [Code and Data Evolves together](Evolve-Code-with-Data)
-_Unified versioning mechanism reduces DevOps effort to support **Continuous Delivery**_
+_Manage and evolve access rights and permissions declarativly_
 
 ### [Immutable Business Objects](Immutable-BOs)
 _Nothing is overwritten or thrown away_
