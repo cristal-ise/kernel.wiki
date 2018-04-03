@@ -52,7 +52,7 @@ _Bundles of Items that add functionality to a kernel instance_
 _The venerable key-value pair is used heavily to achieve flexibility_
 
 1. [[PropertyDescription]] - Properties that describe Item 'types' 
-1. [[ItemProperty]] - Properties of Item itself
+1. [[Property]] - Properties of Item itself
 1. [[VertexProperty]] - Properties used in activities and collections
 
 ## [[LifeCycle|Workflow]]
