@@ -11,8 +11,8 @@
    * [[Immutable BOs]]
 * Documentation
    * [[Introduction]]
-   * [Client API](API)
    * [[Technical Introduction]]
+   * [Client API](API)
    * [[Developer Guide]]
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial)
