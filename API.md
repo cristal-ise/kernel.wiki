@@ -74,6 +74,6 @@ _Interacting with Items in activity, routing and instantiation scripts_
 1. [[Instantiation Script]]
 
 ## Graph
-_Interacting with Items in activity, routing and instantiation scripts_
+_Library to support graph representation within the framework_
 
 1. [[Renderer]] - Renders the graph on Graphics2D canvas of AWT so it can be shown as PNG or SVG
