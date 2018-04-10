@@ -11,6 +11,7 @@
    * [[Immutable BOs]]
 * Documentation
    * [[Introduction]]
+   * [Client API](API)
    * [[Technical Introduction]]
    * [[Developer Guide]]
 * Tutorials
