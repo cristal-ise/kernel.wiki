@@ -1,4 +1,4 @@
-**This page needs to be rewritten becuase many of the new Propoerties are not reflecte here. Also use the JavaDoc of the BuiltInVertexProperties class**
+**This page needs to be rewritten becuase many of the new Propoerties are not documented here. Until this is fixed please use the JavaDoc of the BuiltInVertexProperties class instead.**
 
 All [[Activities|Activity]] contain name/value properties that configure them. Certain properties are used by the kernel, but additional properties may be added by the domain to be used by [[Script]]s and Agent implementations. [[Job]]s contain a copy of all activity properties.
 
