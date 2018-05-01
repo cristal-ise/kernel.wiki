@@ -10,7 +10,7 @@ By default Dependency will check whether the Item was already added or not. This
 
 `Dependency.checkMemberUniqueness=false`
 
-Future releases shall implement this feature by configuring [[DepedencyDescription]].
+Future releases shall implement this feature by configuring [[CollectionDescription]].
 
 ## Instantiation of Dependency between Descriptions
 
