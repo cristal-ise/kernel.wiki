@@ -6,9 +6,11 @@ The predefined step CreateItemFromDescription and CreateAgentFromDescription exp
 
 ## Dependency unique member check
 
-By default Dependency will check whether the Item was already added or not. This check can be switched of for Member which are added using properties. Use the following Cristal property to configure the server (default value is true):
+By default Dependency will check whether the Item was already added or not. This check can be disabled for Members which are added using properties. Use the following Cristal property to configure the server (default value is true):
 
-`Dependency.checkMemberUniqueness=false`   
+`Dependency.checkMemberUniqueness=false`
+
+Future releases shall implement this feature by configuring [[DepedencyDescription]].
 
 ## Instantiation of Dependency between Descriptions
 
