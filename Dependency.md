@@ -10,7 +10,7 @@ By default Dependency will check whether the Item was already added or not. This
 
 `Dependency.checkMemberUniqueness=false`
 
-Future releases shall implement this feature by configuring [[CollectionDescription]].
+When members are assigned with properties, it make sense to allow to add the same Item many times, because those properties define the data enabling the distinction among them. Future releases shall implement this feature by configuring [[CollectionDescription]] and propagate this information during instantiation.
 
 ## Instantiation of Dependency between Descriptions
 
