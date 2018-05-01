@@ -1,6 +1,14 @@
 A Dependency is a [[Collection]] which may references zero-to-many Items (optionally of a specific type). They are the most basic collection type, used for simple referencing Items.
 
-The predefined step CreateItemFromDescription expects a dependency collection called 'workflow' to exist within its Item, and contain a single member that points to the Composite activity definition Item that defines its instance workflow. A collection member property named 'Version' indicated the definition version to use.
+## Dependency used by the kernel
+
+The predefined step CreateItemFromDescription and CreateAgentFromDescription expects a dependency collection called 'workflow' to exist within its Item, containing a single member that points to the Composite activity definition Item that defines its instance workflow. A collection member property named 'Version' indicated the definition version to use.
+
+## Dependency unique member check
+
+By default Dependency will check whether the Item was already added or not. This check can be switched of for Member which are added using properties. Use the following Cristal property to configure the server (default value is true):
+
+`Dependency.checkMemberUniqueness=false`   
 
 ## Instantiation of Dependency between Descriptions
 
