@@ -77,7 +77,7 @@ _Interacting with Items in activity, routing and instantiation scripts_
 _Proxies client-side representation of Items and Agent, they are the primary tool for application developers._
 
 1. [[ItemProxy]] - Wrapper of the communication with [[Item]]. Has methods to get data, a requesting actions.
-1. [[AgentProxy]] - Subclass of ItemProxy, wrapper of the communication with [[Agent]].  It has utility methods to executes [[Job]].
+1. [[AgentProxy]] - Subclass of ItemProxy, wrapper of the communication with [[Agent]].  It has utility methods for [[JobExecution|Job Execution]].
 1. Caching - ItemProxy caches data loaded from the Item to reduce communication.
 
 ## Graph
