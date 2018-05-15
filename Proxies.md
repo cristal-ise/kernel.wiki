@@ -8,8 +8,6 @@ Proxies provide:
 * Execution API for Jobs, validating outcomes and executing activity scripts.
 * Convenience methods for locating other Items and Castor XML marshalling and unmarshalling of events.
 
-See [[Proxies]] for more details of the proxy API.
-
 ## Proxy Subscription
 
 Proxies also provide Publish/subscribe functionality to automatically load and push data and subsequent changes, focused on a specific subtree of an Item or Agent. Automatic Agents such as usercode processes subscribe to their own Joblist clusters, so automatically receive new Jobs that are assigned to them. Interested classes must implement the EntityProxyObserver interface, and subscribe to the proxy with a MemberSubscription object detailing the subscription. Then they will receive new objects through a callback mechanism.
