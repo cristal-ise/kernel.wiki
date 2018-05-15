@@ -58,7 +58,7 @@ _The venerable key-value pair is used heavily to achieve flexibility_
 ## [[LifeCycle|Workflow]]
 _LifeCycle defines and execute the business logic implemented by the Item_
 
-1. [PredefinedStep|Predefined Step] - built-in activities that execute code on the server to modify the fundamental aspects of the Item
+1. [[PredefinedStep]] - built-in activities that execute code on the server to modify the fundamental aspects of the Item
 
 ## [[Collections|Collection]]
 _Collections declare relationships between Items_
@@ -72,6 +72,12 @@ _Interacting with Items in activity, routing and instantiation scripts_
 
 1. [[Script]]
 1. [[Instantiation Script]]
+
+## Proxies
+_Proxies are the primary tool for application developers. It caches data loaded from the Item to reduce communication_
+
+1. [[ItemProxy]] - Wrapper for communication with Item. Has methods to get data, a requesting actions.
+1. [[AgentProxy]] - Wrapper for communication with Agent. Subclass of ItemProxy, and it has methods to executes [[Job]].
 
 ## Graph
 _Library to support graph representation within the framework_
