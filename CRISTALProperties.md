@@ -37,7 +37,7 @@ These properties configure server or client processes. Some are included in modu
 | AdminPassword | Server | Overrides the default password for the built-in ‘admin’ and ‘system’ users | admin12345 | 
 | ItemServer.Console.allow<br>ItemServer.Console.deny | Server | Host allowed to connect to the debug console, or those not. Only one value should be present. Allow overrides deny. | localhost,cristal-dev |
 | Storage.useWeakCache | All | Whether to use Java WeakReferences for the Item object cache instead of the default SoftReferences. The weak cache is useful in servers which access many different Items, such as in large data imports, as it allows the cache to be emptied by the garbage collector regularly, before a low memory situation occurs. | Boolean |
-| Storage.disableCache| All | Disable caching (defualt: false) | Boolean |
+| Storage.disableCache| All | Disable caching (default: false) | Boolean |
 
 ## Module-specific
 
