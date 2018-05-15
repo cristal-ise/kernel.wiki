@@ -78,7 +78,7 @@ _Proxies client-side representation of Items and Agent, they are the primary too
 
 1. [[ItemProxy]] - Wrapper of the communication with [[Item]]. Has methods to get data, a requesting actions.
 1. [[AgentProxy]] - Subclass of ItemProxy, wrapper of the communication with [[Agent]].  It has utility methods for [[Job Execution|JobExecution]].
-1. [[Proxies#caching|Caching]] - ItemProxy caches data loaded from the Item to reduce communication.
+1. [[Caching|Proxies#caching]] - ItemProxy caches data loaded from the Item to reduce communication.
 
 ## Graph
 _Library to support graph representation within the framework_
