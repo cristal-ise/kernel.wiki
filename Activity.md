@@ -8,7 +8,7 @@ Activities have:
  * A *path* from the root of the [[Workflow]]. May have several components if the workflow contains [[CompositeActivities]].
  * A *type*, which is the name of the [[ElementaryActivityDescription]] it was instantiated from.
  * A boolean indicating whether the Activity is *active* or not. It may only be executed if active.
- * A *[[StateMachine]]* to track its execution, and its current state.
+ * A *[[State-Machine]]* to track its execution, and its current state.
  * *[[ActivityProperties]]*. A set of name/value pairs that define the behaviour and requirements of the Activity. The name is always a String, but the value may be a String, a Boolean or an Integer. At the time of writing, the following properties are used by the kernel during execution, though it is planned to migrate some of the description references to collections to improve semantic possibilities. Already in the 3.0 kernel, the Schema and Script property names are defined in the default State Machine, and so may be overriden already.
   * *SchemaType* and *SchemaVersion*: Indicate the [[XMLSchema]] which defines the [[Outcome]] of this Activity. The submitted Outcome must be valid according to the named version of the Schema.
   * *ScriptName* and *ScriptVersion*: Gives the [[Script]] that must be run by the AgentProxy of the client process during completion of the Activity.
