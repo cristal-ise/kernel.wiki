@@ -48,7 +48,7 @@ _Bundles of Items that add functionality to a kernel instance_
 
 ## Bootstrap
 
-_Read the Items in the module and instantiates or updates them to initialize the application_
+_Read the Items of the modules and instantiate or update them to initialize the application_
 
 
 # CRISTAL-iSE Building Blocks
@@ -66,6 +66,7 @@ _LifeCycle defines and execute the business logic implemented by the Item_
 1. [[PredefinedStep]] - built-in activities that execute code on the server to modify the fundamental aspects of the Item
 1. [[Activity]] - represents a task that needs to be done by an Agent
 1. [[State-Machine]] - defines the possible transition available to execute an Activity
+1. [[Job]] -  represents a possible transition by a particular Agent of an Activity
 
 ## [[Collections|Collection]]
 _Collections declare relationships between Items_
