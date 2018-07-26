@@ -7,6 +7,6 @@ Jobs contain the full properties of the Activity that generated it. This is main
 
 For an Agent client process to execute the Job, the AgentProxy.execute method should be called with the Job as a parameter. This performs the following actions:
  1. If an Outcome is set, an [[OutcomeValidator]] for the Activity's declared XMLSchema is obtained.
- 1. If the Activity specified that a Script should be run, then the Outcome is validated, then the Script is loaded and executed.
+ 1. If the Activity specified that a Script should be run, then the Script is loaded and executed, and finally the Outcome is validated (the Script could manipulate an incomplete Outcome)
  1. The outcome is validated.
  1. The requestAction method on the remote Item is called, with the Agent id, Activity path, Transition id and Outcome as parameters.
