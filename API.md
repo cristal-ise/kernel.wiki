@@ -50,6 +50,7 @@ _Bundles of Items that add functionality to a kernel instance_
 
 _Read the Items of the modules and instantiate or update them to initialize the application_
 
+1. [[Boot-Sequence-of-Server]] - sequence of events involved in starting a CRISTAL server process
 
 # CRISTAL-iSE Building Blocks
 
