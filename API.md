@@ -46,7 +46,7 @@ _Bundles of Items that add functionality to a kernel instance_
 1. [[ModuleXML]] - structure and syntax of the module xml specification.
 1. [[ModuleItem]] - representation of a module as a Cristal Item.
 
-## Bootstrap
+## [[Bootstrap]]
 
 _Read the Items of the modules and instantiate or update them to initialize the application_
 
