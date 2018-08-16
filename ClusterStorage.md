@@ -8,6 +8,7 @@ ClusterStorages declare their support for reading and/or writing one or more typ
 | [[Collection]] | /Collection/_Collection version_/_Name_ |
 | [[Workflow]] | /LifeCycle/Workflow |
 | [[Outcome]] | /Outcome/_Schema Name_/_Schema Version_/_Event ID_ |
+| [[OutcomeAttachment]] | /Attachment/_Schema Name_/_Schema Version_/_Event ID_ |
 | [[Event]] | /AuditTrail/_Event ID_ |
 | [[Viewpoint]] | /ViewPoint/_Schema Name_/_View Name_ |
 | [[Job]] (_Agents only_) | /Job/_Job ID_ |
