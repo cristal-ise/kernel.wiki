@@ -37,7 +37,7 @@ _This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentatio
 
 1. Prepare `pom.xml` and `.maven.xml` files.
 
-    In order for the maven to publish the artifact to Sonatype OSS, the following plugins needs to be in the `**pom.xml**`:
+    In order for the maven to publish the artifact to Sonatype OSS, the following plugins needs to be in the **`pom.xml`**:
 
     * maven-javadoc-plugin - To generate javadoc.
     * maven-source-plugin - To attach the source.
