@@ -19,8 +19,8 @@ _This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentatio
 
     `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys <keyid>`
 
-1. Export secret and owner trust keys.  These will be needed for the travis' environment variables (**GPG_SECRET_KEYS** and 
-   **GPG_OWNERTRUST**).
+1. Export secret and owner trust keys.  These will be needed for the travis' environment variables (GPG_SECRET_KEYS and 
+   GPG_OWNERTRUST).
 
     `gpg -a --export-secret-keys <keyid> | base64`
     
