@@ -17,7 +17,14 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
 
 1. Distribute your public key
 
-    `gpg --keyserver hkp://pool.sks-keyservers.net --send-keys <keyid>`
+    `gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys <keyid>`
+
+1. Export secret and owner trust keys.  These will be needed for the travis' environment variables (**GPG_SECRET_KEYS** and 
+   **GPG_OWNERTRUST**).
+
+    `gpg -a --export-secret-keys <keyid> | base64`
+    
+    `gpg --export-ownertrust | base64`
 
 1. Install Travis Client
 
@@ -27,6 +34,17 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
     `gem install travis` to install the client.
 
     `travis version` to check if the client is correctly installed.
+
+1. Add the environment variables on Travis CI project.
+    
+    Go the settings of the Travis CI project e.g. https://travis-ci.org/<repository>/<project>/settings and the following 
+    environment variables:
+
+    * **GPG_EXECUTABLE** - the value must be `gpg`.
+    * **GPG_SECRET_KEYS** - the value from the `gpg` export secret keys.
+    * **GPG_OWNERTRUST** - the value from the `gpg` export owner true.
+    * **GPG_PASSPHRASE** - the passphrase used in exporting export secret keys.
+    * **SONATYPE_USERNAME** - the username used in creating OSSRH ticket.
 
 1. Modify travis file (`.travis.yml`) content.
 
