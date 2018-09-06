@@ -12,9 +12,33 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
     [Ruby](https://www.ruby-lang.org/en/downloads/) installed on your system is required to use the Travis client.
     Guide and packages are available here https://rubygems.org/pages/download.
 
-    `gem install travis` this will create entries on your .travis.yml.
+    `gem install travis` to install the client.
 
     `travis version` to check if the client is correctly installed.
+
+1. Modify travis file (`.travis.yml`) content.
+
+    *Project version: This will set the project version from the `pom.xml` to an environment variable 
+     project.version*
+
+       `before_deploy:`
+       `- mvn help:evaluate -N -Dexpression=project.version|grep -v '\['`
+       `- export project_version=$(mvn help:evaluate -N -Dexpression=project.version|grep -v '\[')`
+
+    *Deploy part: Execute `travis setup releases` on the project's root directory. You will be asked for your GitHub 
+     username and password.  This will create the deploy part in `.yml` file.  For details about api_key see 
+     https://docs.travis-ci.com/user/deployment/releases/*
+
+       `deploy:`
+          `provider: releases`
+          `api_key:`
+             `secure: **** (some long encrypted key)`
+          `file:`
+             `- <project>/target/<name>-$project_version.jar`
+          `skip_cleanup: true`
+          `on:`
+             `repo: *** repository`
+          `name: $project_version`
 
 1. Generate Pretty Good Privacy (PGP) keys
 
