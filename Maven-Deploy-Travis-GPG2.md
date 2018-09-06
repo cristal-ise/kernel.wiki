@@ -77,9 +77,18 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
              `repo: *** repository`
           `name: $project_version`
 
-    *GPG Details: This will make the GPG details that we added as env variables available in the build. Travis will replace 
+    *GPG details: This will make the GPG details that we added as env variables available in the build. Travis will replace 
      GPG_SECRET_KEYS and GPG_OWNERTRUST with the correct values.* 
 
        `before_install:`
           `- echo $GPG_SECRET_KEYS | base64 --decode | $GPG_EXECUTABLE --import`
           `- echo $GPG_OWNERTRUST | base64 --decode | $GPG_EXECUTABLE --import-ownertrust`
+
+    *Build details: Define the build commands that Travis use, so that it can pass the settings file (`.maven.xml`) and 
+     define the profile to use* 
+
+        `install:`
+            `mvn --settings .maven.xml install -DskipTests=true -Dgpg.skip -Dmaven.javadoc.skip=true -B -V`
+
+        `script:`
+            `mvn clean deploy --settings .maven.xml -DskipTests=true -B -U -Prelease`
