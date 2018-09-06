@@ -44,82 +44,7 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
     * nexus-staging-maven-plugin - To release to Maven central.
     * maven-gpg-plugin - To sign the artifacts.
 
-    Example:
-
-    ```
-    <profiles>
-        <profile>
-            <id>release</id>
-            <activation>
-                <property>
-                    <name>release</name>
-                </property>
-            </activation>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.sonatype.plugins</groupId>
-                        <artifactId>nexus-staging-maven-plugin</artifactId>
-                        <version>${nexus-staging-maven-plugin.version}</version>
-                        <extensions>true</extensions>
-                        <configuration>
-                            <serverId>ossrh</serverId>
-                            <nexusUrl>https://oss.sonatype.org/</nexusUrl>
-                            <autoReleaseAfterClose>true</autoReleaseAfterClose>
-                        </configuration>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-source-plugin</artifactId>
-                        <version>${maven-source-plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>attach-sources</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>jar-no-fork</goal>
-                                    <goal>test-jar-no-fork</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-javadoc-plugin</artifactId>
-                        <version>${maven-javadoc-plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>attach-javadocs</id>
-                                <goals>
-                                    <goal>jar</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-release-plugin</artifactId>
-                        <version>${maven-release-plugin.version}</version>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-gpg-plugin</artifactId>
-                        <version>${maven-gpg-plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>sign-artifacts</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>sign</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-    </profiles>
-    ```
+    See https://github.com/cristal-ise/in-memory-lookup/blob/develop/pom.xml for complete details.
 
     Modify the maven settings file (**`.maven.xml`**) that will be distributed together with the project.  This file will 
     also be used by Travis CI.
@@ -177,9 +102,9 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
     *Project version: This will set the project version from the `pom.xml` to an environment variable 
      `project.version`*
 
-       `before_deploy:`
-       `- mvn help:evaluate -N -Dexpression=project.version|grep -v '\['`
-       `- export project_version=$(mvn help:evaluate -N -Dexpression=project.version|grep -v '\[')`
+       before_deploy:
+          - mvn help:evaluate -N -Dexpression=project.version|grep -v '\['
+          - export project_version=$(mvn help:evaluate -N -Dexpression=project.version|grep -v '\[')
 
      Additional details here http://maven.apache.org/plugins/maven-help-plugin/evaluate-mojo.html
 
@@ -187,32 +112,41 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
      username and password.  This will create the deploy part in `.yml` file.  For details about api_key see 
      https://docs.travis-ci.com/user/deployment/releases/*
 
-       `deploy:`
-          `provider: releases`
-          `api_key:`
-             `secure: **** (some long encrypted key)`
-          `file:`
-             `- <project>/target/<name>-$project_version.jar`
-          `skip_cleanup: true`
-          `on:`
-             `repo: *** repository`
-          `name: $project_version`
+       deploy:
+          provider: releases
+          api_key:
+             secure: **** (some long encrypted key)
+          file:
+             - <project>/target/<name>-$project_version.jar
+          skip_cleanup: true
+          on:
+             repo: *** repository
+          name: $project_version
 
     *GPG details*: This will make the GPG details that we added as env variables available in the build. Travis will replace 
      GPG_SECRET_KEYS and GPG_OWNERTRUST with the correct values.* 
 
-       `before_install:`
-          `- echo $GPG_SECRET_KEYS | base64 --decode | $GPG_EXECUTABLE --import`
-          `- echo $GPG_OWNERTRUST | base64 --decode | $GPG_EXECUTABLE --import-ownertrust`
+       before_install:
+          - echo $GPG_SECRET_KEYS | base64 --decode | $GPG_EXECUTABLE --import
+          - echo $GPG_OWNERTRUST | base64 --decode | $GPG_EXECUTABLE --import-ownertrust
 
     *Build details: Define the build commands that Travis use, so that it can pass the settings file (`.maven.xml`) and 
      define the profile to use.* 
 
-        `install:`
-            `mvn --settings .maven.xml install -DskipTests=true -Dgpg.skip -Dmaven.javadoc.skip=true -B -V`
+        install:
+            mvn --settings .maven.xml install -DskipTests=true -Dgpg.skip -Dmaven.javadoc.skip=true -B -V
 
-        `script:`
-            `mvn clean deploy --settings .maven.xml -DskipTests=true -B -U -Prelease`
+        script:
+            mvn clean deploy --settings .maven.xml -DskipTests=true -B -U -Prelease
+     
+    *Others: You may also need to limit the deployment to Maven Centeral depending on the specified branch(es).  Add the 
+    following or similar under the `deploy` tree*
+
+         on:
+           all_branches: true
+           condition: $TRAVIS_BRANCH =~ ^master|release|develop$
+
+    For complete file example see https://github.com/cristal-ise/in-memory-lookup/blob/develop/.travis.yml.
 
 1. Add, commit and push all changes to github. 
     
