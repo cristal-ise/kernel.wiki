@@ -7,6 +7,11 @@ _This guide requires travis.yml and .maven.xml files on the projects root direct
     These steps are explained in this guide: http://central.sonatype.org/pages/ossrh-guide.html.
     In the ticket explain that you want to be able to administrate the existing `org.cristalise` groupdId.
 
+1. Install Travis Client
+
+    [Ruby](https://www.ruby-lang.org/en/downloads/) installed on your system is required to use the Travis client.
+    Guide and packages are available here https://rubygems.org/pages/download.
+
 1. Generate Pretty Good Privacy (PGP) keys
 
     These steps are explained in this guide: http://central.sonatype.org/pages/working-with-pgp-signatures.html.
