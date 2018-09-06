@@ -37,7 +37,7 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
 
 1. Prepare `pom.xml` and `.maven.xml` files.
 
-    In order for the maven to publish the artifact to Sonatype OSS, the following plugins needs to be in the `pom.xml`:
+    In order for the maven to publish the artifact to Sonatype OSS, the following plugins needs to be in the `**pom.xml**`:
 
     * maven-javadoc-plugin - To generate javadoc.
     * maven-source-plugin - To attach the source.
@@ -120,6 +120,41 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
         </profile>
     </profiles>
     ```
+
+    Modify the maven settings file (**`.maven.xml`**) that will be distributed together with the project.  This file will 
+    also be used by Travis CI.
+
+    ```
+    <settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+              xsi:schemalocation="http://maven.apache.org/SETTINGS/1.0.0
+                          http://maven.apache.org/xsd/settings-1.0.0.xsd">
+        <servers>
+            <server>
+                <id>ossrh</id>
+                <username>${env.SONATYPE_USERNAME}</username>
+                <password>${env.SONATYPE_PASSWORD}</password>
+            </server>
+        </servers>
+        <profiles>
+            <profile>
+                <id>ossrh</id>
+                <activation>
+                    <activeByDefault>true</activeByDefault>
+                    <property>
+                        <name>performRelease</name>
+                        <value>true</value>
+                    </property>
+                </activation>
+                <properties>
+                    <gpg.executable>${env.GPG_EXECUTABLE}</gpg.executable>
+                    <gpg.passphrase>${env.GPG_PASSPHRASE}</gpg.passphrase>
+                </properties>
+            </profile>
+        </profiles>
+    </settings>
+    ```
+      
+   The environment variables above will be created and set on the next step.
 
 1. Add the environment variables on Travis CI project.
     
