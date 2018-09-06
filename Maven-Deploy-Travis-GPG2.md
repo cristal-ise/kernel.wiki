@@ -1,5 +1,5 @@
 ## Guide to deploy to Maven Central (sonatype) using Travis
-_This guide requires travis.yml and .maven.xml files on the projects root directory._
+_This guide requires .travis.yml and .maven.xml files on the projects root directory._
 
 ### Steps to follow
 1. Create a JIRA Account at sonatype.org and create a new OOSRH ticket
@@ -11,6 +11,10 @@ _This guide requires travis.yml and .maven.xml files on the projects root direct
 
     [Ruby](https://www.ruby-lang.org/en/downloads/) installed on your system is required to use the Travis client.
     Guide and packages are available here https://rubygems.org/pages/download.
+
+    `gem install travis` this will create entries on your .travis.yml.
+
+    `travis version` to check if the client is correctly installed.
 
 1. Generate Pretty Good Privacy (PGP) keys
 
