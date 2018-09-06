@@ -206,10 +206,14 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
           `- echo $GPG_OWNERTRUST | base64 --decode | $GPG_EXECUTABLE --import-ownertrust`
 
     *Build details: Define the build commands that Travis use, so that it can pass the settings file (`.maven.xml`) and 
-     define the profile to use* 
+     define the profile to use.* 
 
         `install:`
             `mvn --settings .maven.xml install -DskipTests=true -Dgpg.skip -Dmaven.javadoc.skip=true -B -V`
 
         `script:`
             `mvn clean deploy --settings .maven.xml -DskipTests=true -B -U -Prelease`
+
+1. Add, commit and push all changes to github. 
+    
+    Check travis run here: https://travis-ci.org/cristal-ise/
