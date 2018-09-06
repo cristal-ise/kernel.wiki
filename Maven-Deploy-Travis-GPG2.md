@@ -1,5 +1,5 @@
 ## Guide to deploy to Maven Central (sonatype) using Travis
-_This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentation/index.html. _
+_This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentation/index.html._
 
 ### Steps to follow
 1. Create a JIRA Account at sonatype.org and create a new OOSRH ticket
@@ -151,3 +151,5 @@ _This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentatio
 1. Add, commit and push all changes to github. 
     
     Check travis run here: https://travis-ci.org/cristal-ise/
+    
+    Check the uploaded artifact here: https://oss.sonatype.org/#nexus-search;quick~cristalise
