@@ -35,6 +35,92 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
 
     `travis version` to check if the client is correctly installed.
 
+1. Prepare `pom.xml` and `.maven.xml` files.
+
+    In order for the maven to publish the artifact to Sonatype OSS, the following plugins needs to be in the `pom.xml`:
+
+    * maven-javadoc-plugin - To generate javadoc.
+    * maven-source-plugin - To attach the source.
+    * nexus-staging-maven-plugin - To release to Maven central.
+    * maven-gpg-plugin - To sign the artifacts.
+
+    Example:
+
+    ```
+    <profiles>
+        <profile>
+            <id>release</id>
+            <activation>
+                <property>
+                    <name>release</name>
+                </property>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.sonatype.plugins</groupId>
+                        <artifactId>nexus-staging-maven-plugin</artifactId>
+                        <version>${nexus-staging-maven-plugin.version}</version>
+                        <extensions>true</extensions>
+                        <configuration>
+                            <serverId>ossrh</serverId>
+                            <nexusUrl>https://oss.sonatype.org/</nexusUrl>
+                            <autoReleaseAfterClose>true</autoReleaseAfterClose>
+                        </configuration>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-source-plugin</artifactId>
+                        <version>${maven-source-plugin.version}</version>
+                        <executions>
+                            <execution>
+                                <id>attach-sources</id>
+                                <phase>verify</phase>
+                                <goals>
+                                    <goal>jar-no-fork</goal>
+                                    <goal>test-jar-no-fork</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-javadoc-plugin</artifactId>
+                        <version>${maven-javadoc-plugin.version}</version>
+                        <executions>
+                            <execution>
+                                <id>attach-javadocs</id>
+                                <goals>
+                                    <goal>jar</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-release-plugin</artifactId>
+                        <version>${maven-release-plugin.version}</version>
+                    </plugin>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-gpg-plugin</artifactId>
+                        <version>${maven-gpg-plugin.version}</version>
+                        <executions>
+                            <execution>
+                                <id>sign-artifacts</id>
+                                <phase>verify</phase>
+                                <goals>
+                                    <goal>sign</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+    ```
+
 1. Add the environment variables on Travis CI project.
     
     Go the settings of the Travis CI project e.g. https://travis-ci.org/<repository>/<project>/settings and the following 
@@ -77,7 +163,7 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
              `repo: *** repository`
           `name: $project_version`
 
-    *GPG details: This will make the GPG details that we added as env variables available in the build. Travis will replace 
+    *GPG details*: This will make the GPG details that we added as env variables available in the build. Travis will replace 
      GPG_SECRET_KEYS and GPG_OWNERTRUST with the correct values.* 
 
        `before_install:`
