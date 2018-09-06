@@ -1,5 +1,5 @@
 ## Guide to deploy to Maven Central (sonatype) using Travis
-_This guide requires .travis.yml and .maven.xml files on the projects root directory._
+_This guide uses GPG2 encryption.  Please see https://www.gnupg.org/documentation/index.html. _
 
 ### Steps to follow
 1. Create a JIRA Account at sonatype.org and create a new OOSRH ticket
