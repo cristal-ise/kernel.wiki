@@ -45,6 +45,10 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
     * **GPG_OWNERTRUST** - the value from the `gpg` export owner true.
     * **GPG_PASSPHRASE** - the passphrase used in exporting export secret keys.
     * **SONATYPE_USERNAME** - the username used in creating OSSRH ticket.
+    * **SONATYPE_PASSWORD** - the password used in creating OSSRH ticket.
+
+    *Alternatively, you can generate access token from your profile on nexus repository manager https://oss.sonatype.org and 
+    use it for SONATYPE_USERNAME and SONATYPE_PASSWORD.*
 
 1. Modify travis file (`.travis.yml`) content.
 
@@ -54,6 +58,8 @@ _This guide requires .travis.yml and .maven.xml files on the projects root direc
        `before_deploy:`
        `- mvn help:evaluate -N -Dexpression=project.version|grep -v '\['`
        `- export project_version=$(mvn help:evaluate -N -Dexpression=project.version|grep -v '\[')`
+
+     Additional details here http://maven.apache.org/plugins/maven-help-plugin/evaluate-mojo.html
 
     *Deploy part: Execute `travis setup releases` on the project's root directory. You will be asked for your GitHub 
      username and password.  This will create the deploy part in `.yml` file.  For details about api_key see 
