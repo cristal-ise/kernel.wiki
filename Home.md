@@ -8,6 +8,7 @@ Cristal-iSE Documentation
    * [[Technical Introduction]] - Gentle technical introduction to Description-Driven Framework
    * [[The CRISTAL-iSE Client API|API]] - How to design Items and develop client processes
    * [[Developer Guide]] - The documents to understand internal working
+   * [JavaDoc API (latest)](http://javadoc.io/doc/org.cristalise/cristalise-kernel)
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial) - Creating a basic Item Description and instantiating Items with it
    * Advanced: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home) - A walkthrough of the design and implementation of a set of Item Descriptions for use in a healthcare application
