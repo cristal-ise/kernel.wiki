@@ -14,6 +14,7 @@
    * [[Technical Introduction]]
    * [Client API](API)
    * [[Developer Guide]]
+   * [JavaDoc](http://javadoc.io/doc/org.cristalise/cristalise-kernel)
 * Tutorials
    * Basic: [Create Patient](Basic-Tutorial)
    * Adv: [Patient Tracking](/cristal-ise/tutorial-PatientTracking/wiki/Home)
