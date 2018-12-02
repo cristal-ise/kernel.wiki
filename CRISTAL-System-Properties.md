@@ -41,7 +41,7 @@ These properties configure server or client processes. Some are included in modu
 | Storage.disableCache| All | Disable caching (default: false) | Boolean |
 | Export.replaceActivitySlotDefUUIDWithName | Client | Replace UUID with ActivityDefinition names when exporting CompositeActivityDef (default: false) | Boolean |
 | OutcomeInit.jobUseViewpoint| Client | Job.getOutcome() will use last viewpoint if exist instead OutcomeInitiator (default: false) | Boolean |
-| ProxyMessageListener | Client | Object or classname of the nessage listener implementation that will be used by ProxyManager.processMessage() to trigger domain specific code (since 3.5) | String|
+| ProxyMessageListener | Client | Classname of the implementation ProxyMessageListener  interface that will be triggered by ProxyManager.processMessage() (since 3.5) | String |
 
 ## Module-specific
 
