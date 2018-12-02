@@ -39,9 +39,9 @@ These properties configure server or client processes. Some are included in modu
 | ItemServer.Console.allow<br>ItemServer.Console.deny | Server | Host allowed to connect to the debug console, or those not. Only one value should be present. Allow overrides deny. | localhost,cristal-dev |
 | Storage.useWeakCache | All | Whether to use Java WeakReferences for the Item object cache instead of the default SoftReferences. The weak cache is useful in servers which access many different Items, such as in large data imports, as it allows the cache to be emptied by the garbage collector regularly, before a low memory situation occurs. | Boolean |
 | Storage.disableCache| All | Disable caching (default: false) | Boolean |
-| Export.replaceActivitySlotDefUUIDWithName | All | Replace UUID with ActivityDefinition names when exporting CompositeActivityDef (default: false) | Boolean |
-| OutcomeInit.jobUseViewpoint| All | Job.getOutcome() will use last viewpoint if exist instead OutcomeInitiator (default: false) | Boolean |
-
+| Export.replaceActivitySlotDefUUIDWithName | Client | Replace UUID with ActivityDefinition names when exporting CompositeActivityDef (default: false) | Boolean |
+| OutcomeInit.jobUseViewpoint| Client | Job.getOutcome() will use last viewpoint if exist instead OutcomeInitiator (default: false) | Boolean |
+| ProxyMessageListener | Client | Object or classname of the nessage listener implementation that will be used by ProxyManager.processMessage() to trigger domain specific code (since 3.5) | String|
 
 ## Module-specific
 
