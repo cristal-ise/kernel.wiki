@@ -1,0 +1,2 @@
+## ProxyMessageListener
+To receive ALL ProxyMessages of ALL items, implement ProxyMessageListener and configure the implementing class in the ProxyMessageListener key of the Gateway config (see [[https://github.com/cristal-ise/kernel/wiki/CRISTAL System Properties]]).
