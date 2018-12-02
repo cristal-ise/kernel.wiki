@@ -19,6 +19,7 @@ These properties configure a server or client with particular parameters for a c
 |----------|-------------|---------------|
 | Authenticator | Object or classname of the authentication manager that will be used by Gateway.connect to authenticate the user and pass their credentials to other Gateway components | LDAPAuthManager or instance |
 | Lookup | Object or classname of the naming and directory manager to use | LDAPLookup or instance |
+| ProxyMessageListener| Object or classname of the nessage listener implementation that will be used by ProxyManager.processMessage() to trigger domain specific code (since 3.5) | ProxyMessageListeneror instance |
 | ItemServer.name | Hostname of machine on which the Cristal Java VM runs | cristal2.cern.ch |
 | ItemServer.Proxy.port | The port on which the change notification server is listening | 1553 |
 | ItemServer.Console.port | The port on which the debugging server is listening. | 88 |
