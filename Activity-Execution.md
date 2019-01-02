@@ -6,7 +6,8 @@
 - For each item an `ItemImplementation` instance is created in the memory.
 - When a CORBA call is received, Cristal finds the `ItemImplementation` object for the item and calls `delegatedAction` on it
 
-1. [`ItemImplementation.delegatedAction()`](https://github.com/cristal-ise/kernel/blob/196706c46e7b76c1cb24d4f87b523760c071c042/src/main/java/org/cristalise/kernel/entity/ItemImplementation.java#L226) is invoked for all actions and predefined steps <br/>
+***
+[`ItemImplementation.delegatedAction()`](https://github.com/cristal-ise/kernel/blob/196706c46e7b76c1cb24d4f87b523760c071c042/src/main/java/org/cristalise/kernel/entity/ItemImplementation.java#L226) is invoked for all actions and predefined steps <br/>
 The original idea behind `delegated` was that if an authorized agent goes on vacation, he delegates his duties to someone else.
    1. get the Workflow of the item
    1. [`Workflow.requestAction()`](https://github.com/cristal-ise/kernel/blob/618fe12abc80e1db5482843d78c590966608665c/src/main/java/org/cristalise/kernel/lifecycle/instance/Workflow.java#L128)
@@ -18,11 +19,13 @@ The original idea behind `delegated` was that if an authorized agent goes on vac
          1. check that outcome was given if needed
          1. get new state
          1. [`Activity.runActivityLogic`](https://github.com/cristal-ise/kernel/blob/d3cc8fd92607e097dd934e4ed9b674cc36cecdd2/src/main/java/org/cristalise/kernel/lifecycle/instance/Activity.java#L334)
-            1. run extra logic in predefined steps (overridden method in predefined steps)
+            * run extra logic in predefined steps (overridden method in predefined steps)
          1. set new state and reservation
          1. unmarshal Outcome
          1. `History.addEvent()`
-         1. `Gateway.getStorage().put()` called for the `outcome`
+         1. [`Gateway.getStorage().put()`](https://github.com/cristal-ise/kernel/blob/d82053de2237a9bef35267034dc17ad0fa8737ae/src/main/java/org/cristalise/kernel/persistency/TransactionManager.java#L175) called for the `outcome`
+            * caches the `put()` call (as a "pending transaction"), but only in an internal cache, does not invoke the `ClusterStorage`
+            * calls are grouped by the *locker* object (basically used as a transaction ID)
          1. `Gateway.getStorage().put()` called for the `attachment`
          1. `Gateway.getStorage().put()` called for the `viewpoint`
          1. `Gateway.getStorage().put()` called for the `last` `viewpoint`
@@ -31,4 +34,8 @@ The original idea behind `delegated` was that if an authorized agent goes on vac
          1. `pushJobsToAgents`
    1. store the new workflow if state changed
    1. handle `Erase`
-   1. `commit` - called for the Workflow **locker** object: commits all the previous `put()` changes
+   1. [`TransactionManager.commit()`](https://github.com/cristal-ise/kernel/blob/d82053de2237a9bef35267034dc17ad0fa8737ae/src/main/java/org/cristalise/kernel/persistency/TransactionManager.java#L282) - called for the Workflow **locker** object: commits all the previous `put()` changes
+      1. for each "pending transaction"
+      1. [`ClusterStorageManager.put()`](https://github.com/cristal-ise/kernel/blob/c49dd8aa8b7b278798a1f7e80c580f6b739ed7f8/src/main/java/org/cristalise/kernel/persistency/ClusterStorageManager.java#L328)
+         * call `put()` on all ClusterStorages
+      1. calls `DomainHandler.put()` - this sees all the previous changes done with the same *locker* object
