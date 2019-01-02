@@ -40,7 +40,9 @@ These properties configure server or client processes. Some are included in modu
 | Export.replaceActivitySlotDefUUIDWithName | Client | Replace UUID with ActivityDefinition names when exporting CompositeActivityDef (default: false) | Boolean |
 | OutcomeInit.jobUseViewpoint| Client | Job.getOutcome() will use last viewpoint if exist instead OutcomeInitiator (default: false) | Boolean |
 | ProxyMessageListener | Client | Name of the class that implements the ProxyMessageListener interface, which will be triggered by ProxyManager.processMessage() for ALL items (since 3.5) | String |
-| DSL.GenerateModuleXml| DSL (Client) | Disables module.xml genration (default: true) | Boolean |
+| DSL.GenerateModuleXml| DSL (Client) | Disables module.xml generation (default: true) | Boolean |
+| JOOQ.domainHandlers | ? | Comma separated list of fully qualified class names implementing the `JooqDomainHandler` interface | String |
+| JOOQ.disableDomainCreateTables | ? | Disables the invocation of `createTables(DSLContext)` on `JooqDomainHandler` instances from `JooqClusterStorage.initialiseHandlers()` (default: false) | Boolean | 
 
 
 ## Module-specific
