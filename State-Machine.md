@@ -19,7 +19,6 @@ Values for these properties can be explicit, or reference Activity properties li
 Three state machines are bundled with the kernel:
 
 - **Default** - a simplified version of the CRISTAL 2.x state machine, including only the Waiting, Started, Suspended and Finished states, and the Start, Done, Complete, Suspend and Resume transitions - check the diagram bellow for more details. The diagram can be changed by editing this gist: [CRISTAL-iSEDefaultSM.puml](https://gist.github.com/kovax/f61ec3c44656fee0fa904fe402becec2)
-
 ![DefaultStateMachine](https://www.plantuml.com/plantuml/img/NP51ImCn48NlyolUMLZ1Qm_IedWIArRm81wokzCsi9aioQIm_zvPirRRNF9ctkJD1rbdTKbB6EZpvWlDFJwSLoy7McuqrjlDCzolghYmdhpuVEGUApn6OLf6hxs76CQ1zTBVbJooz3y3YwQ_th_5vhznBe7f77cL_vfYnzmJILI6otYv8-3PPqNSupqvoSOS1PqJ7Ds9iItQHKk4dQQoLtb6hUKlc9ML0S5DQ1aZftrCmTQt4vnCsFJ12r8SvgTjKNZ5c3XpEd7As1nO5BLsCyijMIvcO5gRiZ_u1W00)
 
 
